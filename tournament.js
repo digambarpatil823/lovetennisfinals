@@ -19,7 +19,12 @@
     "australian-open": {
       dataUrl: "data/australian-open-1968-2026-with-mixed-doubles.json",
       countriesUrl: "data/australian-open-player-countries-with-mixed-doubles.json"
-    }
+    },
+     "french-open": {
+  dataUrl: "data/french-open-final.json",
+  countriesUrl: "data/french-open-player-countries.json",
+  sourceUrl: "https://www.rolandgarros.com/en-us/"
+}
   };
 
   const config = CONFIG[tournamentId];
