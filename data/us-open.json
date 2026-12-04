@@ -2291,12 +2291,839 @@
         }
       ]
     },
+  {
+  "id": "women_doubles",
+  "label": "Women's Doubles",
+  "source": "Official US Open Women's Doubles Champions archive (2025–2026): https://www.usopen.org/en_US/visit/history/wdchamps.html; RallyHer Open Era finals list (1968–2024): https://rallyher.com/us-open-womens-doubles-champions-finalists-full-open-era-winners-list-since-1968/",
+  "records": [
     {
-      "id": "women_doubles",
-      "label": "Women's Doubles",
-      "source": "https://www.usopen.org/en_US/visit/history/wdchamps.html",
-      "records": []
+      "year": 1968,
+      "champions": [
+        "Maria Bueno",
+        "Margaret Court"
+      ],
+      "runnersUp": [
+        "Rosemary Casals",
+        "Billie Jean King"
+      ],
+      "score": "4–6, 9–7, 8–6",
+      "status": "completed",
+      "source": "Official US Open Women's Doubles Champions archive (2025–2026); RallyHer Open Era finals list (1968–2024), cross-checked against official US Open archive where available"
     },
+    {
+      "year": 1969,
+      "champions": [
+        "Françoise Dürr",
+        "Darlene Hard"
+      ],
+      "runnersUp": [
+        "Margaret Court",
+        "Virginia Wade"
+      ],
+      "score": "0–6, 6–3, 6–4",
+      "status": "completed",
+      "source": "Official US Open Women's Doubles Champions archive (2025–2026); RallyHer Open Era finals list (1968–2024), cross-checked against official US Open archive where available"
+    },
+    {
+      "year": 1970,
+      "champions": [
+        "Margaret Court",
+        "Judy Tegart-Dalton"
+      ],
+      "runnersUp": [
+        "Rosemary Casals",
+        "Virginia Wade"
+      ],
+      "score": "6–3, 6–4",
+      "status": "completed",
+      "source": "Official US Open Women's Doubles Champions archive (2025–2026); RallyHer Open Era finals list (1968–2024), cross-checked against official US Open archive where available"
+    },
+    {
+      "year": 1971,
+      "champions": [
+        "Rosemary Casals",
+        "Judy Tegart-Dalton"
+      ],
+      "runnersUp": [
+        "Gail Sherriff Chanfreau",
+        "Françoise Dürr"
+      ],
+      "score": "6–3, 6–3",
+      "status": "completed",
+      "source": "Official US Open Women's Doubles Champions archive (2025–2026); RallyHer Open Era finals list (1968–2024), cross-checked against official US Open archive where available"
+    },
+    {
+      "year": 1972,
+      "champions": [
+        "Françoise Dürr",
+        "Betty Stöve"
+      ],
+      "runnersUp": [
+        "Margaret Court",
+        "Virginia Wade"
+      ],
+      "score": "6–3, 1–6, 6–3",
+      "status": "completed",
+      "source": "Official US Open Women's Doubles Champions archive (2025–2026); RallyHer Open Era finals list (1968–2024), cross-checked against official US Open archive where available"
+    },
+    {
+      "year": 1973,
+      "champions": [
+        "Margaret Court",
+        "Virginia Wade"
+      ],
+      "runnersUp": [
+        "Rosemary Casals",
+        "Billie Jean King"
+      ],
+      "score": "3–6, 6–3, 7–5",
+      "status": "completed",
+      "source": "Official US Open Women's Doubles Champions archive (2025–2026); RallyHer Open Era finals list (1968–2024), cross-checked against official US Open archive where available"
+    },
+    {
+      "year": 1974,
+      "champions": [
+        "Rosemary Casals",
+        "Billie Jean King"
+      ],
+      "runnersUp": [
+        "Françoise Dürr",
+        "Betty Stöve"
+      ],
+      "score": "7–6, 6–7, 6–4",
+      "status": "completed",
+      "source": "Official US Open Women's Doubles Champions archive (2025–2026); RallyHer Open Era finals list (1968–2024), cross-checked against official US Open archive where available"
+    },
+    {
+      "year": 1975,
+      "champions": [
+        "Margaret Court",
+        "Virginia Wade"
+      ],
+      "runnersUp": [
+        "Rosemary Casals",
+        "Billie Jean King"
+      ],
+      "score": "7–5, 2–6, 7–5",
+      "status": "completed",
+      "source": "Official US Open Women's Doubles Champions archive (2025–2026); RallyHer Open Era finals list (1968–2024), cross-checked against official US Open archive where available"
+    },
+    {
+      "year": 1976,
+      "champions": [
+        "Delina Boshoff",
+        "Ilana Kloss"
+      ],
+      "runnersUp": [
+        "Olga Morozova",
+        "Virginia Wade"
+      ],
+      "score": "6–1, 6–4",
+      "status": "completed",
+      "source": "Official US Open Women's Doubles Champions archive (2025–2026); RallyHer Open Era finals list (1968–2024), cross-checked against official US Open archive where available"
+    },
+    {
+      "year": 1977,
+      "champions": [
+        "Martina Navratilova",
+        "Betty Stöve"
+      ],
+      "runnersUp": [
+        "Renée Richards",
+        "Betty Ann Grubb Stuart"
+      ],
+      "score": "6–1, 7–6",
+      "status": "completed",
+      "source": "Official US Open Women's Doubles Champions archive (2025–2026); RallyHer Open Era finals list (1968–2024), cross-checked against official US Open archive where available"
+    },
+    {
+      "year": 1978,
+      "champions": [
+        "Billie Jean King",
+        "Martina Navratilova"
+      ],
+      "runnersUp": [
+        "Kerry Melville Reid",
+        "Wendy Turnbull"
+      ],
+      "score": "7–6, 6–4",
+      "status": "completed",
+      "source": "Official US Open Women's Doubles Champions archive (2025–2026); RallyHer Open Era finals list (1968–2024), cross-checked against official US Open archive where available"
+    },
+    {
+      "year": 1979,
+      "champions": [
+        "Betty Stöve",
+        "Wendy Turnbull"
+      ],
+      "runnersUp": [
+        "Billie Jean King",
+        "Martina Navratilova"
+      ],
+      "score": "6–4, 6–3",
+      "status": "completed",
+      "source": "Official US Open Women's Doubles Champions archive (2025–2026); RallyHer Open Era finals list (1968–2024), cross-checked against official US Open archive where available"
+    },
+    {
+      "year": 1980,
+      "champions": [
+        "Billie Jean King",
+        "Martina Navratilova"
+      ],
+      "runnersUp": [
+        "Pam Shriver",
+        "Betty Stöve"
+      ],
+      "score": "7–6, 7–5",
+      "status": "completed",
+      "source": "Official US Open Women's Doubles Champions archive (2025–2026); RallyHer Open Era finals list (1968–2024), cross-checked against official US Open archive where available"
+    },
+    {
+      "year": 1981,
+      "champions": [
+        "Kathy Jordan",
+        "Anne Smith"
+      ],
+      "runnersUp": [
+        "Rosemary Casals",
+        "Wendy Turnbull"
+      ],
+      "score": "6–3, 6–3",
+      "status": "completed",
+      "source": "Official US Open Women's Doubles Champions archive (2025–2026); RallyHer Open Era finals list (1968–2024), cross-checked against official US Open archive where available"
+    },
+    {
+      "year": 1982,
+      "champions": [
+        "Rosemary Casals",
+        "Wendy Turnbull"
+      ],
+      "runnersUp": [
+        "Barbara Potter",
+        "Sharon Walsh"
+      ],
+      "score": "6–4, 6–4",
+      "status": "completed",
+      "source": "Official US Open Women's Doubles Champions archive (2025–2026); RallyHer Open Era finals list (1968–2024), cross-checked against official US Open archive where available"
+    },
+    {
+      "year": 1983,
+      "champions": [
+        "Martina Navratilova",
+        "Pam Shriver"
+      ],
+      "runnersUp": [
+        "Rosalyn Fairbank",
+        "Candy Reynolds"
+      ],
+      "score": "6–7, 6–1, 6–3",
+      "status": "completed",
+      "source": "Official US Open Women's Doubles Champions archive (2025–2026); RallyHer Open Era finals list (1968–2024), cross-checked against official US Open archive where available"
+    },
+    {
+      "year": 1984,
+      "champions": [
+        "Martina Navratilova",
+        "Pam Shriver"
+      ],
+      "runnersUp": [
+        "Anne Hobbs",
+        "Wendy Turnbull"
+      ],
+      "score": "6–2, 6–4",
+      "status": "completed",
+      "source": "Official US Open Women's Doubles Champions archive (2025–2026); RallyHer Open Era finals list (1968–2024), cross-checked against official US Open archive where available"
+    },
+    {
+      "year": 1985,
+      "champions": [
+        "Claudia Kohde-Kilsch",
+        "Helena Suková"
+      ],
+      "runnersUp": [
+        "Martina Navratilova",
+        "Pam Shriver"
+      ],
+      "score": "6–7, 6–2, 6–3",
+      "status": "completed",
+      "source": "Official US Open Women's Doubles Champions archive (2025–2026); RallyHer Open Era finals list (1968–2024), cross-checked against official US Open archive where available"
+    },
+    {
+      "year": 1986,
+      "champions": [
+        "Martina Navratilova",
+        "Pam Shriver"
+      ],
+      "runnersUp": [
+        "Hana Mandlíková",
+        "Wendy Turnbull"
+      ],
+      "score": "6–4, 3–6, 6–3",
+      "status": "completed",
+      "source": "Official US Open Women's Doubles Champions archive (2025–2026); RallyHer Open Era finals list (1968–2024), cross-checked against official US Open archive where available"
+    },
+    {
+      "year": 1987,
+      "champions": [
+        "Martina Navratilova",
+        "Pam Shriver"
+      ],
+      "runnersUp": [
+        "Kathy Jordan",
+        "Elizabeth Smylie"
+      ],
+      "score": "5–7, 6–4, 6–2",
+      "status": "completed",
+      "source": "Official US Open Women's Doubles Champions archive (2025–2026); RallyHer Open Era finals list (1968–2024), cross-checked against official US Open archive where available"
+    },
+    {
+      "year": 1988,
+      "champions": [
+        "Gigi Fernández",
+        "Robin White"
+      ],
+      "runnersUp": [
+        "Patty Fendick",
+        "Jill Hetherington"
+      ],
+      "score": "6–4, 6–1",
+      "status": "completed",
+      "source": "Official US Open Women's Doubles Champions archive (2025–2026); RallyHer Open Era finals list (1968–2024), cross-checked against official US Open archive where available"
+    },
+    {
+      "year": 1989,
+      "champions": [
+        "Hana Mandlíková",
+        "Martina Navratilova"
+      ],
+      "runnersUp": [
+        "Mary Joe Fernández",
+        "Pam Shriver"
+      ],
+      "score": "5–7, 6–4, 6–4",
+      "status": "completed",
+      "source": "Official US Open Women's Doubles Champions archive (2025–2026); RallyHer Open Era finals list (1968–2024), cross-checked against official US Open archive where available"
+    },
+    {
+      "year": 1990,
+      "champions": [
+        "Gigi Fernández",
+        "Martina Navratilova"
+      ],
+      "runnersUp": [
+        "Jana Novotná",
+        "Helena Suková"
+      ],
+      "score": "6–2, 6–4",
+      "status": "completed",
+      "source": "Official US Open Women's Doubles Champions archive (2025–2026); RallyHer Open Era finals list (1968–2024), cross-checked against official US Open archive where available"
+    },
+    {
+      "year": 1991,
+      "champions": [
+        "Pam Shriver",
+        "Natalia Zvereva"
+      ],
+      "runnersUp": [
+        "Jana Novotná",
+        "Larisa Savchenko-Neiland"
+      ],
+      "score": "6–4, 4–6, 7–6",
+      "status": "completed",
+      "source": "Official US Open Women's Doubles Champions archive (2025–2026); RallyHer Open Era finals list (1968–2024), cross-checked against official US Open archive where available"
+    },
+    {
+      "year": 1992,
+      "champions": [
+        "Gigi Fernández",
+        "Natalia Zvereva"
+      ],
+      "runnersUp": [
+        "Jana Novotná",
+        "Larisa Neiland"
+      ],
+      "score": "7–6, 6–1",
+      "status": "completed",
+      "source": "Official US Open Women's Doubles Champions archive (2025–2026); RallyHer Open Era finals list (1968–2024), cross-checked against official US Open archive where available"
+    },
+    {
+      "year": 1993,
+      "champions": [
+        "Arantxa Sánchez Vicario",
+        "Helena Suková"
+      ],
+      "runnersUp": [
+        "Amanda Coetzer",
+        "Inés Gorrochategui"
+      ],
+      "score": "6–4, 6–2",
+      "status": "completed",
+      "source": "Official US Open Women's Doubles Champions archive (2025–2026); RallyHer Open Era finals list (1968–2024), cross-checked against official US Open archive where available"
+    },
+    {
+      "year": 1994,
+      "champions": [
+        "Jana Novotná",
+        "Arantxa Sánchez Vicario"
+      ],
+      "runnersUp": [
+        "Katerina Maleeva",
+        "Robin White"
+      ],
+      "score": "6–3, 6–3",
+      "status": "completed",
+      "source": "Official US Open Women's Doubles Champions archive (2025–2026); RallyHer Open Era finals list (1968–2024), cross-checked against official US Open archive where available"
+    },
+    {
+      "year": 1995,
+      "champions": [
+        "Gigi Fernández",
+        "Natalia Zvereva"
+      ],
+      "runnersUp": [
+        "Brenda Schultz-McCarthy",
+        "Rennae Stubbs"
+      ],
+      "score": "7–5, 6–3",
+      "status": "completed",
+      "source": "Official US Open Women's Doubles Champions archive (2025–2026); RallyHer Open Era finals list (1968–2024), cross-checked against official US Open archive where available"
+    },
+    {
+      "year": 1996,
+      "champions": [
+        "Gigi Fernández",
+        "Natalia Zvereva"
+      ],
+      "runnersUp": [
+        "Jana Novotná",
+        "Arantxa Sánchez Vicario"
+      ],
+      "score": "1–6, 6–1, 6–4",
+      "status": "completed",
+      "source": "Official US Open Women's Doubles Champions archive (2025–2026); RallyHer Open Era finals list (1968–2024), cross-checked against official US Open archive where available"
+    },
+    {
+      "year": 1997,
+      "champions": [
+        "Lindsay Davenport",
+        "Jana Novotná"
+      ],
+      "runnersUp": [
+        "Mary Joe Fernández",
+        "Natasha Zvereva"
+      ],
+      "score": "6–3, 6–4",
+      "status": "completed",
+      "source": "Official US Open Women's Doubles Champions archive (2025–2026); RallyHer Open Era finals list (1968–2024), cross-checked against official US Open archive where available"
+    },
+    {
+      "year": 1998,
+      "champions": [
+        "Martina Hingis",
+        "Jana Novotná"
+      ],
+      "runnersUp": [
+        "Lindsay Davenport",
+        "Natasha Zvereva"
+      ],
+      "score": "6–3, 6–3",
+      "status": "completed",
+      "source": "Official US Open Women's Doubles Champions archive (2025–2026); RallyHer Open Era finals list (1968–2024), cross-checked against official US Open archive where available"
+    },
+    {
+      "year": 1999,
+      "champions": [
+        "Serena Williams",
+        "Venus Williams"
+      ],
+      "runnersUp": [
+        "Chanda Rubin",
+        "Sandrine Testud"
+      ],
+      "score": "4–6, 6–1, 6–4",
+      "status": "completed",
+      "source": "Official US Open Women's Doubles Champions archive (2025–2026); RallyHer Open Era finals list (1968–2024), cross-checked against official US Open archive where available"
+    },
+    {
+      "year": 2000,
+      "champions": [
+        "Julie Halard-Decugis",
+        "Ai Sugiyama"
+      ],
+      "runnersUp": [
+        "Cara Black",
+        "Elena Likhovtseva"
+      ],
+      "score": "6–0, 1–6, 6–1",
+      "status": "completed",
+      "source": "Official US Open Women's Doubles Champions archive (2025–2026); RallyHer Open Era finals list (1968–2024), cross-checked against official US Open archive where available"
+    },
+    {
+      "year": 2001,
+      "champions": [
+        "Lisa Raymond",
+        "Rennae Stubbs"
+      ],
+      "runnersUp": [
+        "Kimberly Po-Messerli",
+        "Nathalie Tauziat"
+      ],
+      "score": "6–2, 5–7, 7–5",
+      "status": "completed",
+      "source": "Official US Open Women's Doubles Champions archive (2025–2026); RallyHer Open Era finals list (1968–2024), cross-checked against official US Open archive where available"
+    },
+    {
+      "year": 2002,
+      "champions": [
+        "Virginia Ruano Pascual",
+        "Paola Suárez"
+      ],
+      "runnersUp": [
+        "Elena Dementieva",
+        "Janette Husárová"
+      ],
+      "score": "6–2, 6–1",
+      "status": "completed",
+      "source": "Official US Open Women's Doubles Champions archive (2025–2026); RallyHer Open Era finals list (1968–2024), cross-checked against official US Open archive where available"
+    },
+    {
+      "year": 2003,
+      "champions": [
+        "Virginia Ruano Pascual",
+        "Paola Suárez"
+      ],
+      "runnersUp": [
+        "Martina Navratilova",
+        "Svetlana Kuznetsova"
+      ],
+      "score": "6–2, 6–2",
+      "status": "completed",
+      "source": "Official US Open Women's Doubles Champions archive (2025–2026); RallyHer Open Era finals list (1968–2024), cross-checked against official US Open archive where available"
+    },
+    {
+      "year": 2004,
+      "champions": [
+        "Virginia Ruano Pascual",
+        "Paola Suárez"
+      ],
+      "runnersUp": [
+        "Svetlana Kuznetsova",
+        "Elena Likhovtseva"
+      ],
+      "score": "6–4, 7–5",
+      "status": "completed",
+      "source": "Official US Open Women's Doubles Champions archive (2025–2026); RallyHer Open Era finals list (1968–2024), cross-checked against official US Open archive where available"
+    },
+    {
+      "year": 2005,
+      "champions": [
+        "Lisa Raymond",
+        "Samantha Stosur"
+      ],
+      "runnersUp": [
+        "Elena Dementieva",
+        "Flavia Pennetta"
+      ],
+      "score": "6–2, 5–7, 6–3",
+      "status": "completed",
+      "source": "Official US Open Women's Doubles Champions archive (2025–2026); RallyHer Open Era finals list (1968–2024), cross-checked against official US Open archive where available"
+    },
+    {
+      "year": 2006,
+      "champions": [
+        "Nathalie Dechy",
+        "Vera Zvonareva"
+      ],
+      "runnersUp": [
+        "Dinara Safina",
+        "Katarina Srebotnik"
+      ],
+      "score": "7–6, 7–5",
+      "status": "completed",
+      "source": "Official US Open Women's Doubles Champions archive (2025–2026); RallyHer Open Era finals list (1968–2024), cross-checked against official US Open archive where available"
+    },
+    {
+      "year": 2007,
+      "champions": [
+        "Nathalie Dechy",
+        "Dinara Safina"
+      ],
+      "runnersUp": [
+        "Chan Yung-jan",
+        "Chuang Chia-jung"
+      ],
+      "score": "6–4, 6–2",
+      "status": "completed",
+      "source": "Official US Open Women's Doubles Champions archive (2025–2026); RallyHer Open Era finals list (1968–2024), cross-checked against official US Open archive where available"
+    },
+    {
+      "year": 2008,
+      "champions": [
+        "Cara Black",
+        "Liezel Huber"
+      ],
+      "runnersUp": [
+        "Lisa Raymond",
+        "Samantha Stosur"
+      ],
+      "score": "6–3, 7–6(8–6)",
+      "status": "completed",
+      "source": "Official US Open Women's Doubles Champions archive (2025–2026); RallyHer Open Era finals list (1968–2024), cross-checked against official US Open archive where available"
+    },
+    {
+      "year": 2009,
+      "champions": [
+        "Serena Williams",
+        "Venus Williams"
+      ],
+      "runnersUp": [
+        "Cara Black",
+        "Liezel Huber"
+      ],
+      "score": "6–2, 6–2",
+      "status": "completed",
+      "source": "Official US Open Women's Doubles Champions archive (2025–2026); RallyHer Open Era finals list (1968–2024), cross-checked against official US Open archive where available"
+    },
+    {
+      "year": 2010,
+      "champions": [
+        "Vania King",
+        "Yaroslava Shvedova"
+      ],
+      "runnersUp": [
+        "Liezel Huber",
+        "Nadia Petrova"
+      ],
+      "score": "2–6, 6–4, 7–6(7–4)",
+      "status": "completed",
+      "source": "Official US Open Women's Doubles Champions archive (2025–2026); RallyHer Open Era finals list (1968–2024), cross-checked against official US Open archive where available"
+    },
+    {
+      "year": 2011,
+      "champions": [
+        "Liezel Huber",
+        "Lisa Raymond"
+      ],
+      "runnersUp": [
+        "Vania King",
+        "Yaroslava Shvedova"
+      ],
+      "score": "4–6, 7–6(7–5), 7–6(7–3)",
+      "status": "completed",
+      "source": "Official US Open Women's Doubles Champions archive (2025–2026); RallyHer Open Era finals list (1968–2024), cross-checked against official US Open archive where available"
+    },
+    {
+      "year": 2012,
+      "champions": [
+        "Sara Errani",
+        "Roberta Vinci"
+      ],
+      "runnersUp": [
+        "Andrea Hlaváčková",
+        "Lucie Hradecká"
+      ],
+      "score": "6–4, 6–2",
+      "status": "completed",
+      "source": "Official US Open Women's Doubles Champions archive (2025–2026); RallyHer Open Era finals list (1968–2024), cross-checked against official US Open archive where available"
+    },
+    {
+      "year": 2013,
+      "champions": [
+        "Andrea Hlaváčková",
+        "Lucie Hradecká"
+      ],
+      "runnersUp": [
+        "Ashleigh Barty",
+        "Casey Dellacqua"
+      ],
+      "score": "6–7(4–7), 6–1, 6–4",
+      "status": "completed",
+      "source": "Official US Open Women's Doubles Champions archive (2025–2026); RallyHer Open Era finals list (1968–2024), cross-checked against official US Open archive where available"
+    },
+    {
+      "year": 2014,
+      "champions": [
+        "Ekaterina Makarova",
+        "Elena Vesnina"
+      ],
+      "runnersUp": [
+        "Martina Hingis",
+        "Flavia Pennetta"
+      ],
+      "score": "2–6, 6–3, 6–2",
+      "status": "completed",
+      "source": "Official US Open Women's Doubles Champions archive (2025–2026); RallyHer Open Era finals list (1968–2024), cross-checked against official US Open archive where available"
+    },
+    {
+      "year": 2015,
+      "champions": [
+        "Martina Hingis",
+        "Sania Mirza"
+      ],
+      "runnersUp": [
+        "Casey Dellacqua",
+        "Yaroslava Shvedova"
+      ],
+      "score": "6–3, 6–3",
+      "status": "completed",
+      "source": "Official US Open Women's Doubles Champions archive (2025–2026); RallyHer Open Era finals list (1968–2024), cross-checked against official US Open archive where available"
+    },
+    {
+      "year": 2016,
+      "champions": [
+        "Bethanie Mattek-Sands",
+        "Lucie Šafářová"
+      ],
+      "runnersUp": [
+        "Caroline Garcia",
+        "Kristina Mladenovic"
+      ],
+      "score": "2–6, 7–6(7–5), 6–4",
+      "status": "completed",
+      "source": "Official US Open Women's Doubles Champions archive (2025–2026); RallyHer Open Era finals list (1968–2024), cross-checked against official US Open archive where available"
+    },
+    {
+      "year": 2017,
+      "champions": [
+        "Chan Yung-jan",
+        "Martina Hingis"
+      ],
+      "runnersUp": [
+        "Lucie Hradecká",
+        "Kateřina Siniaková"
+      ],
+      "score": "6–3, 6–2",
+      "status": "completed",
+      "source": "Official US Open Women's Doubles Champions archive (2025–2026); RallyHer Open Era finals list (1968–2024), cross-checked against official US Open archive where available"
+    },
+    {
+      "year": 2018,
+      "champions": [
+        "Ashleigh Barty",
+        "CoCo Vandeweghe"
+      ],
+      "runnersUp": [
+        "Tímea Babos",
+        "Kristina Mladenovic"
+      ],
+      "score": "3–6, 7–6(7–2), 7–6(8–6)",
+      "status": "completed",
+      "source": "Official US Open Women's Doubles Champions archive (2025–2026); RallyHer Open Era finals list (1968–2024), cross-checked against official US Open archive where available"
+    },
+    {
+      "year": 2019,
+      "champions": [
+        "Elise Mertens",
+        "Aryna Sabalenka"
+      ],
+      "runnersUp": [
+        "Ashleigh Barty",
+        "Victoria Azarenka"
+      ],
+      "score": "7–5, 7–5",
+      "status": "completed",
+      "source": "Official US Open Women's Doubles Champions archive (2025–2026); RallyHer Open Era finals list (1968–2024), cross-checked against official US Open archive where available"
+    },
+    {
+      "year": 2020,
+      "champions": [
+        "Laura Siegemund",
+        "Vera Zvonareva"
+      ],
+      "runnersUp": [
+        "Nicole Melichar",
+        "Xu Yifan"
+      ],
+      "score": "6–4, 6–4",
+      "status": "completed",
+      "source": "Official US Open Women's Doubles Champions archive (2025–2026); RallyHer Open Era finals list (1968–2024), cross-checked against official US Open archive where available"
+    },
+    {
+      "year": 2021,
+      "champions": [
+        "Samantha Stosur",
+        "Zhang Shuai"
+      ],
+      "runnersUp": [
+        "Coco Gauff",
+        "Caty McNally"
+      ],
+      "score": "6–3, 3–6, 6–3",
+      "status": "completed",
+      "source": "Official US Open Women's Doubles Champions archive (2025–2026); RallyHer Open Era finals list (1968–2024), cross-checked against official US Open archive where available"
+    },
+    {
+      "year": 2022,
+      "champions": [
+        "Barbora Krejčíková",
+        "Kateřina Siniaková"
+      ],
+      "runnersUp": [
+        "Caty McNally",
+        "Taylor Townsend"
+      ],
+      "score": "3–6, 7–5, 6–1",
+      "status": "completed",
+      "source": "Official US Open Women's Doubles Champions archive (2025–2026); RallyHer Open Era finals list (1968–2024), cross-checked against official US Open archive where available"
+    },
+    {
+      "year": 2023,
+      "champions": [
+        "Gabriela Dabrowski",
+        "Erin Routliffe"
+      ],
+      "runnersUp": [
+        "Laura Siegemund",
+        "Vera Zvonareva"
+      ],
+      "score": "7–6(11–9), 6–3",
+      "status": "completed",
+      "source": "Official US Open Women's Doubles Champions archive (2025–2026); RallyHer Open Era finals list (1968–2024), cross-checked against official US Open archive where available"
+    },
+    {
+      "year": 2024,
+      "champions": [
+        "Lyudmyla Kichenok",
+        "Jeļena Ostapenko"
+      ],
+      "runnersUp": [
+        "Kristina Mladenovic",
+        "Zhang Shuai"
+      ],
+      "score": "6–4, 6–3",
+      "status": "completed",
+      "source": "Official US Open Women's Doubles Champions archive (2025–2026); RallyHer Open Era finals list (1968–2024), cross-checked against official US Open archive where available"
+    },
+    {
+      "year": 2025,
+      "champions": [
+        "Gabriela Dabrowski",
+        "Erin Routliffe"
+      ],
+      "runnersUp": [
+        "Kateřina Siniaková",
+        "Taylor Townsend"
+      ],
+      "score": "6–4, 6–4",
+      "status": "completed",
+      "source": "Official US Open Women's Doubles Champions archive (2025–2026); RallyHer Open Era finals list (1968–2024), cross-checked against official US Open archive where available"
+    },
+    {
+      "year": 2026,
+      "champions": [
+        "Kateřina Siniaková",
+        "Taylor Townsend"
+      ],
+      "runnersUp": [
+        "Ashlyn Krueger",
+        "Robin Montgomery"
+      ],
+      "score": "5–7, 6–0, 6–2",
+      "status": "completed",
+      "source": "Official US Open Women's Doubles Champions archive (2025–2026); RallyHer Open Era finals list (1968–2024), cross-checked against official US Open archive where available"
+    }
+  ]
+},
     {
       "id": "mixed_doubles",
       "label": "Mixed Doubles",
