@@ -1,13 +1,35 @@
 
-/* LOVE TENNIS FINALS — Tournament Archive + Player Country Flags */
+/* =========================================================
+   LOVE TENNIS FINALS
+   Shared JavaScript for all Grand Slam archives
+   Supports US Open and Australian Open
+   ========================================================= */
 
 (() => {
   "use strict";
 
-  const DATA_URL = "data/us-open.json";
-  const COUNTRIES_URL = "data/us-open-player-countries.json";
+  const tournamentId = document.body.dataset.tournament || "us-open";
 
-  const elements = {
+  // Tournament-specific JSON configuration
+  const CONFIG = {
+    "us-open": {
+      dataUrl: "data/us-open.json",
+      countriesUrl: "data/us-open-player-countries.json"
+    },
+    "australian-open": {
+      dataUrl: "data/australian-open-1968-2026-with-mixed-doubles.json",
+      countriesUrl: "data/australian-open-player-countries-with-mixed-doubles.json"
+    }
+  };
+
+  const config = CONFIG[tournamentId];
+
+  if (!config) {
+    console.error("Unknown tournament:", tournamentId);
+    return;
+  }
+
+  const el = {
     tabs: document.getElementById("categoryTabs"),
     year: document.getElementById("yearFilter"),
     search: document.getElementById("playerSearch"),
@@ -17,116 +39,227 @@
     source: document.getElementById("sourceNote")
   };
 
+  // Check required HTML elements
+  if (Object.values(el).some(element => !element)) {
+    console.error("Required tournament HTML elements are missing.");
+    return;
+  }
+
   let archive = null;
-  let countryData = { players: {} };
+  let countryPlayers = {};
   let activeCategory = null;
 
-  const escapeHtml = (value) =>
-    String(value ?? "").replace(/[&<>"']/g, (char) => ({
+  // Safely escape text before inserting into HTML
+  function escapeHtml(value) {
+    return String(value ?? "").replace(/[&<>"']/g, char => ({
       "&": "&amp;",
       "<": "&lt;",
       ">": "&gt;",
       '"': "&quot;",
       "'": "&#39;"
     })[char]);
-
-  // Get player's country, including historical nationality overrides.
-  function getPlayerCountry(playerName, year) {
-    const player = countryData.players?.[playerName];
-
-    if (!player) return null;
-
-    return (player.yearOverrides || []).find((item) =>
-      Number(year) >= Number(item.fromYear) &&
-      Number(year) <= Number(item.toYear)
-    ) || player;
   }
 
-  // Render player name, country flag and country name.
-  function renderPlayer(playerName, year) {
-    const name = escapeHtml(playerName);
-    const country = getPlayerCountry(playerName, year);
-
-    if (!country) {
-      return `<span class="player-item">
-        <span class="player-name">${name}</span>
-      </span>`;
+  // Convert ISO country code into flag emoji
+  function toFlagEmoji(code) {
+    if (!/^[A-Z]{2}$/.test(code || "")) {
+      return null;
     }
 
-    const countryName = escapeHtml(
-  country.countryName || country.country || "Country not available"
-);
+    return String.fromCodePoint(
+      ...[...code].map(char => 127397 + char.charCodeAt(0))
+    );
+  }
 
-  
-const flagCode = String(country.flagCode || "").toLowerCase();
-let flagMarkup = "";
+  // Normalise different country JSON formats
+  function normaliseCountry(raw, year) {
+    if (!raw) return null;
 
-if (/^[a-z]{2}$/.test(flagCode)) {
-  const flagUrl = `https://flagcdn.com/w20/${flagCode}.png`;
+    // Australian Open format:
+    // ["IN", "India"]
+    if (Array.isArray(raw)) {
+      const code = String(raw[0] || "").toUpperCase();
 
-  flagMarkup = `
-    <img
-      class="player-flag player-flag-image"
-      src="${flagUrl}"
-      alt="${countryName} flag"
-      title="${countryName}"
-      loading="lazy"
-      data-flag-code="${flagCode.toUpperCase()}"
-    >`;
-} else {
-  flagMarkup = `
-    <span class="player-flag-code"
-      title="${countryName}">
-      ${escapeHtml(flagCode || "—")}
-    </span>`;
-}
+      return {
+        country: raw[1] || "",
+        flagCode: code,
+        flagEmoji: toFlagEmoji(code)
+      };
+    }
 
+    // Historical country changes:
+    // { byYear: { "1981": {...}, "1982": {...} } }
+    if (raw.byYear) {
+      raw = raw.byYear[String(year)] || raw;
+    }
+
+    // US Open historical country overrides
+    if (Array.isArray(raw.yearOverrides)) {
+      const override = raw.yearOverrides.find(item =>
+        Number(year) >= Number(item.fromYear) &&
+        Number(year) <= Number(item.toYear)
+      );
+
+      if (override) {
+        raw = { ...raw, ...override };
+      }
+    }
+
+    const code = String(
+      raw.flagCode || raw.countryCode || raw.code || ""
+    ).toUpperCase();
+
+    return {
+      country: raw.country || raw.countryName || raw.name || "",
+      flagCode: code,
+      flagEmoji: raw.flagEmoji || toFlagEmoji(code),
+      flagAsset: raw.flagAsset || null
+    };
+  }
+
+  function getPlayerCountry(name, year) {
+    return normaliseCountry(countryPlayers[name], year);
+  }
+
+  // Support both individual players and doubles teams
+  function playersArray(value) {
+    if (Array.isArray(value)) {
+      return value.filter(Boolean);
+    }
+
+    if (typeof value === "string" && value.trim()) {
+      return [value.trim()];
+    }
+
+    return [];
+  }
+
+  // Convert Australian Open root-level arrays
+  // into the shared categories[].records[] structure
+  function normaliseArchive(raw) {
+    // US Open already uses categories[].records[]
+    if (Array.isArray(raw.categories)) {
+      return raw;
+    }
+
+    const definitions = [
+      ["mensSingles", "mens_singles", "Men's Singles"],
+      ["womensSingles", "womens_singles", "Women's Singles"],
+      ["mensDoubles", "mens_doubles", "Men's Doubles"],
+      ["womensDoubles", "womens_doubles", "Women's Doubles"],
+      ["mixedDoubles", "mixed_doubles", "Mixed Doubles"]
+    ];
+
+    const categories = definitions
+      .filter(([key]) => Array.isArray(raw[key]))
+      .map(([key, id, label]) => ({
+        id,
+        label,
+        source: "https://ausopen.com/history/honour-roll",
+        records: raw[key]
+      }));
+
+    return {
+      tournament: raw.tournament || "Australian Open",
+      coverage: raw.coverage || "Australian Open historical results.",
+      categories
+    };
+  }
+
+  // Render one player's name and country flag
+  function renderPlayer(name, year) {
+    const safeName = escapeHtml(name);
+    const country = getPlayerCountry(name, year);
+
+    if (!country || !country.country) {
+      return `
+        <span class="player-item">
+          <span class="player-name">${safeName}</span>
+        </span>
+      `;
+    }
+
+    const countryName = escapeHtml(country.country);
+    const code = escapeHtml(country.flagCode || "");
+
+    let flag = "";
+
+    if (country.flagEmoji) {
+      flag = `
+        <span
+          class="player-flag"
+          role="img"
+          aria-label="${countryName}"
+          title="${countryName}"
+        >${country.flagEmoji}</span>
+      `;
+    } else if (country.flagAsset) {
+      flag = `
+        <img
+          class="player-flag player-flag-image"
+          src="${escapeHtml(country.flagAsset)}"
+          alt="${countryName}"
+          title="${countryName}"
+          data-flag-code="${code}"
+          loading="lazy"
+        >
+      `;
+    } else {
+      flag = `
+        <span
+          class="player-flag-code"
+          role="img"
+          aria-label="${countryName}"
+          title="${countryName}"
+        >${code || "—"}</span>
+      `;
+    }
 
     return `
       <span class="player-item">
-        <span class="player-name">${name}</span>
-        ${flagMarkup}
+        <span class="player-name">${safeName}</span>
+        ${flag}
         <span class="player-country-name">${countryName}</span>
-      </span>`;
+      </span>
+    `;
   }
 
-  function formatPlayers(players, year) {
-    return (players || [])
-      .map((name) => renderPlayer(name, year))
+  // Render singles and doubles players
+  function formatPlayers(value, year) {
+    return playersArray(value)
+      .map(name => renderPlayer(name, year))
       .join("<br>");
   }
 
-  // Category tabs.
+  // Create category buttons
   function renderTabs() {
-    elements.tabs.innerHTML = archive.categories.map(
-      (category, index) => `
-        <button
-          class="category-tab"
-          type="button"
-          role="tab"
-          id="tab-${escapeHtml(category.id)}"
-          data-category="${escapeHtml(category.id)}"
-          aria-selected="${index === 0 ? "true" : "false"}"
-          aria-controls="resultsBody">
-          ${escapeHtml(category.label)}
-        </button>
-      `
-    ).join("");
+    el.tabs.innerHTML = archive.categories.map((category, index) => `
+      <button
+        class="category-tab"
+        type="button"
+        role="tab"
+        id="tab-${escapeHtml(category.id)}"
+        data-category="${escapeHtml(category.id)}"
+        aria-selected="${index === 0 ? "true" : "false"}"
+        aria-controls="resultsBody"
+      >
+        ${escapeHtml(category.label)}
+      </button>
+    `).join("");
 
-    elements.tabs.addEventListener("click", (event) => {
+    el.tabs.addEventListener("click", event => {
       const button = event.target.closest("[data-category]");
 
       if (!button) return;
 
       activeCategory = button.dataset.category;
 
-      elements.tabs.querySelectorAll("[data-category]")
-        .forEach((tab) => {
-          tab.setAttribute(
-            "aria-selected",
-            String(tab === button)
-          );
-        });
+      el.tabs.querySelectorAll("[data-category]").forEach(tab => {
+        tab.setAttribute(
+          "aria-selected",
+          String(tab === button)
+        );
+      });
 
       populateYears();
       renderResults();
@@ -135,64 +268,75 @@ if (/^[a-z]{2}$/.test(flagCode)) {
 
   function getCategory() {
     return archive.categories.find(
-      (item) => item.id === activeCategory
+      category => category.id === activeCategory
     );
   }
 
-  // Year dropdown.
+  // Populate year dropdown for selected category
   function populateYears() {
     const years = [
       ...new Set(
-        (getCategory()?.records || []).map((row) => row.year)
+        (getCategory()?.records || []).map(row => row.year)
       )
     ].sort((a, b) => b - a);
 
-    elements.year.innerHTML =
+    el.year.innerHTML =
       '<option value="all">All available years</option>' +
-      years.map((year) =>
-        `<option value="${year}">${year}</option>`
-      ).join("");
+      years.map(year => `
+        <option value="${escapeHtml(year)}">${escapeHtml(year)}</option>
+      `).join("");
 
-    elements.year.value = "all";
+    el.year.value = "all";
   }
 
-  // Render filtered historical results.
+  // Render filtered results
   function renderResults() {
     const category = getCategory();
-    const query = elements.search.value.trim().toLocaleLowerCase();
-    const selectedYear = elements.year.value;
 
-    const rows = (category?.records || [])
-      .filter((row) =>
+    if (!category) return;
+
+    const query = el.search.value.trim().toLocaleLowerCase();
+    const selectedYear = el.year.value;
+
+    const rows = (category.records || [])
+      .filter(row =>
         selectedYear === "all" ||
         String(row.year) === selectedYear
       )
-      .filter((row) => {
+      .filter(row => {
         const names = [
-          ...(row.champions || []),
-          ...(row.runnersUp || [])
+          ...playersArray(row.champions),
+          ...playersArray(row.runnersUp)
         ];
 
-        const countries = names.map((name) =>
+        const countries = names.map(name =>
           getPlayerCountry(name, row.year)?.country || ""
         );
 
-        return [
+        const searchableText = [
           row.year,
+          row.edition || "",
           ...names,
           ...countries,
-          row.score
-        ].join(" ").toLocaleLowerCase().includes(query);
+          row.score || ""
+        ].join(" ").toLocaleLowerCase();
+
+        return searchableText.includes(query);
       })
       .sort((a, b) => b.year - a.year);
 
-    elements.count.textContent =
+    el.count.textContent =
       `${rows.length} record${rows.length === 1 ? "" : "s"} shown`;
 
     if (rows.length) {
-      elements.body.innerHTML = rows.map((row) => `
+      el.body.innerHTML = rows.map(row => `
         <tr>
-          <td class="year-cell">${escapeHtml(row.year)}</td>
+          <td class="year-cell">
+            ${escapeHtml(row.year)}
+            ${row.edition
+              ? `<span class="edition-label">${escapeHtml(row.edition)}</span>`
+              : ""}
+          </td>
 
           <td>
             <span class="player-list">
@@ -212,38 +356,47 @@ if (/^[a-z]{2}$/.test(flagCode)) {
         </tr>
       `).join("");
     } else {
-      elements.body.innerHTML = `
+      el.body.innerHTML = `
         <tr>
           <td colspan="4" class="empty-cell">
             No records are available for this selection yet.
           </td>
-        </tr>`;
+        </tr>
+      `;
     }
 
-    // Fallback for unavailable historical flag images.
-    elements.body.querySelectorAll(".player-flag-image")
-      .forEach((image) => {
-        image.addEventListener("error", () => {
-          const fallback = document.createElement("span");
+    // Fallback if an image-based flag fails to load
+    el.body.querySelectorAll(".player-flag-image").forEach(image => {
+      image.addEventListener("error", () => {
+        const fallback = document.createElement("span");
 
-          fallback.className = "player-flag-code";
-          fallback.textContent =
-            image.dataset.flagCode || "—";
-          fallback.title = image.alt;
-          fallback.setAttribute("role", "img");
-          fallback.setAttribute("aria-label", image.alt);
+        fallback.className = "player-flag-code";
+        fallback.textContent = image.dataset.flagCode || "—";
+        fallback.title = image.alt;
+        fallback.setAttribute("role", "img");
+        fallback.setAttribute("aria-label", image.alt);
 
-          image.replaceWith(fallback);
-        }, { once: true });
-      });
+        image.replaceWith(fallback);
+      }, { once: true });
+    });
 
-    elements.source.innerHTML =
-      `Primary reference for this category:
-      <a href="${escapeHtml(category.source)}"
-      target="_blank" rel="noopener noreferrer">
-      view source archive</a>.`;
+    const source = category.source || (
+      tournamentId === "australian-open"
+        ? "https://ausopen.com/history/honour-roll"
+        : "https://www.usopen.org/"
+    );
+
+    el.source.innerHTML = `
+      Primary reference for this category:
+      <a href="${escapeHtml(source)}"
+         target="_blank"
+         rel="noopener noreferrer">
+        view source archive
+      </a>.
+    `;
   }
 
+  // Fetch JSON
   async function fetchJson(url) {
     const response = await fetch(url);
 
@@ -254,68 +407,84 @@ if (/^[a-z]{2}$/.test(flagCode)) {
     return response.json();
   }
 
-  // Load both JSON files.
+  // Initialise tournament page
   async function initialise() {
     try {
-      const [archiveResult, countryResult] =
+      const [dataResult, countriesResult] =
         await Promise.allSettled([
-          fetchJson(DATA_URL),
-          fetchJson(COUNTRIES_URL)
+          fetchJson(config.dataUrl),
+          fetchJson(config.countriesUrl)
         ]);
 
-      if (archiveResult.status !== "fulfilled") {
-        throw archiveResult.reason;
+      if (dataResult.status !== "fulfilled") {
+        throw dataResult.reason;
       }
 
-      archive = archiveResult.value;
+      archive = normaliseArchive(dataResult.value);
 
-      if (
-        countryResult.status === "fulfilled" &&
-        countryResult.value.players
-      ) {
-        countryData = countryResult.value;
+      if (!archive.categories.length) {
+        throw new Error("No tournament categories found in JSON.");
+      }
+
+      if (countriesResult.status === "fulfilled") {
+        const payload = countriesResult.value;
+
+        // US Open has players object.
+        // Australian Open uses a direct player-name object.
+        countryPlayers = payload.players || payload;
       } else {
         console.warn(
-          "Player country JSON did not load or has no players object."
+          "Player country JSON could not be loaded:",
+          countriesResult.reason
         );
       }
 
-      const isComplete =
-        archive.coverage?.status === "complete";
+      // Display archive coverage message
+      const coverage = archive.coverage;
 
-      elements.notice.textContent = isComplete
-        ? "Historical dataset status: complete. Check the cited source for original records."
-        : archive.coverage?.note ||
-          "Historical data is still being verified. This is not yet a complete all-time archive.";
+      el.notice.textContent =
+        coverage && typeof coverage === "object"
+          ? (
+              coverage.status === "complete"
+                ? "Historical dataset status: complete."
+                : coverage.note || "Historical data is still being verified."
+            )
+          : (
+              coverage ||
+              "Historical data is still being verified."
+            );
 
-      if (countryResult.status !== "fulfilled") {
-        elements.notice.textContent +=
-          " Player country mapping could not be loaded; check data/us-open-player-countries.json.";
+      if (countriesResult.status !== "fulfilled") {
+        el.notice.textContent +=
+          " Player country mapping could not be loaded. Check the country JSON path.";
       }
 
-      activeCategory = archive.categories[0]?.id;
+      // Default to first category
+      activeCategory = archive.categories[0].id;
 
       renderTabs();
       populateYears();
       renderResults();
 
-      elements.year.addEventListener("change", renderResults);
-      elements.search.addEventListener("input", renderResults);
+      el.year.addEventListener("change", renderResults);
+      el.search.addEventListener("input", renderResults);
 
     } catch (error) {
-      console.error("Unable to load US Open archive:", error);
+      console.error(
+        `Unable to load ${tournamentId} archive:`,
+        error
+      );
 
-      elements.body.innerHTML = `
+      el.body.innerHTML = `
         <tr>
           <td colspan="4" class="empty-cell">
-            Could not load the archive data. Check that the JSON
-            files exist and the page is served through GitHub Pages
-            or a local web server.
+            Could not load archive data.
+            Check JSON filenames, paths and file contents.
           </td>
-        </tr>`;
+        </tr>
+      `;
 
-      elements.notice.textContent =
-        "Archive data could not be loaded.";
+      el.notice.textContent = "Archive data could not be loaded.";
     }
   }
 
