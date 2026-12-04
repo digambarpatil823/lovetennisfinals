@@ -1,0 +1,227 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+
+  <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+  <meta name="description"
+        content="Explore Australian Open tennis finals history, champions, runners-up and scores from 1968 to 2026.">
+
+  <title>Australian Open Finals | Love Tennis Finals</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+
+  <link rel="preconnect"
+        href="https://fonts.gstatic.com"
+        crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@500;600;700;800&display=swap"
+        rel="stylesheet">
+
+  <!-- Shared Tournament CSS -->
+  <link rel="stylesheet" href="tournament.css">
+
+  <!-- Shared Tournament JavaScript -->
+  <script src="tournament.js" defer></script>
+
+</head>
+
+<body data-tournament="australian-open">
+
+  <!-- HEADER -->
+  <header class="site-header">
+
+    <a class="brand" href="index.html">
+      LOVE TENNIS <span>FINALS</span>
+    </a>
+
+    <a class="back-link" href="index.html">
+      ← Back to homepage
+    </a>
+
+  </header>
+
+
+  <!-- MAIN CONTENT -->
+  <main class="page-shell">
+
+    <!-- PAGE INTRO -->
+    <section class="page-intro">
+
+      <p class="eyebrow">
+        GRAND SLAM ARCHIVE · 🇦🇺 AUSTRALIA
+      </p>
+
+      <h1>
+        Australian Open <span>Finals</span>
+      </h1>
+
+      <p class="intro-copy">
+        Explore champions, runners-up and final scores
+        across the Australian Open Open Era archive,
+        from 1968 to 2026.
+      </p>
+
+    </section>
+
+
+    <!-- HISTORICAL ARCHIVE -->
+    <section class="archive-panel"
+             aria-labelledby="archive-heading">
+
+      <!-- HEADING AND YEAR FILTER -->
+      <div class="archive-heading">
+
+        <div>
+
+          <p class="section-kicker">
+            HISTORICAL RESULTS
+          </p>
+
+          <h2 id="archive-heading">
+            Explore the finals
+          </h2>
+
+        </div>
+
+        <label class="year-filter">
+
+          <span>Year</span>
+
+          <select id="yearFilter"
+                  aria-label="Filter by year">
+
+            <option value="all">
+              All available years
+            </option>
+
+          </select>
+
+        </label>
+
+      </div>
+
+
+      <!-- CATEGORY TABS -->
+      <div id="categoryTabs"
+           class="category-tabs"
+           role="tablist"
+           aria-label="Competition category">
+      </div>
+
+
+      <!-- SEARCH -->
+      <div class="search-row">
+
+        <label class="search-box">
+
+          <span class="sr-only">
+            Search players or year
+          </span>
+
+          <input
+            id="playerSearch"
+            type="search"
+            placeholder="Search champion, finalist, country or year..."
+          >
+
+        </label>
+
+        <p id="resultCount"
+           class="result-count"
+           aria-live="polite">
+        </p>
+
+      </div>
+
+
+      <!-- COVERAGE NOTICE -->
+      <div id="coverageNotice"
+           class="coverage-notice"
+           role="status">
+      </div>
+
+
+      <!-- RESULTS TABLE -->
+      <div class="table-wrap">
+
+        <table class="results-table">
+
+          <thead>
+
+            <tr>
+
+              <th scope="col">Year</th>
+
+              <th scope="col">Champion(s)</th>
+
+              <th scope="col">Runner-up(s)</th>
+
+              <th scope="col">Final score</th>
+
+            </tr>
+
+          </thead>
+
+          <tbody id="resultsBody">
+
+            <tr>
+
+              <td colspan="4" class="loading-cell">
+                Loading Australian Open results...
+              </td>
+
+            </tr>
+
+          </tbody>
+
+        </table>
+
+      </div>
+
+
+      <!-- SOURCE -->
+      <p class="source-note"
+         id="sourceNote">
+      </p>
+
+    </section>
+
+
+    <!-- HISTORY NOTE -->
+    <section class="history-note">
+
+      <h2>About the historical archive</h2>
+
+      <p>
+        This archive covers the requested Open Era years
+        from 1968 through 2026. The January and December
+        1977 editions are retained as separate records.
+        Years without a competition and unusual historical
+        outcomes are displayed according to the dataset.
+      </p>
+
+    </section>
+
+  </main>
+
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+
+    <strong>LOVE TENNIS FINALS 🎾</strong>
+
+    <p>
+      Celebrating tennis finals — past, present &amp; future.
+    </p>
+
+  </footer>
+
+</body>
+
+</html>
