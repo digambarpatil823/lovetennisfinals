@@ -39,7 +39,6 @@
     source: document.getElementById("sourceNote")
   };
 
-  // Check required HTML elements
   if (Object.values(el).some(element => !element)) {
     console.error("Required tournament HTML elements are missing.");
     return;
@@ -49,7 +48,7 @@
   let countryPlayers = {};
   let activeCategory = null;
 
-  // Safely escape text before inserting into HTML
+  // Safely escape HTML
   function escapeHtml(value) {
     return String(value ?? "").replace(/[&<>"']/g, char => ({
       "&": "&amp;",
@@ -60,7 +59,8 @@
     })[char]);
   }
 
-  // Convert ISO country code into flag emoji
+  // Convert ISO country code into flag emoji.
+  // Retained for country-data compatibility; flags are rendered as images.
   function toFlagEmoji(code) {
     if (!/^[A-Z]{2}$/.test(code || "")) {
       return null;
@@ -75,8 +75,7 @@
   function normaliseCountry(raw, year) {
     if (!raw) return null;
 
-    // Australian Open format:
-    // ["IN", "India"]
+    // Australian Open format: ["IN", "India"]
     if (Array.isArray(raw)) {
       const code = String(raw[0] || "").toUpperCase();
 
@@ -87,8 +86,7 @@
       };
     }
 
-    // Historical country changes:
-    // { byYear: { "1981": {...}, "1982": {...} } }
+    // Historical country changes
     if (raw.byYear) {
       raw = raw.byYear[String(year)] || raw;
     }
@@ -121,7 +119,7 @@
     return normaliseCountry(countryPlayers[name], year);
   }
 
-  // Support both individual players and doubles teams
+  // Support individual players and doubles teams
   function playersArray(value) {
     if (Array.isArray(value)) {
       return value.filter(Boolean);
@@ -137,7 +135,6 @@
   // Convert Australian Open root-level arrays
   // into the shared categories[].records[] structure
   function normaliseArchive(raw) {
-    // US Open already uses categories[].records[]
     if (Array.isArray(raw.categories)) {
       return raw;
     }
@@ -166,7 +163,7 @@
     };
   }
 
-  // Render one player's name and country flag
+  // Render actual country flag images
   function renderPlayer(name, year) {
     const safeName = escapeHtml(name);
     const country = getPlayerCountry(name, year);
@@ -180,28 +177,27 @@
     }
 
     const countryName = escapeHtml(country.country);
-    const code = escapeHtml(country.flagCode || "");
+    const code = String(country.flagCode || "").toUpperCase();
 
     let flag = "";
 
-    if (country.flagEmoji) {
-      flag = `
-        <span
-          class="player-flag"
-          role="img"
-          aria-label="${countryName}"
-          title="${countryName}"
-        >${country.flagEmoji}</span>
-      `;
-    } else if (country.flagAsset) {
+    // Prefer the original local historical SVG asset
+    // Otherwise use the ISO country code to load a flag image
+    const flagSrc = country.flagAsset
+      ? country.flagAsset
+      : /^[A-Z]{2}$/.test(code)
+        ? `https://flagcdn.com/w40/${code.toLowerCase()}.png`
+        : null;
+
+    if (flagSrc) {
       flag = `
         <img
           class="player-flag player-flag-image"
-          src="${escapeHtml(country.flagAsset)}"
+          src="${escapeHtml(flagSrc)}"
           alt="${countryName}"
           title="${countryName}"
-          data-flag-code="${code}"
-          loading="lazy"
+          data-flag-code="${escapeHtml(code)}"
+          loading="eager"
         >
       `;
     } else {
@@ -211,7 +207,7 @@
           role="img"
           aria-label="${countryName}"
           title="${countryName}"
-        >${code || "—"}</span>
+        >${escapeHtml(code || "—")}</span>
       `;
     }
 
@@ -272,7 +268,7 @@
     );
   }
 
-  // Populate year dropdown for selected category
+  // Populate year dropdown
   function populateYears() {
     const years = [
       ...new Set(
@@ -365,7 +361,7 @@
       `;
     }
 
-    // Fallback if an image-based flag fails to load
+    // Fallback if a flag image fails to load
     el.body.querySelectorAll(".player-flag-image").forEach(image => {
       image.addEventListener("error", () => {
         const fallback = document.createElement("span");
@@ -429,7 +425,7 @@
       if (countriesResult.status === "fulfilled") {
         const payload = countriesResult.value;
 
-        // US Open has players object.
+        // US Open has a players object.
         // Australian Open uses a direct player-name object.
         countryPlayers = payload.players || payload;
       } else {
@@ -459,7 +455,6 @@
           " Player country mapping could not be loaded. Check the country JSON path.";
       }
 
-      // Default to first category
       activeCategory = archive.categories[0].id;
 
       renderTabs();
