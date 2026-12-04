@@ -1,0 +1,213 @@
+{
+  "tournament": "US Open",
+  "editionHistory": {
+    "firstMenSingles": 1881,
+    "firstWomenSingles": 1887,
+    "firstWomenDoubles": 1889,
+    "firstMixedDoubles": 1892
+  },
+  "coverage": {
+    "status": "partial",
+    "note": "This starter dataset contains a small set of recent records transcribed from official US Open/USTA and ITF historical pages. It is NOT the complete all-time archive. Do not publish it as complete until all historical rows and men's doubles rows have been extracted and validated.",
+    "lastPrepared": "2026-12-04"
+  },
+  "categories": [
+    {
+      "id": "men_singles",
+      "label": "Men's Singles",
+      "source": "https://www.world.tennis/en/tournament/us-open/usa/2026/m-sl-usa-2026-001/champions/",
+      "records": [
+        {
+          "year": 2026,
+          "champions": [
+            "Alexander Zverev"
+          ],
+          "runnersUp": [
+            "Ben Shelton"
+          ],
+          "score": "6–3, 7–6(2), 5–7, 6–2",
+          "status": "completed",
+          "source": "ITF"
+        },
+        {
+          "year": 2025,
+          "champions": [
+            "Carlos Alcaraz"
+          ],
+          "runnersUp": [
+            "Jannik Sinner"
+          ],
+          "score": "6–2, 3–6, 6–1, 6–4",
+          "status": "completed",
+          "source": "ITF"
+        },
+        {
+          "year": 2024,
+          "champions": [
+            "Jannik Sinner"
+          ],
+          "runnersUp": [
+            "Taylor Fritz"
+          ],
+          "score": "6–3, 6–4, 7–5",
+          "status": "completed",
+          "source": "ITF"
+        }
+      ]
+    },
+    {
+      "id": "women_singles",
+      "label": "Women's Singles",
+      "source": "https://www.usopen.org/en_US/visit/history/wschamps.html",
+      "records": [
+        {
+          "year": 2026,
+          "champions": [
+            "Elena Rybakina"
+          ],
+          "runnersUp": [
+            "Aryna Sabalenka"
+          ],
+          "score": "6–4, 5–7, 6–2",
+          "status": "completed",
+          "source": "USTA"
+        },
+        {
+          "year": 2025,
+          "champions": [
+            "Aryna Sabalenka"
+          ],
+          "runnersUp": [
+            "Amanda Anisimova"
+          ],
+          "score": "6–3, 7–6(3)",
+          "status": "completed",
+          "source": "USTA"
+        },
+        {
+          "year": 2024,
+          "champions": [
+            "Aryna Sabalenka"
+          ],
+          "runnersUp": [
+            "Jessica Pegula"
+          ],
+          "score": "7–5, 7–5",
+          "status": "completed",
+          "source": "USTA"
+        }
+      ]
+    },
+    {
+      "id": "men_doubles",
+      "label": "Men's Doubles",
+      "source": "https://www.usopen.org/en_US/visit/history/mdchamps.html",
+      "records": []
+    },
+    {
+      "id": "women_doubles",
+      "label": "Women's Doubles",
+      "source": "https://www.usopen.org/en_US/visit/history/wdchamps.html",
+      "records": [
+        {
+          "year": 2026,
+          "champions": [
+            "Katerina Siniakova",
+            "Taylor Townsend"
+          ],
+          "runnersUp": [
+            "Ashlyn Krueger",
+            "Robin Montgomery"
+          ],
+          "score": "5–7, 6–0, 6–2",
+          "status": "completed",
+          "source": "USTA"
+        },
+        {
+          "year": 2025,
+          "champions": [
+            "Gabriela Dabrowski",
+            "Erin Routliffe"
+          ],
+          "runnersUp": [
+            "Katerina Siniakova",
+            "Taylor Townsend"
+          ],
+          "score": "6–4, 6–4",
+          "status": "completed",
+          "source": "USTA"
+        },
+        {
+          "year": 2024,
+          "champions": [
+            "Lyudmyla Kichenok",
+            "Jelena Ostapenko"
+          ],
+          "runnersUp": [
+            "Kristina Mladenovic",
+            "Shuai Zhang"
+          ],
+          "score": "6–4, 6–3",
+          "status": "completed",
+          "source": "USTA"
+        }
+      ]
+    },
+    {
+      "id": "mixed_doubles",
+      "label": "Mixed Doubles",
+      "source": "https://www.usopen.org/en_US/visit/history/xdchamps.html",
+      "records": [
+        {
+          "year": 2026,
+          "champions": [
+            "Karolina Muchova",
+            "Jakub Mensik"
+          ],
+          "runnersUp": [
+            "Belinda Bencic",
+            "Flavio Cobolli"
+          ],
+          "score": "6–3, 1–6, [10–6]",
+          "status": "completed",
+          "source": "USTA"
+        },
+        {
+          "year": 2025,
+          "champions": [
+            "Sara Errani",
+            "Andrea Vavassori"
+          ],
+          "runnersUp": [
+            "Iga Swiatek",
+            "Casper Ruud"
+          ],
+          "score": "6–3, 5–7, [10–6]",
+          "status": "completed",
+          "source": "USTA"
+        },
+        {
+          "year": 2024,
+          "champions": [
+            "Sara Errani",
+            "Andrea Vavassori"
+          ],
+          "runnersUp": [
+            "Taylor Townsend",
+            "Donald Young"
+          ],
+          "score": "7–6(0), 7–5",
+          "status": "completed",
+          "source": "USTA"
+        }
+      ]
+    }
+  ],
+  "historicalDataPlan": [
+    "Men's Singles: extract all available finals from 1881 onward; preserve challenge-round context.",
+    "Women's Singles: extract all available finals from 1887 onward; preserve historical challenge-round context and unusual score notation.",
+    "Men's Doubles: extract all available finals from the first held event onward.",
+    "Women's Doubles: extract all available finals from 1889 onward.",
+    "Mixed Doubles: extract all available finals from 1892 onward; preserve years when the event was not held and note format changes."
+  ]
+}
