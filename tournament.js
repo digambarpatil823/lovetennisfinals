@@ -54,8 +54,8 @@
     }
 
     const countryName = escapeHtml(
-      country.country || "Country not available"
-    );
+  country.countryName || country.country || "Country not available"
+);
 
     const flagCode = escapeHtml(country.flagCode || "");
     let flagMarkup = "";
