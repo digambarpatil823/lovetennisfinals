@@ -381,12 +381,14 @@
       }, { once: true });
     });
 
-    const source = category.source || (
-      tournamentId === "australian-open"
-        ? "https://ausopen.com/history/honour-roll"
-        : "https://www.usopen.org/"
-    );
-
+const source = category.source || (
+  config.sourceUrl ||
+  (
+    tournamentId === "australian-open"
+      ? "https://ausopen.com/history/honour-roll"
+      : "https://www.usopen.org/"
+  )
+);
     el.source.innerHTML = `
       Primary reference for this category:
       <a href="${escapeHtml(source)}"
