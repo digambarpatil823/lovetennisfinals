@@ -1,0 +1,2661 @@
+{
+  "schemaVersion": "1.1",
+  "tournament": "US Open",
+  "description": "Country lookup for every distinct player name appearing in the five US Open Open Era final-result categories. Country means sporting representation at the relevant tournament year, not birthplace or ancestry. Use yearOverrides when the player represented different countries in different years.",
+  "flagConvention": "For current countries, countryCode and flagCode use ISO 3166-1 alpha-2 and flagEmoji is the corresponding flag. For historical states, countryCode is null, flagCode is a historical identifier (CS, YU, SU or CIS), flagEmoji is null, and flagAsset names the custom SVG asset required for an accurate historical flag.",
+  "sources": [
+    {
+      "name": "WTA 2019 Media Guide",
+      "url": "https://wtafiles.wtatennis.com/pdf/publications/2019WTAMediaGuide.pdf",
+      "use": "WTA player nationality abbreviations and profiles"
+    },
+    {
+      "name": "ATP 2017 Media Guide",
+      "url": "https://www.atptour.com/-/media/files/media-guide/2017/2017-atp-media-guide.pdf",
+      "use": "ATP player records and nationalities"
+    },
+    {
+      "name": "ITF player profiles",
+      "url": "https://www.itftennis.com/en/players/",
+      "use": "Player nationality verification"
+    },
+    {
+      "name": "US Open historical archives",
+      "url": "https://www.usopen.org/en_US/visit/history/xdchamps.html",
+      "use": "Mixed doubles historical archive"
+    },
+    {
+      "name": "Wimbledon Compendium",
+      "url": "https://www.wimbledon.com/pdf/Wimbledon%20Compendium%202023.pdf",
+      "use": "Historical player names and country context"
+    },
+    {
+      "name": "Individual player profiles and biographies",
+      "url": "https://en.wikipedia.org/wiki/Category:Tennis_players_by_nationality",
+      "use": "Cross-checking country changes and historical representation"
+    }
+  ],
+  "players": {
+    "Abigail Spears": {
+      "country": "United States",
+      "countryCode": "US",
+      "flagEmoji": "🇺🇸",
+      "flagCode": "US"
+    },
+    "Ai Sugiyama": {
+      "country": "Japan",
+      "countryCode": "JP",
+      "flagEmoji": "🇯🇵",
+      "flagCode": "JP"
+    },
+    "Aisam-ul-Haq Qureshi": {
+      "country": "Pakistan",
+      "countryCode": "PK",
+      "flagEmoji": "🇵🇰",
+      "flagCode": "PK"
+    },
+    "Alex O'Brien": {
+      "country": "United States",
+      "countryCode": "US",
+      "flagEmoji": "🇺🇸",
+      "flagCode": "US"
+    },
+    "Alexander Peya": {
+      "country": "Austria",
+      "countryCode": "AT",
+      "flagEmoji": "🇦🇹",
+      "flagCode": "AT"
+    },
+    "Alexander Zverev": {
+      "country": "Germany",
+      "countryCode": "DE",
+      "flagEmoji": "🇩🇪",
+      "flagCode": "DE"
+    },
+    "Alicia Molik": {
+      "country": "Australia",
+      "countryCode": "AU",
+      "flagEmoji": "🇦🇺",
+      "flagCode": "AU"
+    },
+    "Alicja Rosolska": {
+      "country": "Poland",
+      "countryCode": "PL",
+      "flagEmoji": "🇵🇱",
+      "flagCode": "PL"
+    },
+    "Amanda Anisimova": {
+      "country": "United States",
+      "countryCode": "US",
+      "flagEmoji": "🇺🇸",
+      "flagCode": "US"
+    },
+    "Amanda Coetzer": {
+      "country": "South Africa",
+      "countryCode": "ZA",
+      "flagEmoji": "🇿🇦",
+      "flagCode": "ZA"
+    },
+    "Anders Järryd": {
+      "country": "Sweden",
+      "countryCode": "SE",
+      "flagEmoji": "🇸🇪",
+      "flagCode": "SE"
+    },
+    "Andre Agassi": {
+      "country": "United States",
+      "countryCode": "US",
+      "flagEmoji": "🇺🇸",
+      "flagCode": "US"
+    },
+    "Andrea Hlaváčková": {
+      "country": "Czechia",
+      "countryCode": "CZ",
+      "flagEmoji": "🇨🇿",
+      "flagCode": "CZ"
+    },
+    "Andrea Vavassori": {
+      "country": "Italy",
+      "countryCode": "IT",
+      "flagEmoji": "🇮🇹",
+      "flagCode": "IT"
+    },
+    "Andrés Gimeno": {
+      "country": "Spain",
+      "countryCode": "ES",
+      "flagEmoji": "🇪🇸",
+      "flagCode": "ES"
+    },
+    "Andrés Gómez": {
+      "country": "Ecuador",
+      "countryCode": "EC",
+      "flagEmoji": "🇪🇨",
+      "flagCode": "EC"
+    },
+    "Andy Murray": {
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "flagEmoji": "🇬🇧",
+      "flagCode": "GB"
+    },
+    "Andy Roddick": {
+      "country": "United States",
+      "countryCode": "US",
+      "flagEmoji": "🇺🇸",
+      "flagCode": "US"
+    },
+    "Angelique Kerber": {
+      "country": "Germany",
+      "countryCode": "DE",
+      "flagEmoji": "🇩🇪",
+      "flagCode": "DE"
+    },
+    "Anna Danilina": {
+      "country": "Kazakhstan",
+      "countryCode": "KZ",
+      "flagEmoji": "🇰🇿",
+      "flagCode": "KZ"
+    },
+    "Anna Kournikova": {
+      "country": "Russia",
+      "countryCode": "RU",
+      "flagEmoji": "🇷🇺",
+      "flagCode": "RU"
+    },
+    "Anne Hobbs": {
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "flagEmoji": "🇬🇧",
+      "flagCode": "GB"
+    },
+    "Anne Smith": {
+      "country": "United States",
+      "countryCode": "US",
+      "flagEmoji": "🇺🇸",
+      "flagCode": "US"
+    },
+    "Arantxa Sánchez Vicario": {
+      "country": "Spain",
+      "countryCode": "ES",
+      "flagEmoji": "🇪🇸",
+      "flagCode": "ES"
+    },
+    "Arthur Ashe": {
+      "country": "United States",
+      "countryCode": "US",
+      "flagEmoji": "🇺🇸",
+      "flagCode": "US"
+    },
+    "Aryna Sabalenka": {
+      "country": "Belarus",
+      "countryCode": "BY",
+      "flagEmoji": "🇧🇾",
+      "flagCode": "BY"
+    },
+    "Ashleigh Barty": {
+      "country": "Australia",
+      "countryCode": "AU",
+      "flagEmoji": "🇦🇺",
+      "flagCode": "AU"
+    },
+    "Ashlyn Krueger": {
+      "country": "United States",
+      "countryCode": "US",
+      "flagEmoji": "🇺🇸",
+      "flagCode": "US"
+    },
+    "Austin Krajicek": {
+      "country": "United States",
+      "countryCode": "US",
+      "flagEmoji": "🇺🇸",
+      "flagCode": "US"
+    },
+    "Barbara Potter": {
+      "country": "United States",
+      "countryCode": "US",
+      "flagEmoji": "🇺🇸",
+      "flagCode": "US"
+    },
+    "Barbora Krejčíková": {
+      "country": "Czechia",
+      "countryCode": "CZ",
+      "flagEmoji": "🇨🇿",
+      "flagCode": "CZ"
+    },
+    "Belinda Bencic": {
+      "country": "Switzerland",
+      "countryCode": "CH",
+      "flagEmoji": "🇨🇭",
+      "flagCode": "CH"
+    },
+    "Ben Shelton": {
+      "country": "United States",
+      "countryCode": "US",
+      "flagEmoji": "🇺🇸",
+      "flagCode": "US"
+    },
+    "Bethanie Mattek-Sands": {
+      "country": "United States",
+      "countryCode": "US",
+      "flagEmoji": "🇺🇸",
+      "flagCode": "US"
+    },
+    "Betsy Nagelsen": {
+      "country": "United States",
+      "countryCode": "US",
+      "flagEmoji": "🇺🇸",
+      "flagCode": "US"
+    },
+    "Betty Ann Grubb Stuart": {
+      "country": "United States",
+      "countryCode": "US",
+      "flagEmoji": "🇺🇸",
+      "flagCode": "US"
+    },
+    "Betty Stöve": {
+      "country": "Netherlands",
+      "countryCode": "NL",
+      "flagEmoji": "🇳🇱",
+      "flagCode": "NL"
+    },
+    "Bianca Andreescu": {
+      "country": "Canada",
+      "countryCode": "CA",
+      "flagEmoji": "🇨🇦",
+      "flagCode": "CA"
+    },
+    "Billie Jean King": {
+      "country": "United States",
+      "countryCode": "US",
+      "flagEmoji": "🇺🇸",
+      "flagCode": "US"
+    },
+    "Björn Borg": {
+      "country": "Sweden",
+      "countryCode": "SE",
+      "flagEmoji": "🇸🇪",
+      "flagCode": "SE"
+    },
+    "Bob Bryan": {
+      "country": "United States",
+      "countryCode": "US",
+      "flagEmoji": "🇺🇸",
+      "flagCode": "US"
+    },
+    "Bob Hewitt": {
+      "country": "South Africa",
+      "countryCode": "ZA",
+      "flagEmoji": "🇿🇦",
+      "flagCode": "ZA"
+    },
+    "Bob Lutz": {
+      "country": "United States",
+      "countryCode": "US",
+      "flagEmoji": "🇺🇸",
+      "flagCode": "US"
+    },
+    "Bob Maud": {
+      "country": "South Africa",
+      "countryCode": "ZA",
+      "flagEmoji": "🇿🇦",
+      "flagCode": "ZA"
+    },
+    "Boris Becker": {
+      "country": "Germany",
+      "countryCode": "DE",
+      "flagEmoji": "🇩🇪",
+      "flagCode": "DE"
+    },
+    "Brenda Schultz-McCarthy": {
+      "country": "Netherlands",
+      "countryCode": "NL",
+      "flagEmoji": "🇳🇱",
+      "flagCode": "NL"
+    },
+    "Brian Gottfried": {
+      "country": "United States",
+      "countryCode": "US",
+      "flagEmoji": "🇺🇸",
+      "flagCode": "US"
+    },
+    "Bruno Soares": {
+      "country": "Brazil",
+      "countryCode": "BR",
+      "flagEmoji": "🇧🇷",
+      "flagCode": "BR"
+    },
+    "Candy Reynolds": {
+      "country": "United States",
+      "countryCode": "US",
+      "flagEmoji": "🇺🇸",
+      "flagCode": "US"
+    },
+    "Cara Black": {
+      "country": "Zimbabwe",
+      "countryCode": "ZW",
+      "flagEmoji": "🇿🇼",
+      "flagCode": "ZW"
+    },
+    "Carlos Alcaraz": {
+      "country": "Spain",
+      "countryCode": "ES",
+      "flagEmoji": "🇪🇸",
+      "flagCode": "ES"
+    },
+    "Carly Gullickson": {
+      "country": "United States",
+      "countryCode": "US",
+      "flagEmoji": "🇺🇸",
+      "flagCode": "US"
+    },
+    "Caroline Garcia": {
+      "country": "France",
+      "countryCode": "FR",
+      "flagEmoji": "🇫🇷",
+      "flagCode": "FR"
+    },
+    "Caroline Wozniacki": {
+      "country": "Denmark",
+      "countryCode": "DK",
+      "flagEmoji": "🇩🇰",
+      "flagCode": "DK"
+    },
+    "Casey Dellacqua": {
+      "country": "Australia",
+      "countryCode": "AU",
+      "flagEmoji": "🇦🇺",
+      "flagCode": "AU"
+    },
+    "Casper Ruud": {
+      "country": "Norway",
+      "countryCode": "NO",
+      "flagEmoji": "🇳🇴",
+      "flagCode": "NO"
+    },
+    "Caty McNally": {
+      "country": "United States",
+      "countryCode": "US",
+      "flagEmoji": "🇺🇸",
+      "flagCode": "US"
+    },
+    "Chan Hao-ching": {
+      "country": "Chinese Taipei",
+      "countryCode": "TW",
+      "flagEmoji": "🇹🇼",
+      "flagCode": "TW"
+    },
+    "Chan Yung-jan": {
+      "country": "Chinese Taipei",
+      "countryCode": "TW",
+      "flagEmoji": "🇹🇼",
+      "flagCode": "TW"
+    },
+    "Chanda Rubin": {
+      "country": "United States",
+      "countryCode": "US",
+      "flagEmoji": "🇺🇸",
+      "flagCode": "US"
+    },
+    "Charles Pasarell": {
+      "country": "Puerto Rico",
+      "countryCode": "PR",
+      "flagEmoji": "🇵🇷",
+      "flagCode": "PR"
+    },
+    "Chris Evert": {
+      "country": "United States",
+      "countryCode": "US",
+      "flagEmoji": "🇺🇸",
+      "flagCode": "US"
+    },
+    "Christian Harrison": {
+      "country": "United States",
+      "countryCode": "US",
+      "flagEmoji": "🇺🇸",
+      "flagCode": "US"
+    },
+    "Chuang Chia-jung": {
+      "country": "Chinese Taipei",
+      "countryCode": "TW",
+      "flagEmoji": "🇹🇼",
+      "flagCode": "TW"
+    },
+    "Claudia Kohde-Kilsch": {
+      "country": "Germany",
+      "countryCode": "DE",
+      "flagEmoji": "🇩🇪",
+      "flagCode": "DE"
+    },
+    "Cliff Drysdale": {
+      "country": "South Africa",
+      "countryCode": "ZA",
+      "flagEmoji": "🇿🇦",
+      "flagCode": "ZA"
+    },
+    "Cliff Letcher": {
+      "country": "Australia",
+      "countryCode": "AU",
+      "flagEmoji": "🇦🇺",
+      "flagCode": "AU"
+    },
+    "CoCo Vandeweghe": {
+      "country": "United States",
+      "countryCode": "US",
+      "flagEmoji": "🇺🇸",
+      "flagCode": "US"
+    },
+    "Coco Gauff": {
+      "country": "United States",
+      "countryCode": "US",
+      "flagEmoji": "🇺🇸",
+      "flagCode": "US"
+    },
+    "Coco Vandeweghe": {
+      "country": "United States",
+      "countryCode": "US",
+      "flagEmoji": "🇺🇸",
+      "flagCode": "US"
+    },
+    "Cyril Suk": {
+      "country": "Czechia",
+      "countryCode": "CZ",
+      "flagEmoji": "🇨🇿",
+      "flagCode": "CZ"
+    },
+    "Cédric Pioline": {
+      "country": "France",
+      "countryCode": "FR",
+      "flagEmoji": "🇫🇷",
+      "flagCode": "FR"
+    },
+    "Danie Visser": {
+      "country": "South Africa",
+      "countryCode": "ZA",
+      "flagEmoji": "🇿🇦",
+      "flagCode": "ZA"
+    },
+    "Daniel Nestor": {
+      "country": "Canada",
+      "countryCode": "CA",
+      "flagEmoji": "🇨🇦",
+      "flagCode": "CA"
+    },
+    "Daniel Vacek": {
+      "country": "Czechia",
+      "countryCode": "CZ",
+      "flagEmoji": "🇨🇿",
+      "flagCode": "CZ"
+    },
+    "Daniela Hantuchová": {
+      "country": "Slovakia",
+      "countryCode": "SK",
+      "flagEmoji": "🇸🇰",
+      "flagCode": "SK"
+    },
+    "Daniil Medvedev": {
+      "country": "Russia",
+      "countryCode": "RU",
+      "flagEmoji": "🇷🇺",
+      "flagCode": "RU"
+    },
+    "Darlene Hard": {
+      "country": "United States",
+      "countryCode": "US",
+      "flagEmoji": "🇺🇸",
+      "flagCode": "US"
+    },
+    "David Pate": {
+      "country": "United States",
+      "countryCode": "US",
+      "flagEmoji": "🇺🇸",
+      "flagCode": "US"
+    },
+    "David Rikl": {
+      "country": "Czechia",
+      "countryCode": "CZ",
+      "flagEmoji": "🇨🇿",
+      "flagCode": "CZ"
+    },
+    "David Wheaton": {
+      "country": "United States",
+      "countryCode": "US",
+      "flagEmoji": "🇺🇸",
+      "flagCode": "US"
+    },
+    "Delina Boshoff": {
+      "country": "South Africa",
+      "countryCode": "ZA",
+      "flagEmoji": "🇿🇦",
+      "flagCode": "ZA"
+    },
+    "Dennis Ralston": {
+      "country": "United States",
+      "countryCode": "US",
+      "flagEmoji": "🇺🇸",
+      "flagCode": "US"
+    },
+    "Desirae Krawczyk": {
+      "country": "United States",
+      "countryCode": "US",
+      "flagEmoji": "🇺🇸",
+      "flagCode": "US"
+    },
+    "Dick Stockton": {
+      "country": "United States",
+      "countryCode": "US",
+      "flagEmoji": "🇺🇸",
+      "flagCode": "US"
+    },
+    "Dinara Safina": {
+      "country": "Russia",
+      "countryCode": "RU",
+      "flagEmoji": "🇷🇺",
+      "flagCode": "RU"
+    },
+    "Dominic Thiem": {
+      "country": "Austria",
+      "countryCode": "AT",
+      "flagEmoji": "🇦🇹",
+      "flagCode": "AT"
+    },
+    "Donald Johnson": {
+      "country": "United States",
+      "countryCode": "US",
+      "flagEmoji": "🇺🇸",
+      "flagCode": "US"
+    },
+    "Donald Young": {
+      "country": "United States",
+      "countryCode": "US",
+      "flagEmoji": "🇺🇸",
+      "flagCode": "US"
+    },
+    "Eduardo Schwank": {
+      "country": "Argentina",
+      "countryCode": "AR",
+      "flagEmoji": "🇦🇷",
+      "flagCode": "AR"
+    },
+    "Ekaterina Makarova": {
+      "country": "Russia",
+      "countryCode": "RU",
+      "flagEmoji": "🇷🇺",
+      "flagCode": "RU"
+    },
+    "Elena Dementieva": {
+      "country": "Russia",
+      "countryCode": "RU",
+      "flagEmoji": "🇷🇺",
+      "flagCode": "RU"
+    },
+    "Elena Likhovtseva": {
+      "country": "Russia",
+      "countryCode": "RU",
+      "flagEmoji": "🇷🇺",
+      "flagCode": "RU"
+    },
+    "Elena Rybakina": {
+      "country": "Kazakhstan",
+      "countryCode": "KZ",
+      "flagEmoji": "🇰🇿",
+      "flagCode": "KZ"
+    },
+    "Elena Vesnina": {
+      "country": "Russia",
+      "countryCode": "RU",
+      "flagEmoji": "🇷🇺",
+      "flagCode": "RU"
+    },
+    "Elise Mertens": {
+      "country": "Belgium",
+      "countryCode": "BE",
+      "flagEmoji": "🇧🇪",
+      "flagCode": "BE"
+    },
+    "Elizabeth Sayers Smylie": {
+      "country": "Australia",
+      "countryCode": "AU",
+      "flagEmoji": "🇦🇺",
+      "flagCode": "AU"
+    },
+    "Elizabeth Smylie": {
+      "country": "Australia",
+      "countryCode": "AU",
+      "flagEmoji": "🇦🇺",
+      "flagCode": "AU"
+    },
+    "Ellis Ferreira": {
+      "country": "South Africa",
+      "countryCode": "ZA",
+      "flagEmoji": "🇿🇦",
+      "flagCode": "ZA"
+    },
+    "Elna Reinach": {
+      "country": "South Africa",
+      "countryCode": "ZA",
+      "flagEmoji": "🇿🇦",
+      "flagCode": "ZA"
+    },
+    "Emilio Sánchez": {
+      "country": "Spain",
+      "countryCode": "ES",
+      "flagEmoji": "🇪🇸",
+      "flagCode": "ES"
+    },
+    "Emilio Sánchez Vicario": {
+      "country": "Spain",
+      "countryCode": "ES",
+      "flagEmoji": "🇪🇸",
+      "flagCode": "ES"
+    },
+    "Emma Raducanu": {
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "flagEmoji": "🇬🇧",
+      "flagCode": "GB"
+    },
+    "Erik van Dillen": {
+      "country": "United States",
+      "countryCode": "US",
+      "flagEmoji": "🇺🇸",
+      "flagCode": "US"
+    },
+    "Erin Routliffe": {
+      "country": "New Zealand",
+      "countryCode": "NZ",
+      "flagEmoji": "🇳🇿",
+      "flagCode": "NZ"
+    },
+    "Evonne Goolagong": {
+      "country": "Australia",
+      "countryCode": "AU",
+      "flagEmoji": "🇦🇺",
+      "flagCode": "AU"
+    },
+    "Feliciano López": {
+      "country": "Spain",
+      "countryCode": "ES",
+      "flagEmoji": "🇪🇸",
+      "flagCode": "ES"
+    },
+    "Ferdi Taygan": {
+      "country": "United States",
+      "countryCode": "US",
+      "flagEmoji": "🇺🇸",
+      "flagCode": "US"
+    },
+    "Flavia Pennetta": {
+      "country": "Italy",
+      "countryCode": "IT",
+      "flagEmoji": "🇮🇹",
+      "flagCode": "IT"
+    },
+    "Flavio Cobolli": {
+      "country": "Italy",
+      "countryCode": "IT",
+      "flagEmoji": "🇮🇹",
+      "flagCode": "IT"
+    },
+    "Françoise Dürr": {
+      "country": "France",
+      "countryCode": "FR",
+      "flagEmoji": "🇫🇷",
+      "flagCode": "FR"
+    },
+    "Fred Stolle": {
+      "country": "Australia",
+      "countryCode": "AU",
+      "flagEmoji": "🇦🇺",
+      "flagCode": "AU"
+    },
+    "Frew McMillan": {
+      "country": "South Africa",
+      "countryCode": "ZA",
+      "flagEmoji": "🇿🇦",
+      "flagCode": "ZA"
+    },
+    "Fritz Buehning": {
+      "country": "United States",
+      "countryCode": "US",
+      "flagEmoji": "🇺🇸",
+      "flagCode": "US"
+    },
+    "Gabriela Dabrowski": {
+      "country": "Canada",
+      "countryCode": "CA",
+      "flagEmoji": "🇨🇦",
+      "flagCode": "CA"
+    },
+    "Gabriela Sabatini": {
+      "country": "Argentina",
+      "countryCode": "AR",
+      "flagEmoji": "🇦🇷",
+      "flagCode": "AR"
+    },
+    "Gail Sherriff Chanfreau": {
+      "country": "Australia",
+      "countryCode": "AU",
+      "flagEmoji": "🇦🇺",
+      "flagCode": "AU"
+    },
+    "Geoff Masters": {
+      "country": "Australia",
+      "countryCode": "AU",
+      "flagEmoji": "🇦🇺",
+      "flagCode": "AU"
+    },
+    "Gerry Perry": {
+      "country": "United States",
+      "countryCode": "US",
+      "flagEmoji": "🇺🇸",
+      "flagCode": "US"
+    },
+    "Gigi Fernández": {
+      "country": "United States",
+      "countryCode": "US",
+      "flagEmoji": "🇺🇸",
+      "flagCode": "US"
+    },
+    "Gisela Dulko": {
+      "country": "Argentina",
+      "countryCode": "AR",
+      "flagEmoji": "🇦🇷",
+      "flagCode": "AR"
+    },
+    "Giuliana Olmos": {
+      "country": "Mexico",
+      "countryCode": "MX",
+      "flagEmoji": "🇲🇽",
+      "flagCode": "MX"
+    },
+    "Greer Stevens": {
+      "country": "South Africa",
+      "countryCode": "ZA",
+      "flagEmoji": "🇿🇦",
+      "flagCode": "ZA"
+    },
+    "Greg Rusedski": {
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "flagEmoji": "🇬🇧",
+      "flagCode": "GB"
+    },
+    "Guillermo García-López": {
+      "country": "Spain",
+      "countryCode": "ES",
+      "flagEmoji": "🇪🇸",
+      "flagCode": "ES"
+    },
+    "Guillermo Vilas": {
+      "country": "Argentina",
+      "countryCode": "AR",
+      "flagEmoji": "🇦🇷",
+      "flagCode": "AR"
+    },
+    "Hana Mandlikova": {
+      "country": "Australia",
+      "countryCode": "AU",
+      "flagEmoji": "🇦🇺",
+      "flagCode": "AU",
+      "yearOverrides": [
+        {
+          "fromYear": 1968,
+          "toYear": 1987,
+          "country": "Czechoslovakia",
+          "countryCode": null,
+          "flagCode": "CS",
+          "flagEmoji": null,
+          "flagAsset": "flags/historical/czechoslovakia.svg"
+        },
+        {
+          "fromYear": 1988,
+          "toYear": 2026,
+          "country": "Australia",
+          "countryCode": "AU",
+          "flagCode": "AU",
+          "flagEmoji": "🇦🇺"
+        }
+      ]
+    },
+    "Hana Mandlíková": {
+      "country": "Australia",
+      "countryCode": "AU",
+      "flagEmoji": "🇦🇺",
+      "flagCode": "AU",
+      "yearOverrides": [
+        {
+          "fromYear": 1968,
+          "toYear": 1987,
+          "country": "Czechoslovakia",
+          "countryCode": null,
+          "flagCode": "CS",
+          "flagEmoji": null,
+          "flagAsset": "flags/historical/czechoslovakia.svg"
+        },
+        {
+          "fromYear": 1988,
+          "toYear": 2026,
+          "country": "Australia",
+          "countryCode": "AU",
+          "flagCode": "AU",
+          "flagEmoji": "🇦🇺"
+        }
+      ]
+    },
+    "Hank Pfister": {
+      "country": "United States",
+      "countryCode": "US",
+      "flagEmoji": "🇺🇸",
+      "flagCode": "US"
+    },
+    "Harri Heliövaara": {
+      "country": "Finland",
+      "countryCode": "FI",
+      "flagEmoji": "🇫🇮",
+      "flagCode": "FI"
+    },
+    "Heinz Günthardt": {
+      "country": "Switzerland",
+      "countryCode": "CH",
+      "flagEmoji": "🇨🇭",
+      "flagCode": "CH"
+    },
+    "Helena Sukova": {
+      "country": "Czechia",
+      "countryCode": "CZ",
+      "flagEmoji": "🇨🇿",
+      "flagCode": "CZ",
+      "yearOverrides": [
+        {
+          "fromYear": 1968,
+          "toYear": 1992,
+          "country": "Czechoslovakia",
+          "countryCode": null,
+          "flagCode": "CS",
+          "flagEmoji": null,
+          "flagAsset": "flags/historical/czechoslovakia.svg"
+        },
+        {
+          "fromYear": 1993,
+          "toYear": 2026,
+          "country": "Czechia",
+          "countryCode": "CZ",
+          "flagCode": "CZ",
+          "flagEmoji": "🇨🇿"
+        }
+      ]
+    },
+    "Helena Suková": {
+      "country": "Czechia",
+      "countryCode": "CZ",
+      "flagEmoji": "🇨🇿",
+      "flagCode": "CZ",
+      "yearOverrides": [
+        {
+          "fromYear": 1968,
+          "toYear": 1992,
+          "country": "Czechoslovakia",
+          "countryCode": null,
+          "flagCode": "CS",
+          "flagEmoji": null,
+          "flagAsset": "flags/historical/czechoslovakia.svg"
+        },
+        {
+          "fromYear": 1993,
+          "toYear": 2026,
+          "country": "Czechia",
+          "countryCode": "CZ",
+          "flagCode": "CZ",
+          "flagEmoji": "🇨🇿"
+        }
+      ]
+    },
+    "Henri Leconte": {
+      "country": "France",
+      "countryCode": "FR",
+      "flagEmoji": "🇫🇷",
+      "flagCode": "FR"
+    },
+    "Horacio Zeballos": {
+      "country": "Argentina",
+      "countryCode": "AR",
+      "flagEmoji": "🇦🇷",
+      "flagCode": "AR"
+    },
+    "Horia Tecău": {
+      "country": "Romania",
+      "countryCode": "RO",
+      "flagEmoji": "🇷🇴",
+      "flagCode": "RO"
+    },
+    "Iga Swiatek": {
+      "country": "Poland",
+      "countryCode": "PL",
+      "flagEmoji": "🇵🇱",
+      "flagCode": "PL"
+    },
+    "Iga Świątek": {
+      "country": "Poland",
+      "countryCode": "PL",
+      "flagEmoji": "🇵🇱",
+      "flagCode": "PL"
+    },
+    "Ilana Kloss": {
+      "country": "South Africa",
+      "countryCode": "ZA",
+      "flagEmoji": "🇿🇦",
+      "flagCode": "ZA"
+    },
+    "Ilie Năstase": {
+      "country": "Romania",
+      "countryCode": "RO",
+      "flagEmoji": "🇷🇴",
+      "flagCode": "RO"
+    },
+    "Inés Gorrochategui": {
+      "country": "Argentina",
+      "countryCode": "AR",
+      "flagEmoji": "🇦🇷",
+      "flagCode": "AR"
+    },
+    "Ivan Lendl": {
+      "country": "Czechoslovakia",
+      "countryCode": null,
+      "flagEmoji": null,
+      "flagCode": "CS",
+      "flagAsset": "flags/historical/czechoslovakia.svg"
+    },
+    "Jacco Eltingh": {
+      "country": "Netherlands",
+      "countryCode": "NL",
+      "flagEmoji": "🇳🇱",
+      "flagCode": "NL"
+    },
+    "Jack Sock": {
+      "country": "United States",
+      "countryCode": "US",
+      "flagEmoji": "🇺🇸",
+      "flagCode": "US"
+    },
+    "Jaime Fillol": {
+      "country": "Chile",
+      "countryCode": "CL",
+      "flagEmoji": "🇨🇱",
+      "flagCode": "CL"
+    },
+    "Jakub Menšík": {
+      "country": "Czechia",
+      "countryCode": "CZ",
+      "flagEmoji": "🇨🇿",
+      "flagCode": "CZ"
+    },
+    "Jamie Murray": {
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "flagEmoji": "🇬🇧",
+      "flagCode": "GB"
+    },
+    "Jan Kodeš": {
+      "country": "Czechoslovakia",
+      "countryCode": null,
+      "flagEmoji": null,
+      "flagCode": "CS",
+      "flagAsset": "flags/historical/czechoslovakia.svg"
+    },
+    "Jana Novotná": {
+      "country": "Czechia",
+      "countryCode": "CZ",
+      "flagEmoji": "🇨🇿",
+      "flagCode": "CZ",
+      "yearOverrides": [
+        {
+          "fromYear": 1968,
+          "toYear": 1992,
+          "country": "Czechoslovakia",
+          "countryCode": null,
+          "flagCode": "CS",
+          "flagEmoji": null,
+          "flagAsset": "flags/historical/czechoslovakia.svg"
+        },
+        {
+          "fromYear": 1993,
+          "toYear": 2026,
+          "country": "Czechia",
+          "countryCode": "CZ",
+          "flagCode": "CZ",
+          "flagEmoji": "🇨🇿"
+        }
+      ]
+    },
+    "Janette Husárová": {
+      "country": "Slovakia",
+      "countryCode": "SK",
+      "flagEmoji": "🇸🇰",
+      "flagCode": "SK"
+    },
+    "Jannik Sinner": {
+      "country": "Italy",
+      "countryCode": "IT",
+      "flagEmoji": "🇮🇹",
+      "flagCode": "IT"
+    },
+    "Jared Palmer": {
+      "country": "United States",
+      "countryCode": "US",
+      "flagEmoji": "🇺🇸",
+      "flagCode": "US"
+    },
+    "Jean-Julien Rojer": {
+      "country": "Netherlands",
+      "countryCode": "NL",
+      "flagEmoji": "🇳🇱",
+      "flagCode": "NL"
+    },
+    "Jelena Jankovic": {
+      "country": "Serbia",
+      "countryCode": "RS",
+      "flagEmoji": "🇷🇸",
+      "flagCode": "RS"
+    },
+    "Jessica Pegula": {
+      "country": "United States",
+      "countryCode": "US",
+      "flagEmoji": "🇺🇸",
+      "flagCode": "US"
+    },
+    "Jeļena Ostapenko": {
+      "country": "Latvia",
+      "countryCode": "LV",
+      "flagEmoji": "🇱🇻",
+      "flagCode": "LV"
+    },
+    "Jill Hetherington": {
+      "country": "Canada",
+      "countryCode": "CA",
+      "flagEmoji": "🇨🇦",
+      "flagCode": "CA"
+    },
+    "Jim Courier": {
+      "country": "United States",
+      "countryCode": "US",
+      "flagEmoji": "🇺🇸",
+      "flagCode": "US"
+    },
+    "Jim Grabb": {
+      "country": "United States",
+      "countryCode": "US",
+      "flagEmoji": "🇺🇸",
+      "flagCode": "US"
+    },
+    "Jim Pugh": {
+      "country": "United States",
+      "countryCode": "US",
+      "flagEmoji": "🇺🇸",
+      "flagCode": "US"
+    },
+    "Jimmy Connors": {
+      "country": "United States",
+      "countryCode": "US",
+      "flagEmoji": "🇺🇸",
+      "flagCode": "US"
+    },
+    "Jiří Novák": {
+      "country": "Czechia",
+      "countryCode": "CZ",
+      "flagEmoji": "🇨🇿",
+      "flagCode": "CZ"
+    },
+    "JoAnne Russell": {
+      "country": "United States",
+      "countryCode": "US",
+      "flagEmoji": "🇺🇸",
+      "flagCode": "US"
+    },
+    "Joakim Nyström": {
+      "country": "Sweden",
+      "countryCode": "SE",
+      "flagEmoji": "🇸🇪",
+      "flagCode": "SE"
+    },
+    "Joe Salisbury": {
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "flagEmoji": "🇬🇧",
+      "flagCode": "GB"
+    },
+    "John Fitzgerald": {
+      "country": "Australia",
+      "countryCode": "AU",
+      "flagEmoji": "🇦🇺",
+      "flagCode": "AU"
+    },
+    "John McEnroe": {
+      "country": "United States",
+      "countryCode": "US",
+      "flagEmoji": "🇺🇸",
+      "flagCode": "US"
+    },
+    "John Newcombe": {
+      "country": "Australia",
+      "countryCode": "AU",
+      "flagEmoji": "🇦🇺",
+      "flagCode": "AU"
+    },
+    "John Peers": {
+      "country": "Australia",
+      "countryCode": "AU",
+      "flagEmoji": "🇦🇺",
+      "flagCode": "AU"
+    },
+    "Jonas Björkman": {
+      "country": "Sweden",
+      "countryCode": "SE",
+      "flagEmoji": "🇸🇪",
+      "flagCode": "SE"
+    },
+    "Jordan Thompson": {
+      "country": "Australia",
+      "countryCode": "AU",
+      "flagEmoji": "🇦🇺",
+      "flagCode": "AU"
+    },
+    "Juan Carlos Ferrero": {
+      "country": "Spain",
+      "countryCode": "ES",
+      "flagEmoji": "🇪🇸",
+      "flagCode": "ES"
+    },
+    "Juan Martín del Potro": {
+      "country": "Argentina",
+      "countryCode": "AR",
+      "flagEmoji": "🇦🇷",
+      "flagCode": "AR"
+    },
+    "Juan Sebastián Cabal": {
+      "country": "Colombia",
+      "countryCode": "CO",
+      "flagEmoji": "🇨🇴",
+      "flagCode": "CO"
+    },
+    "Judy Tegart Dalton": {
+      "country": "Australia",
+      "countryCode": "AU",
+      "flagEmoji": "🇦🇺",
+      "flagCode": "AU"
+    },
+    "Judy Tegart-Dalton": {
+      "country": "Australia",
+      "countryCode": "AU",
+      "flagEmoji": "🇦🇺",
+      "flagCode": "AU"
+    },
+    "Julian Knowle": {
+      "country": "Austria",
+      "countryCode": "AT",
+      "flagEmoji": "🇦🇹",
+      "flagCode": "AT"
+    },
+    "Julie Halard-Decugis": {
+      "country": "France",
+      "countryCode": "FR",
+      "flagEmoji": "🇫🇷",
+      "flagCode": "FR"
+    },
+    "Justine Henin": {
+      "country": "Belgium",
+      "countryCode": "BE",
+      "flagEmoji": "🇧🇪",
+      "flagCode": "BE"
+    },
+    "Jürgen Melzer": {
+      "country": "Austria",
+      "countryCode": "AT",
+      "flagEmoji": "🇦🇹",
+      "flagCode": "AT"
+    },
+    "Karel Nováček": {
+      "country": "Czechia",
+      "countryCode": "CZ",
+      "flagEmoji": "🇨🇿",
+      "flagCode": "CZ",
+      "yearOverrides": [
+        {
+          "fromYear": 1968,
+          "toYear": 1992,
+          "country": "Czechoslovakia",
+          "countryCode": null,
+          "flagCode": "CS",
+          "flagEmoji": null,
+          "flagAsset": "flags/historical/czechoslovakia.svg"
+        },
+        {
+          "fromYear": 1993,
+          "toYear": 2026,
+          "country": "Czechia",
+          "countryCode": "CZ",
+          "flagCode": "CZ",
+          "flagEmoji": "🇨🇿"
+        }
+      ]
+    },
+    "Karolina Pliskova": {
+      "country": "Czechia",
+      "countryCode": "CZ",
+      "flagEmoji": "🇨🇿",
+      "flagCode": "CZ"
+    },
+    "Karolína Muchová": {
+      "country": "Czechia",
+      "countryCode": "CZ",
+      "flagEmoji": "🇨🇿",
+      "flagCode": "CZ"
+    },
+    "Katarina Srebotnik": {
+      "country": "Slovenia",
+      "countryCode": "SI",
+      "flagEmoji": "🇸🇮",
+      "flagCode": "SI"
+    },
+    "Katerina Maleeva": {
+      "country": "Bulgaria",
+      "countryCode": "BG",
+      "flagEmoji": "🇧🇬",
+      "flagCode": "BG"
+    },
+    "Kateřina Siniaková": {
+      "country": "Czechia",
+      "countryCode": "CZ",
+      "flagEmoji": "🇨🇿",
+      "flagCode": "CZ"
+    },
+    "Kathy Jordan": {
+      "country": "United States",
+      "countryCode": "US",
+      "flagEmoji": "🇺🇸",
+      "flagCode": "US"
+    },
+    "Kei Nishikori": {
+      "country": "Japan",
+      "countryCode": "JP",
+      "flagEmoji": "🇯🇵",
+      "flagCode": "JP"
+    },
+    "Kelly Jones": {
+      "country": "United States",
+      "countryCode": "US",
+      "flagEmoji": "🇺🇸",
+      "flagCode": "US"
+    },
+    "Ken Flach": {
+      "country": "United States",
+      "countryCode": "US",
+      "flagEmoji": "🇺🇸",
+      "flagCode": "US"
+    },
+    "Ken Rosewall": {
+      "country": "Australia",
+      "countryCode": "AU",
+      "flagEmoji": "🇦🇺",
+      "flagCode": "AU"
+    },
+    "Kerry Melville": {
+      "country": "Australia",
+      "countryCode": "AU",
+      "flagEmoji": "🇦🇺",
+      "flagCode": "AU"
+    },
+    "Kerry Melville Reid": {
+      "country": "Australia",
+      "countryCode": "AU",
+      "flagEmoji": "🇦🇺",
+      "flagCode": "AU"
+    },
+    "Kevin Anderson": {
+      "country": "South Africa",
+      "countryCode": "ZA",
+      "flagEmoji": "🇿🇦",
+      "flagCode": "ZA"
+    },
+    "Kevin Curren": {
+      "country": "United States",
+      "countryCode": "US",
+      "flagEmoji": "🇺🇸",
+      "flagCode": "US",
+      "yearOverrides": [
+        {
+          "fromYear": 1979,
+          "toYear": 1984,
+          "country": "South Africa",
+          "countryCode": "ZA",
+          "flagCode": "ZA",
+          "flagEmoji": "🇿🇦"
+        },
+        {
+          "fromYear": 1985,
+          "toYear": 2026,
+          "country": "United States",
+          "countryCode": "US",
+          "flagCode": "US",
+          "flagEmoji": "🇺🇸"
+        }
+      ]
+    },
+    "Kevin Krawietz": {
+      "country": "Germany",
+      "countryCode": "DE",
+      "flagEmoji": "🇩🇪",
+      "flagCode": "DE"
+    },
+    "Kevin Ullyett": {
+      "country": "Zimbabwe",
+      "countryCode": "ZW",
+      "flagEmoji": "🇿🇼",
+      "flagCode": "ZW"
+    },
+    "Kim Clijsters": {
+      "country": "Belgium",
+      "countryCode": "BE",
+      "flagEmoji": "🇧🇪",
+      "flagCode": "BE"
+    },
+    "Kimberly Po": {
+      "country": "United States",
+      "countryCode": "US",
+      "flagEmoji": "🇺🇸",
+      "flagCode": "US"
+    },
+    "Kimberly Po-Messerli": {
+      "country": "United States",
+      "countryCode": "US",
+      "flagEmoji": "🇺🇸",
+      "flagCode": "US"
+    },
+    "Kirsten Flipkens": {
+      "country": "Belgium",
+      "countryCode": "BE",
+      "flagEmoji": "🇧🇪",
+      "flagCode": "BE"
+    },
+    "Kristina Mladenovic": {
+      "country": "France",
+      "countryCode": "FR",
+      "flagEmoji": "🇫🇷",
+      "flagCode": "FR"
+    },
+    "Květa Peschke": {
+      "country": "Czechia",
+      "countryCode": "CZ",
+      "flagEmoji": "🇨🇿",
+      "flagCode": "CZ"
+    },
+    "Larisa Neiland": {
+      "country": "Latvia",
+      "countryCode": "LV",
+      "flagEmoji": "🇱🇻",
+      "flagCode": "LV",
+      "yearOverrides": [
+        {
+          "fromYear": 1980,
+          "toYear": 1991,
+          "country": "Soviet Union",
+          "countryCode": null,
+          "flagCode": "SU",
+          "flagEmoji": null,
+          "flagAsset": "flags/historical/soviet-union.svg"
+        },
+        {
+          "fromYear": 1992,
+          "toYear": 2026,
+          "country": "Latvia",
+          "countryCode": "LV",
+          "flagCode": "LV",
+          "flagEmoji": "🇱🇻"
+        }
+      ]
+    },
+    "Larisa Savchenko-Neiland": {
+      "country": "Latvia",
+      "countryCode": "LV",
+      "flagEmoji": "🇱🇻",
+      "flagCode": "LV",
+      "yearOverrides": [
+        {
+          "fromYear": 1980,
+          "toYear": 1991,
+          "country": "Soviet Union",
+          "countryCode": null,
+          "flagCode": "SU",
+          "flagEmoji": null,
+          "flagAsset": "flags/historical/soviet-union.svg"
+        },
+        {
+          "fromYear": 1992,
+          "toYear": 2026,
+          "country": "Latvia",
+          "countryCode": "LV",
+          "flagCode": "LV",
+          "flagEmoji": "🇱🇻"
+        }
+      ]
+    },
+    "Laura Siegemund": {
+      "country": "Germany",
+      "countryCode": "DE",
+      "flagEmoji": "🇩🇪",
+      "flagCode": "DE"
+    },
+    "Leander Paes": {
+      "country": "India",
+      "countryCode": "IN",
+      "flagEmoji": "🇮🇳",
+      "flagCode": "IN"
+    },
+    "Leylah Fernandez": {
+      "country": "Canada",
+      "countryCode": "CA",
+      "flagEmoji": "🇨🇦",
+      "flagCode": "CA"
+    },
+    "Liezel Huber": {
+      "country": "United States",
+      "countryCode": "US",
+      "flagEmoji": "🇺🇸",
+      "flagCode": "US",
+      "yearOverrides": [
+        {
+          "fromYear": 1996,
+          "toYear": 2006,
+          "country": "South Africa",
+          "countryCode": "ZA",
+          "flagCode": "ZA",
+          "flagEmoji": "🇿🇦"
+        },
+        {
+          "fromYear": 2007,
+          "toYear": 2026,
+          "country": "United States",
+          "countryCode": "US",
+          "flagCode": "US",
+          "flagEmoji": "🇺🇸"
+        }
+      ]
+    },
+    "Lina Krasnoroutskaya": {
+      "country": "Russia",
+      "countryCode": "RU",
+      "flagEmoji": "🇷🇺",
+      "flagCode": "RU"
+    },
+    "Lindsay Davenport": {
+      "country": "United States",
+      "countryCode": "US",
+      "flagEmoji": "🇺🇸",
+      "flagCode": "US"
+    },
+    "Lisa Raymond": {
+      "country": "United States",
+      "countryCode": "US",
+      "flagEmoji": "🇺🇸",
+      "flagCode": "US"
+    },
+    "Lleyton Hewitt": {
+      "country": "Australia",
+      "countryCode": "AU",
+      "flagEmoji": "🇦🇺",
+      "flagCode": "AU"
+    },
+    "Lucie Hradecká": {
+      "country": "Czechia",
+      "countryCode": "CZ",
+      "flagEmoji": "🇨🇿",
+      "flagCode": "CZ"
+    },
+    "Lucie Šafářová": {
+      "country": "Czechia",
+      "countryCode": "CZ",
+      "flagEmoji": "🇨🇿",
+      "flagCode": "CZ"
+    },
+    "Lukáš Dlouhý": {
+      "country": "Czechia",
+      "countryCode": "CZ",
+      "flagEmoji": "🇨🇿",
+      "flagCode": "CZ"
+    },
+    "Lyudmyla Kichenok": {
+      "country": "Ukraine",
+      "countryCode": "UA",
+      "flagEmoji": "🇺🇦",
+      "flagCode": "UA"
+    },
+    "Madison Keys": {
+      "country": "United States",
+      "countryCode": "US",
+      "flagEmoji": "🇺🇸",
+      "flagCode": "US"
+    },
+    "Mahesh Bhupathi": {
+      "country": "India",
+      "countryCode": "IN",
+      "flagEmoji": "🇮🇳",
+      "flagCode": "IN"
+    },
+    "Manon Bollegraf": {
+      "country": "Netherlands",
+      "countryCode": "NL",
+      "flagEmoji": "🇳🇱",
+      "flagCode": "NL"
+    },
+    "Manuel Orantes": {
+      "country": "Spain",
+      "countryCode": "ES",
+      "flagEmoji": "🇪🇸",
+      "flagCode": "ES"
+    },
+    "Manuela Maleeva": {
+      "country": "Switzerland",
+      "countryCode": "CH",
+      "flagEmoji": "🇨🇭",
+      "flagCode": "CH",
+      "yearOverrides": [
+        {
+          "fromYear": 1982,
+          "toYear": 1989,
+          "country": "Bulgaria",
+          "countryCode": "BG",
+          "flagCode": "BG",
+          "flagEmoji": "🇧🇬"
+        },
+        {
+          "fromYear": 1990,
+          "toYear": 2026,
+          "country": "Switzerland",
+          "countryCode": "CH",
+          "flagCode": "CH",
+          "flagEmoji": "🇨🇭"
+        }
+      ]
+    },
+    "Marat Safin": {
+      "country": "Russia",
+      "countryCode": "RU",
+      "flagEmoji": "🇷🇺",
+      "flagCode": "RU"
+    },
+    "Marc López": {
+      "country": "Spain",
+      "countryCode": "ES",
+      "flagEmoji": "🇪🇸",
+      "flagCode": "ES"
+    },
+    "Marcel Granollers": {
+      "country": "Spain",
+      "countryCode": "ES",
+      "flagEmoji": "🇪🇸",
+      "flagCode": "ES"
+    },
+    "Marcelo Arévalo": {
+      "country": "El Salvador",
+      "countryCode": "SV",
+      "flagEmoji": "🇸🇻",
+      "flagCode": "SV"
+    },
+    "Marcelo Melo": {
+      "country": "Brazil",
+      "countryCode": "BR",
+      "flagEmoji": "🇧🇷",
+      "flagCode": "BR"
+    },
+    "Marcin Matkowski": {
+      "country": "Poland",
+      "countryCode": "PL",
+      "flagEmoji": "🇵🇱",
+      "flagCode": "PL"
+    },
+    "Margaret Court": {
+      "country": "Australia",
+      "countryCode": "AU",
+      "flagEmoji": "🇦🇺",
+      "flagCode": "AU"
+    },
+    "Margaret Smith Court": {
+      "country": "Australia",
+      "countryCode": "AU",
+      "flagEmoji": "🇦🇺",
+      "flagCode": "AU"
+    },
+    "Maria Bueno": {
+      "country": "Brazil",
+      "countryCode": "BR",
+      "flagEmoji": "🇧🇷",
+      "flagCode": "BR"
+    },
+    "Maria Sharapova": {
+      "country": "Russia",
+      "countryCode": "RU",
+      "flagEmoji": "🇷🇺",
+      "flagCode": "RU"
+    },
+    "Marin Čilić": {
+      "country": "Croatia",
+      "countryCode": "HR",
+      "flagEmoji": "🇭🇷",
+      "flagCode": "HR"
+    },
+    "Mariusz Fyrstenberg": {
+      "country": "Poland",
+      "countryCode": "PL",
+      "flagEmoji": "🇵🇱",
+      "flagCode": "PL"
+    },
+    "Mark Knowles": {
+      "country": "Bahamas",
+      "countryCode": "BS",
+      "flagEmoji": "🇧🇸",
+      "flagCode": "BS"
+    },
+    "Mark Philippoussis": {
+      "country": "Australia",
+      "countryCode": "AU",
+      "flagEmoji": "🇦🇺",
+      "flagCode": "AU"
+    },
+    "Mark Woodforde": {
+      "country": "Australia",
+      "countryCode": "AU",
+      "flagEmoji": "🇦🇺",
+      "flagCode": "AU"
+    },
+    "Martin Damm": {
+      "country": "Czechia",
+      "countryCode": "CZ",
+      "flagEmoji": "🇨🇿",
+      "flagCode": "CZ"
+    },
+    "Martina Hingis": {
+      "country": "Switzerland",
+      "countryCode": "CH",
+      "flagEmoji": "🇨🇭",
+      "flagCode": "CH"
+    },
+    "Martina Navratilova": {
+      "country": "United States",
+      "countryCode": "US",
+      "flagEmoji": "🇺🇸",
+      "flagCode": "US",
+      "yearOverrides": [
+        {
+          "fromYear": 1968,
+          "toYear": 1974,
+          "country": "Czechoslovakia",
+          "countryCode": null,
+          "flagCode": "CS",
+          "flagEmoji": null,
+          "flagAsset": "flags/historical/czechoslovakia.svg"
+        },
+        {
+          "fromYear": 1975,
+          "toYear": 2026,
+          "country": "United States",
+          "countryCode": "US",
+          "flagCode": "US",
+          "flagEmoji": "🇺🇸"
+        }
+      ]
+    },
+    "Marty Riessen": {
+      "country": "United States",
+      "countryCode": "US",
+      "flagEmoji": "🇺🇸",
+      "flagCode": "US"
+    },
+    "Mary Joe Fernández": {
+      "country": "United States",
+      "countryCode": "US",
+      "flagEmoji": "🇺🇸",
+      "flagCode": "US"
+    },
+    "Mary Pierce": {
+      "country": "France",
+      "countryCode": "FR",
+      "flagEmoji": "🇫🇷",
+      "flagCode": "FR"
+    },
+    "Mary-Ann Eisel": {
+      "country": "United States",
+      "countryCode": "US",
+      "flagEmoji": "🇺🇸",
+      "flagCode": "US"
+    },
+    "Mate Pavić": {
+      "country": "Croatia",
+      "countryCode": "HR",
+      "flagEmoji": "🇭🇷",
+      "flagCode": "HR"
+    },
+    "Mats Wilander": {
+      "country": "Sweden",
+      "countryCode": "SE",
+      "flagEmoji": "🇸🇪",
+      "flagCode": "SE"
+    },
+    "Matt Lucena": {
+      "country": "United States",
+      "countryCode": "US",
+      "flagEmoji": "🇺🇸",
+      "flagCode": "US"
+    },
+    "Matthew Ebden": {
+      "country": "Australia",
+      "countryCode": "AU",
+      "flagEmoji": "🇦🇺",
+      "flagCode": "AU"
+    },
+    "Max Mirnyi": {
+      "country": "Belarus",
+      "countryCode": "BY",
+      "flagEmoji": "🇧🇾",
+      "flagCode": "BY"
+    },
+    "Max Purcell": {
+      "country": "Australia",
+      "countryCode": "AU",
+      "flagEmoji": "🇦🇺",
+      "flagCode": "AU"
+    },
+    "Meghann Shaughnessy": {
+      "country": "United States",
+      "countryCode": "US",
+      "flagEmoji": "🇺🇸",
+      "flagCode": "US"
+    },
+    "Melanie Oudin": {
+      "country": "United States",
+      "countryCode": "US",
+      "flagEmoji": "🇺🇸",
+      "flagCode": "US"
+    },
+    "Mercedes Paz": {
+      "country": "Argentina",
+      "countryCode": "AR",
+      "flagEmoji": "🇦🇷",
+      "flagCode": "AR"
+    },
+    "Meredith McGrath": {
+      "country": "United States",
+      "countryCode": "US",
+      "flagEmoji": "🇺🇸",
+      "flagCode": "US"
+    },
+    "Michael Chang": {
+      "country": "United States",
+      "countryCode": "US",
+      "flagEmoji": "🇺🇸",
+      "flagCode": "US"
+    },
+    "Michael Stich": {
+      "country": "Germany",
+      "countryCode": "DE",
+      "flagEmoji": "🇩🇪",
+      "flagCode": "DE"
+    },
+    "Michael Venus": {
+      "country": "New Zealand",
+      "countryCode": "NZ",
+      "flagEmoji": "🇳🇿",
+      "flagCode": "NZ"
+    },
+    "Mike Bryan": {
+      "country": "United States",
+      "countryCode": "US",
+      "flagEmoji": "🇺🇸",
+      "flagCode": "US"
+    },
+    "Miloslav Mečíř": {
+      "country": "Czechoslovakia",
+      "countryCode": null,
+      "flagEmoji": null,
+      "flagCode": "CS",
+      "flagAsset": "flags/historical/czechoslovakia.svg"
+    },
+    "Monica Seles": {
+      "country": "United States",
+      "countryCode": "US",
+      "flagEmoji": "🇺🇸",
+      "flagCode": "US",
+      "yearOverrides": [
+        {
+          "fromYear": 1988,
+          "toYear": 1992,
+          "country": "Yugoslavia",
+          "countryCode": null,
+          "flagCode": "YU",
+          "flagEmoji": null,
+          "flagAsset": "flags/historical/yugoslavia.svg"
+        },
+        {
+          "fromYear": 1993,
+          "toYear": 2026,
+          "country": "United States",
+          "countryCode": "US",
+          "flagCode": "US",
+          "flagEmoji": "🇺🇸"
+        }
+      ]
+    },
+    "Nadia Petrova": {
+      "country": "Russia",
+      "countryCode": "RU",
+      "flagEmoji": "🇷🇺",
+      "flagCode": "RU"
+    },
+    "Nancy Richey": {
+      "country": "United States",
+      "countryCode": "US",
+      "flagEmoji": "🇺🇸",
+      "flagCode": "US"
+    },
+    "Naomi Osaka": {
+      "country": "Japan",
+      "countryCode": "JP",
+      "flagEmoji": "🇯🇵",
+      "flagCode": "JP"
+    },
+    "Natalia Zvereva": {
+      "country": "Belarus",
+      "countryCode": "BY",
+      "flagEmoji": "🇧🇾",
+      "flagCode": "BY",
+      "yearOverrides": [
+        {
+          "fromYear": 1988,
+          "toYear": 1991,
+          "country": "Soviet Union",
+          "countryCode": null,
+          "flagCode": "SU",
+          "flagEmoji": null,
+          "flagAsset": "flags/historical/soviet-union.svg"
+        },
+        {
+          "fromYear": 1992,
+          "toYear": 1992,
+          "country": "Commonwealth of Independent States",
+          "countryCode": null,
+          "flagCode": "CIS",
+          "flagEmoji": null,
+          "flagAsset": "flags/historical/cis.svg"
+        },
+        {
+          "fromYear": 1993,
+          "toYear": 2026,
+          "country": "Belarus",
+          "countryCode": "BY",
+          "flagCode": "BY",
+          "flagEmoji": "🇧🇾"
+        }
+      ]
+    },
+    "Natasha Zvereva": {
+      "country": "Belarus",
+      "countryCode": "BY",
+      "flagEmoji": "🇧🇾",
+      "flagCode": "BY",
+      "yearOverrides": [
+        {
+          "fromYear": 1988,
+          "toYear": 1991,
+          "country": "Soviet Union",
+          "countryCode": null,
+          "flagCode": "SU",
+          "flagEmoji": null,
+          "flagAsset": "flags/historical/soviet-union.svg"
+        },
+        {
+          "fromYear": 1992,
+          "toYear": 1992,
+          "country": "Commonwealth of Independent States",
+          "countryCode": null,
+          "flagCode": "CIS",
+          "flagEmoji": null,
+          "flagAsset": "flags/historical/cis.svg"
+        },
+        {
+          "fromYear": 1993,
+          "toYear": 2026,
+          "country": "Belarus",
+          "countryCode": "BY",
+          "flagCode": "BY",
+          "flagEmoji": "🇧🇾"
+        }
+      ]
+    },
+    "Nathalie Dechy": {
+      "country": "France",
+      "countryCode": "FR",
+      "flagEmoji": "🇫🇷",
+      "flagCode": "FR"
+    },
+    "Nathalie Tauziat": {
+      "country": "France",
+      "countryCode": "FR",
+      "flagEmoji": "🇫🇷",
+      "flagCode": "FR"
+    },
+    "Neal Skupski": {
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "flagEmoji": "🇬🇧",
+      "flagCode": "GB"
+    },
+    "Nenad Zimonjić": {
+      "country": "Serbia",
+      "countryCode": "RS",
+      "flagEmoji": "🇷🇸",
+      "flagCode": "RS"
+    },
+    "Nicklas Kulti": {
+      "country": "Sweden",
+      "countryCode": "SE",
+      "flagEmoji": "🇸🇪",
+      "flagCode": "SE"
+    },
+    "Nicolas Mahut": {
+      "country": "France",
+      "countryCode": "FR",
+      "flagEmoji": "🇫🇷",
+      "flagCode": "FR"
+    },
+    "Nicole Melichar": {
+      "country": "United States",
+      "countryCode": "US",
+      "flagEmoji": "🇺🇸",
+      "flagCode": "US"
+    },
+    "Nicole Provis": {
+      "country": "Australia",
+      "countryCode": "AU",
+      "flagEmoji": "🇦🇺",
+      "flagCode": "AU"
+    },
+    "Nikola Mektić": {
+      "country": "Croatia",
+      "countryCode": "HR",
+      "flagEmoji": "🇭🇷",
+      "flagCode": "HR"
+    },
+    "Nikola Pilić": {
+      "country": "Yugoslavia",
+      "countryCode": null,
+      "flagEmoji": null,
+      "flagCode": "YU",
+      "flagAsset": "flags/historical/yugoslavia.svg"
+    },
+    "Novak Djokovic": {
+      "country": "Serbia",
+      "countryCode": "RS",
+      "flagEmoji": "🇷🇸",
+      "flagCode": "RS"
+    },
+    "Olga Morozova": {
+      "country": "Soviet Union",
+      "countryCode": null,
+      "flagEmoji": null,
+      "flagCode": "SU",
+      "flagAsset": "flags/historical/soviet-union.svg"
+    },
+    "Ons Jabeur": {
+      "country": "Tunisia",
+      "countryCode": "TN",
+      "flagEmoji": "🇹🇳",
+      "flagCode": "TN"
+    },
+    "Owen Davidson": {
+      "country": "Australia",
+      "countryCode": "AU",
+      "flagEmoji": "🇦🇺",
+      "flagCode": "AU"
+    },
+    "Pablo Albano": {
+      "country": "Argentina",
+      "countryCode": "AR",
+      "flagEmoji": "🇦🇷",
+      "flagCode": "AR"
+    },
+    "Pablo Carreño Busta": {
+      "country": "Spain",
+      "countryCode": "ES",
+      "flagEmoji": "🇪🇸",
+      "flagCode": "ES"
+    },
+    "Pam Shriver": {
+      "country": "United States",
+      "countryCode": "US",
+      "flagEmoji": "🇺🇸",
+      "flagCode": "US"
+    },
+    "Pam Teeguarden": {
+      "country": "United States",
+      "countryCode": "US",
+      "flagEmoji": "🇺🇸",
+      "flagCode": "US"
+    },
+    "Paola Suárez": {
+      "country": "Argentina",
+      "countryCode": "AR",
+      "flagEmoji": "🇦🇷",
+      "flagCode": "AR"
+    },
+    "Patricio Cornejo": {
+      "country": "Chile",
+      "countryCode": "CL",
+      "flagEmoji": "🇨🇱",
+      "flagCode": "CL"
+    },
+    "Patrick Galbraith": {
+      "country": "United States",
+      "countryCode": "US",
+      "flagEmoji": "🇺🇸",
+      "flagCode": "US"
+    },
+    "Patrick McEnroe": {
+      "country": "United States",
+      "countryCode": "US",
+      "flagEmoji": "🇺🇸",
+      "flagCode": "US"
+    },
+    "Patrick Rafter": {
+      "country": "Australia",
+      "countryCode": "AU",
+      "flagEmoji": "🇦🇺",
+      "flagCode": "AU"
+    },
+    "Patty Fendick": {
+      "country": "United States",
+      "countryCode": "US",
+      "flagEmoji": "🇺🇸",
+      "flagCode": "US"
+    },
+    "Paul Annacone": {
+      "country": "United States",
+      "countryCode": "US",
+      "flagEmoji": "🇺🇸",
+      "flagCode": "US"
+    },
+    "Paul Haarhuis": {
+      "country": "Netherlands",
+      "countryCode": "NL",
+      "flagEmoji": "🇳🇱",
+      "flagCode": "NL"
+    },
+    "Paul Kronk": {
+      "country": "Australia",
+      "countryCode": "AU",
+      "flagEmoji": "🇦🇺",
+      "flagCode": "AU"
+    },
+    "Pavel Vízner": {
+      "country": "Czechia",
+      "countryCode": "CZ",
+      "flagEmoji": "🇨🇿",
+      "flagCode": "CZ"
+    },
+    "Pete Sampras": {
+      "country": "United States",
+      "countryCode": "US",
+      "flagEmoji": "🇺🇸",
+      "flagCode": "US"
+    },
+    "Peter Curtis": {
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "flagEmoji": "🇬🇧",
+      "flagCode": "GB"
+    },
+    "Peter Fleming": {
+      "country": "United States",
+      "countryCode": "US",
+      "flagEmoji": "🇺🇸",
+      "flagCode": "US"
+    },
+    "Peter McNamara": {
+      "country": "Australia",
+      "countryCode": "AU",
+      "flagEmoji": "🇦🇺",
+      "flagCode": "AU"
+    },
+    "Phil Dent": {
+      "country": "Australia",
+      "countryCode": "AU",
+      "flagEmoji": "🇦🇺",
+      "flagCode": "AU"
+    },
+    "Philipp Petzschner": {
+      "country": "Germany",
+      "countryCode": "DE",
+      "flagEmoji": "🇩🇪",
+      "flagCode": "DE"
+    },
+    "Pierre Barthès": {
+      "country": "France",
+      "countryCode": "FR",
+      "flagEmoji": "🇫🇷",
+      "flagCode": "FR"
+    },
+    "Pierre-Hugues Herbert": {
+      "country": "France",
+      "countryCode": "FR",
+      "flagEmoji": "🇫🇷",
+      "flagCode": "FR"
+    },
+    "Pieter Aldrich": {
+      "country": "South Africa",
+      "countryCode": "ZA",
+      "flagEmoji": "🇿🇦",
+      "flagCode": "ZA"
+    },
+    "Radek Štěpánek": {
+      "country": "Czechia",
+      "countryCode": "CZ",
+      "flagEmoji": "🇨🇿",
+      "flagCode": "CZ"
+    },
+    "Rafael Nadal": {
+      "country": "Spain",
+      "countryCode": "ES",
+      "flagEmoji": "🇪🇸",
+      "flagCode": "ES"
+    },
+    "Raffaella Reggi": {
+      "country": "Italy",
+      "countryCode": "IT",
+      "flagEmoji": "🇮🇹",
+      "flagCode": "IT"
+    },
+    "Rajeev Ram": {
+      "country": "United States",
+      "countryCode": "US",
+      "flagEmoji": "🇺🇸",
+      "flagCode": "US"
+    },
+    "Ray Ruffels": {
+      "country": "Australia",
+      "countryCode": "AU",
+      "flagEmoji": "🇦🇺",
+      "flagCode": "AU"
+    },
+    "Raúl Ramírez": {
+      "country": "Mexico",
+      "countryCode": "MX",
+      "flagEmoji": "🇲🇽",
+      "flagCode": "MX"
+    },
+    "Rennae Stubbs": {
+      "country": "Australia",
+      "countryCode": "AU",
+      "flagEmoji": "🇦🇺",
+      "flagCode": "AU"
+    },
+    "Renée Richards": {
+      "country": "United States",
+      "countryCode": "US",
+      "flagEmoji": "🇺🇸",
+      "flagCode": "US"
+    },
+    "Richey Reneberg": {
+      "country": "United States",
+      "countryCode": "US",
+      "flagEmoji": "🇺🇸",
+      "flagCode": "US"
+    },
+    "Rick Leach": {
+      "country": "United States",
+      "countryCode": "US",
+      "flagEmoji": "🇺🇸",
+      "flagCode": "US"
+    },
+    "Robert Farah": {
+      "country": "Colombia",
+      "countryCode": "CO",
+      "flagEmoji": "🇨🇴",
+      "flagCode": "CO"
+    },
+    "Robert Seguso": {
+      "country": "United States",
+      "countryCode": "US",
+      "flagEmoji": "🇺🇸",
+      "flagCode": "US"
+    },
+    "Roberta Vinci": {
+      "country": "Italy",
+      "countryCode": "IT",
+      "flagEmoji": "🇮🇹",
+      "flagCode": "IT"
+    },
+    "Robin Montgomery": {
+      "country": "United States",
+      "countryCode": "US",
+      "flagEmoji": "🇺🇸",
+      "flagCode": "US"
+    },
+    "Robin White": {
+      "country": "United States",
+      "countryCode": "US",
+      "flagEmoji": "🇺🇸",
+      "flagCode": "US"
+    },
+    "Rod Laver": {
+      "country": "Australia",
+      "countryCode": "AU",
+      "flagEmoji": "🇦🇺",
+      "flagCode": "AU"
+    },
+    "Roger Federer": {
+      "country": "Switzerland",
+      "countryCode": "CH",
+      "flagEmoji": "🇨🇭",
+      "flagCode": "CH"
+    },
+    "Roger Taylor": {
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "flagEmoji": "🇬🇧",
+      "flagCode": "GB"
+    },
+    "Rohan Bopanna": {
+      "country": "India",
+      "countryCode": "IN",
+      "flagEmoji": "🇮🇳",
+      "flagCode": "IN"
+    },
+    "Rosalyn Fairbank": {
+      "country": "South Africa",
+      "countryCode": "ZA",
+      "flagEmoji": "🇿🇦",
+      "flagCode": "ZA"
+    },
+    "Rosemary Casals": {
+      "country": "United States",
+      "countryCode": "US",
+      "flagEmoji": "🇺🇸",
+      "flagCode": "US"
+    },
+    "Rosie Casals": {
+      "country": "United States",
+      "countryCode": "US",
+      "flagEmoji": "🇺🇸",
+      "flagCode": "US"
+    },
+    "Roy Emerson": {
+      "country": "Australia",
+      "countryCode": "AU",
+      "flagEmoji": "🇦🇺",
+      "flagCode": "AU"
+    },
+    "Sam Querrey": {
+      "country": "United States",
+      "countryCode": "US",
+      "flagEmoji": "🇺🇸",
+      "flagCode": "US"
+    },
+    "Samantha Stosur": {
+      "country": "Australia",
+      "countryCode": "AU",
+      "flagEmoji": "🇦🇺",
+      "flagCode": "AU"
+    },
+    "Sandon Stolle": {
+      "country": "Australia",
+      "countryCode": "AU",
+      "flagEmoji": "🇦🇺",
+      "flagCode": "AU"
+    },
+    "Sandrine Testud": {
+      "country": "France",
+      "countryCode": "FR",
+      "flagEmoji": "🇫🇷",
+      "flagCode": "FR"
+    },
+    "Sania Mirza": {
+      "country": "India",
+      "countryCode": "IN",
+      "flagEmoji": "🇮🇳",
+      "flagCode": "IN"
+    },
+    "Santiago González": {
+      "country": "Mexico",
+      "countryCode": "MX",
+      "flagEmoji": "🇲🇽",
+      "flagCode": "MX"
+    },
+    "Sara Errani": {
+      "country": "Italy",
+      "countryCode": "IT",
+      "flagEmoji": "🇮🇹",
+      "flagCode": "IT"
+    },
+    "Scott Davis": {
+      "country": "United States",
+      "countryCode": "US",
+      "flagEmoji": "🇺🇸",
+      "flagCode": "US"
+    },
+    "Serena Williams": {
+      "country": "United States",
+      "countryCode": "US",
+      "flagEmoji": "🇺🇸",
+      "flagCode": "US"
+    },
+    "Sergio Casal": {
+      "country": "Spain",
+      "countryCode": "ES",
+      "flagEmoji": "🇪🇸",
+      "flagCode": "ES"
+    },
+    "Sharon Walsh": {
+      "country": "United States",
+      "countryCode": "US",
+      "flagEmoji": "🇺🇸",
+      "flagCode": "US"
+    },
+    "Shelby Cannon": {
+      "country": "United States",
+      "countryCode": "US",
+      "flagEmoji": "🇺🇸",
+      "flagCode": "US"
+    },
+    "Sherwood Stewart": {
+      "country": "United States",
+      "countryCode": "US",
+      "flagEmoji": "🇺🇸",
+      "flagCode": "US"
+    },
+    "Simon Aspelin": {
+      "country": "Sweden",
+      "countryCode": "SE",
+      "flagEmoji": "🇸🇪",
+      "flagCode": "SE"
+    },
+    "Sloane Stephens": {
+      "country": "United States",
+      "countryCode": "US",
+      "flagEmoji": "🇺🇸",
+      "flagCode": "US"
+    },
+    "Slobodan Živojinović": {
+      "country": "Yugoslavia",
+      "countryCode": null,
+      "flagEmoji": null,
+      "flagCode": "YU",
+      "flagAsset": "flags/historical/yugoslavia.svg"
+    },
+    "Stan Smith": {
+      "country": "United States",
+      "countryCode": "US",
+      "flagEmoji": "🇺🇸",
+      "flagCode": "US"
+    },
+    "Stan Wawrinka": {
+      "country": "Switzerland",
+      "countryCode": "CH",
+      "flagEmoji": "🇨🇭",
+      "flagCode": "CH"
+    },
+    "Stefan Edberg": {
+      "country": "Sweden",
+      "countryCode": "SE",
+      "flagEmoji": "🇸🇪",
+      "flagCode": "SE"
+    },
+    "Stefanie Graf": {
+      "country": "Germany",
+      "countryCode": "DE",
+      "flagEmoji": "🇩🇪",
+      "flagCode": "DE"
+    },
+    "Steve Denton": {
+      "country": "United States",
+      "countryCode": "US",
+      "flagEmoji": "🇺🇸",
+      "flagCode": "US"
+    },
+    "Storm Sanders": {
+      "country": "Australia",
+      "countryCode": "AU",
+      "flagEmoji": "🇦🇺",
+      "flagCode": "AU"
+    },
+    "Svetlana Kuznetsova": {
+      "country": "Russia",
+      "countryCode": "RU",
+      "flagEmoji": "🇷🇺",
+      "flagCode": "RU"
+    },
+    "Sébastien Lareau": {
+      "country": "Canada",
+      "countryCode": "CA",
+      "flagEmoji": "🇨🇦",
+      "flagCode": "CA"
+    },
+    "Taylor Fritz": {
+      "country": "United States",
+      "countryCode": "US",
+      "flagEmoji": "🇺🇸",
+      "flagCode": "US"
+    },
+    "Taylor Townsend": {
+      "country": "United States",
+      "countryCode": "US",
+      "flagEmoji": "🇺🇸",
+      "flagCode": "US"
+    },
+    "Tim Pütz": {
+      "country": "Germany",
+      "countryCode": "DE",
+      "flagEmoji": "🇩🇪",
+      "flagCode": "DE"
+    },
+    "Todd Martin": {
+      "country": "United States",
+      "countryCode": "US",
+      "flagEmoji": "🇺🇸",
+      "flagCode": "US"
+    },
+    "Todd Woodbridge": {
+      "country": "Australia",
+      "countryCode": "AU",
+      "flagEmoji": "🇦🇺",
+      "flagCode": "AU"
+    },
+    "Tom Gullikson": {
+      "country": "United States",
+      "countryCode": "US",
+      "flagEmoji": "🇺🇸",
+      "flagCode": "US"
+    },
+    "Tom Nijssen": {
+      "country": "Netherlands",
+      "countryCode": "NL",
+      "flagEmoji": "🇳🇱",
+      "flagCode": "NL"
+    },
+    "Tom Okker": {
+      "country": "Netherlands",
+      "countryCode": "NL",
+      "flagEmoji": "🇳🇱",
+      "flagCode": "NL"
+    },
+    "Tomáš Šmíd": {
+      "country": "Czechia",
+      "countryCode": "CZ",
+      "flagEmoji": "🇨🇿",
+      "flagCode": "CZ"
+    },
+    "Tony Roche": {
+      "country": "Australia",
+      "countryCode": "AU",
+      "flagEmoji": "🇦🇺",
+      "flagCode": "AU"
+    },
+    "Tory Fretz": {
+      "country": "United States",
+      "countryCode": "US",
+      "flagEmoji": "🇺🇸",
+      "flagCode": "US"
+    },
+    "Tracy Austin": {
+      "country": "United States",
+      "countryCode": "US",
+      "flagEmoji": "🇺🇸",
+      "flagCode": "US"
+    },
+    "Travis Parrott": {
+      "country": "United States",
+      "countryCode": "US",
+      "flagEmoji": "🇺🇸",
+      "flagCode": "US"
+    },
+    "Tímea Babos": {
+      "country": "Hungary",
+      "countryCode": "HU",
+      "flagEmoji": "🇭🇺",
+      "flagCode": "HU"
+    },
+    "Van Winitsky": {
+      "country": "United States",
+      "countryCode": "US",
+      "flagEmoji": "🇺🇸",
+      "flagCode": "US"
+    },
+    "Vania King": {
+      "country": "United States",
+      "countryCode": "US",
+      "flagEmoji": "🇺🇸",
+      "flagCode": "US"
+    },
+    "Venus Williams": {
+      "country": "United States",
+      "countryCode": "US",
+      "flagEmoji": "🇺🇸",
+      "flagCode": "US"
+    },
+    "Vera Zvonareva": {
+      "country": "Russia",
+      "countryCode": "RU",
+      "flagEmoji": "🇷🇺",
+      "flagCode": "RU"
+    },
+    "Victor Amaya": {
+      "country": "United States",
+      "countryCode": "US",
+      "flagEmoji": "🇺🇸",
+      "flagCode": "US"
+    },
+    "Victoria Azarenka": {
+      "country": "Belarus",
+      "countryCode": "BY",
+      "flagEmoji": "🇧🇾",
+      "flagCode": "BY"
+    },
+    "Virginia Ruano Pascual": {
+      "country": "Spain",
+      "countryCode": "ES",
+      "flagEmoji": "🇪🇸",
+      "flagCode": "ES"
+    },
+    "Virginia Wade": {
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "flagEmoji": "🇬🇧",
+      "flagCode": "GB"
+    },
+    "Vitas Gerulaitis": {
+      "country": "United States",
+      "countryCode": "US",
+      "flagEmoji": "🇺🇸",
+      "flagCode": "US"
+    },
+    "Wayne Black": {
+      "country": "Zimbabwe",
+      "countryCode": "ZW",
+      "flagEmoji": "🇿🇼",
+      "flagCode": "ZW"
+    },
+    "Wendy Turnbull": {
+      "country": "Australia",
+      "countryCode": "AU",
+      "flagEmoji": "🇦🇺",
+      "flagCode": "AU"
+    },
+    "Wesley Koolhof": {
+      "country": "Netherlands",
+      "countryCode": "NL",
+      "flagEmoji": "🇳🇱",
+      "flagCode": "NL"
+    },
+    "Xu Yifan": {
+      "country": "China",
+      "countryCode": "CN",
+      "flagEmoji": "🇨🇳",
+      "flagCode": "CN"
+    },
+    "Yannick Noah": {
+      "country": "France",
+      "countryCode": "FR",
+      "flagEmoji": "🇫🇷",
+      "flagCode": "FR"
+    },
+    "Yaroslava Shvedova": {
+      "country": "Kazakhstan",
+      "countryCode": "KZ",
+      "flagEmoji": "🇰🇿",
+      "flagCode": "KZ"
+    },
+    "Yevgeny Kafelnikov": {
+      "country": "Russia",
+      "countryCode": "RU",
+      "flagEmoji": "🇷🇺",
+      "flagCode": "RU"
+    },
+    "Zhang Shuai": {
+      "country": "China",
+      "countryCode": "CN",
+      "flagEmoji": "🇨🇳",
+      "flagCode": "CN"
+    },
+    "Édouard Roger-Vasselin": {
+      "country": "France",
+      "countryCode": "FR",
+      "flagEmoji": "🇫🇷",
+      "flagCode": "FR"
+    },
+    "Łukasz Kubot": {
+      "country": "Poland",
+      "countryCode": "PL",
+      "flagEmoji": "🇵🇱",
+      "flagCode": "PL"
+    },
+    "Łukáš Dlouhý": {
+      "country": "Czechia",
+      "countryCode": "CZ",
+      "flagEmoji": "🇨🇿",
+      "flagCode": "CZ"
+    }
+  },
+  "historicalFlagAssetsRequired": [
+    "flags/historical/czechoslovakia.svg",
+    "flags/historical/yugoslavia.svg",
+    "flags/historical/soviet-union.svg",
+    "flags/historical/cis.svg"
+  ],
+  "coverage": {
+    "uniquePlayers": 383,
+    "categories": [
+      "men_singles",
+      "women_singles",
+      "men_doubles",
+      "women_doubles",
+      "mixed_doubles"
+    ],
+    "yearRange": "1968–2026"
+  }
+}
