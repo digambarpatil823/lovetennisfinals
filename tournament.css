@@ -1,0 +1,188 @@
+/* =========================================================
+   LOVE TENNIS FINALS
+   Shared Grand Slam tournament page styles
+   ========================================================= */
+
+:root {
+  --green: #075e45;
+  --green-dark: #043f31;
+  --green-light: #eaf5f0;
+  --gold: #d9a928;
+  --cream: #faf9f5;
+  --white: #ffffff;
+  --text: #17211d;
+  --muted: #65716c;
+  --border: #e5e9e6;
+  --shadow: 0 10px 30px rgba(0, 50, 35, 0.07);
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: var(--cream);
+  color: var(--text);
+  font-family: "Inter", sans-serif;
+  line-height: 1.6;
+}
+a { color: inherit; text-decoration: none; }
+
+.site-header {
+  min-height: 72px;
+  padding: 16px max(24px, calc((100% - 1180px) / 2));
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  background: rgba(250,249,245,.96);
+  border-bottom: 1px solid var(--border);
+}
+.brand {
+  color: var(--green);
+  font: 800 20px "Outfit", sans-serif;
+  letter-spacing: -.4px;
+}
+.brand span { color: var(--gold); }
+.back-link { color: var(--green); font-size: 14px; font-weight: 700; }
+
+.page-shell { width: min(1180px, calc(100% - 48px)); margin: 0 auto; }
+.page-intro { padding: 64px 0 34px; }
+.eyebrow, .section-kicker {
+  margin: 0 0 10px;
+  color: var(--gold);
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+h1, h2 { font-family: "Outfit", sans-serif; }
+h1 {
+  margin: 0;
+  color: var(--green-dark);
+  font-size: clamp(42px, 7vw, 68px);
+  line-height: 1;
+  letter-spacing: -2px;
+}
+h1 span { color: var(--gold); }
+.intro-copy { max-width: 680px; margin: 18px 0 0; color: var(--muted); font-size: 17px; }
+
+.archive-panel, .history-note {
+  padding: 32px;
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  box-shadow: var(--shadow);
+}
+.archive-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  gap: 20px;
+}
+.archive-heading h2, .history-note h2 {
+  margin: 0;
+  color: var(--green-dark);
+  font-size: 30px;
+}
+.section-kicker { margin-bottom: 5px; }
+.year-filter { display: grid; gap: 5px; color: var(--muted); font-size: 12px; font-weight: 700; }
+.year-filter select, .search-box input {
+  min-height: 44px;
+  padding: 10px 13px;
+  color: var(--text);
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: 9px;
+  font: inherit;
+}
+.category-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 26px 0 18px;
+}
+.category-tab {
+  padding: 10px 14px;
+  color: var(--green);
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  font: 700 13px "Inter", sans-serif;
+  cursor: pointer;
+}
+.category-tab:hover, .category-tab[aria-selected="true"] {
+  color: #fff;
+  background: var(--green);
+  border-color: var(--green);
+}
+.search-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  margin-bottom: 14px;
+}
+.search-box { flex: 1; }
+.search-box input { width: 100%; }
+.result-count { margin: 0; color: var(--muted); font-size: 12px; white-space: nowrap; }
+.coverage-notice {
+  margin: 12px 0 18px;
+  padding: 13px 15px;
+  color: #775400;
+  background: #fff7dc;
+  border: 1px solid #f0dfaa;
+  border-radius: 10px;
+  font-size: 13px;
+}
+.table-wrap { overflow-x: auto; border: 1px solid var(--border); border-radius: 12px; }
+.results-table { width: 100%; border-collapse: collapse; min-width: 680px; }
+.results-table th, .results-table td {
+  padding: 15px 16px;
+  text-align: left;
+  vertical-align: top;
+  border-bottom: 1px solid var(--border);
+}
+.results-table th {
+  color: var(--green-dark);
+  background: #f4f8f5;
+  font-size: 12px;
+  letter-spacing: .5px;
+  text-transform: uppercase;
+}
+.results-table td { font-size: 14px; }
+.results-table tbody tr:last-child td { border-bottom: 0; }
+.results-table tbody tr:hover { background: #fbfdfb; }
+.year-cell { color: var(--green); font-weight: 800; white-space: nowrap; }
+.player-list { display: block; }
+.score-cell { font-variant-numeric: tabular-nums; white-space: nowrap; font-weight: 600; }
+.loading-cell, .empty-cell { padding: 28px !important; color: var(--muted); text-align: center !important; }
+.source-note { margin: 14px 0 0; color: var(--muted); font-size: 12px; }
+.history-note { margin: 26px 0 60px; }
+.history-note p { max-width: 850px; margin-bottom: 0; color: var(--muted); }
+.site-footer {
+  padding: 28px 20px;
+  text-align: center;
+  color: var(--muted);
+  border-top: 1px solid var(--border);
+  font-size: 13px;
+}
+.site-footer strong { color: var(--green); font: 800 18px "Outfit", sans-serif; }
+.site-footer p { margin: 5px 0 0; }
+.sr-only {
+  position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
+  overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0;
+}
+
+@media (max-width: 700px) {
+  .site-header { padding: 14px 16px; }
+  .brand { font-size: 17px; }
+  .back-link { font-size: 12px; }
+  .page-shell { width: min(100% - 28px, 1180px); }
+  .page-intro { padding: 42px 0 25px; }
+  .archive-panel, .history-note { padding: 20px 16px; border-radius: 15px; }
+  .archive-heading { align-items: stretch; flex-direction: column; }
+  .year-filter select { width: 100%; }
+  .category-tabs { gap: 7px; }
+  .category-tab { padding: 9px 11px; font-size: 12px; }
+  .search-row { align-items: stretch; flex-direction: column; }
+  .result-count { white-space: normal; }
+}
