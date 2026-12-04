@@ -57,37 +57,30 @@
   country.countryName || country.country || "Country not available"
 );
 
-    const flagCode = escapeHtml(country.flagCode || "");
-    let flagMarkup = "";
+  
+const flagCode = String(country.flagCode || "").toLowerCase();
+let flagMarkup = "";
 
-    if (country.flagEmoji) {
-      flagMarkup = `
-        <span class="player-flag"
-          role="img"
-          aria-label="${countryName}"
-          title="${countryName}">
-          ${country.flagEmoji}
-        </span>`;
-    } else if (country.flagAsset) {
-      const asset = escapeHtml(country.flagAsset);
+if (/^[a-z]{2}$/.test(flagCode)) {
+  const flagUrl = `https://flagcdn.com/w20/${flagCode}.png`;
 
-      flagMarkup = `
-        <img
-          class="player-flag player-flag-image"
-          src="${asset}"
-          alt="${countryName}"
-          title="${countryName}"
-          data-flag-code="${flagCode}"
-          loading="lazy">`;
-    } else {
-      flagMarkup = `
-        <span class="player-flag-code"
-          role="img"
-          aria-label="${countryName}"
-          title="${countryName}">
-          ${flagCode || "—"}
-        </span>`;
-    }
+  flagMarkup = `
+    <img
+      class="player-flag player-flag-image"
+      src="${flagUrl}"
+      alt="${countryName} flag"
+      title="${countryName}"
+      loading="lazy"
+      data-flag-code="${flagCode.toUpperCase()}"
+    >`;
+} else {
+  flagMarkup = `
+    <span class="player-flag-code"
+      title="${countryName}">
+      ${escapeHtml(flagCode || "—")}
+    </span>`;
+}
+
 
     return `
       <span class="player-item">
