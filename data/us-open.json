@@ -3124,11 +3124,836 @@
     }
   ]
 },
+  {
+  "id": "mixed_doubles",
+  "label": "Mixed Doubles",
+  "source": "Official US Open Mixed Doubles Champions archive: https://www.usopen.org/en_US/visit/history/xdchamps.html; historical Open Era finals list: https://en.wikipedia.org/wiki/List_of_US_Open_mixed_doubles_champions",
+  "records": [
     {
-      "id": "mixed_doubles",
-      "label": "Mixed Doubles",
-      "source": "https://www.usopen.org/en_US/visit/history/xdchamps.html",
-      "records": []
+      "year": 1968,
+      "champions": [
+        "Mary-Ann Eisel",
+        "Peter Curtis"
+      ],
+      "runnersUp": [
+        "Tory Fretz",
+        "Gerry Perry"
+      ],
+      "score": "6–4, 7–5",
+      "status": "completed",
+      "source": "US Open official Mixed Doubles Champions archive; Open Era finals list",
+      "note": "The 1968 result is from the U.S. Amateur Championships held at Longwood Cricket Club; mixed doubles was not part of the 1968 US Open."
+    },
+    {
+      "year": 1969,
+      "champions": [
+        "Margaret Court",
+        "Marty Riessen"
+      ],
+      "runnersUp": [
+        "Françoise Dürr",
+        "Dennis Ralston"
+      ],
+      "score": "6–4, 7–5",
+      "status": "completed",
+      "source": "US Open official Mixed Doubles Champions archive; Open Era finals list"
+    },
+    {
+      "year": 1970,
+      "champions": [
+        "Margaret Court",
+        "Marty Riessen"
+      ],
+      "runnersUp": [
+        "Judy Tegart Dalton",
+        "Frew McMillan"
+      ],
+      "score": "6–4, 6–4",
+      "status": "completed",
+      "source": "US Open official Mixed Doubles Champions archive; Open Era finals list"
+    },
+    {
+      "year": 1971,
+      "champions": [
+        "Billie Jean King",
+        "Owen Davidson"
+      ],
+      "runnersUp": [
+        "Betty Stöve",
+        "Bob Maud"
+      ],
+      "score": "6–3, 7–5",
+      "status": "completed",
+      "source": "US Open official Mixed Doubles Champions archive; Open Era finals list"
+    },
+    {
+      "year": 1972,
+      "champions": [
+        "Margaret Court",
+        "Marty Riessen"
+      ],
+      "runnersUp": [
+        "Rosemary Casals",
+        "Ilie Năstase"
+      ],
+      "score": "6–3, 7–5",
+      "status": "completed",
+      "source": "US Open official Mixed Doubles Champions archive; Open Era finals list"
+    },
+    {
+      "year": 1973,
+      "champions": [
+        "Billie Jean King",
+        "Owen Davidson"
+      ],
+      "runnersUp": [
+        "Margaret Court",
+        "Marty Riessen"
+      ],
+      "score": "6–3, 3–6, 7–6",
+      "status": "completed",
+      "source": "US Open official Mixed Doubles Champions archive; Open Era finals list"
+    },
+    {
+      "year": 1974,
+      "champions": [
+        "Pam Teeguarden",
+        "Geoff Masters"
+      ],
+      "runnersUp": [
+        "Chris Evert",
+        "Jimmy Connors"
+      ],
+      "score": "6–1, 7–6",
+      "status": "completed",
+      "source": "US Open official Mixed Doubles Champions archive; Open Era finals list"
+    },
+    {
+      "year": 1975,
+      "champions": [
+        "Rosemary Casals",
+        "Dick Stockton"
+      ],
+      "runnersUp": [
+        "Billie Jean King",
+        "Fred Stolle"
+      ],
+      "score": "6–3, 6–7, 6–3",
+      "status": "completed",
+      "source": "US Open official Mixed Doubles Champions archive; Open Era finals list"
+    },
+    {
+      "year": 1976,
+      "champions": [
+        "Billie Jean King",
+        "Phil Dent"
+      ],
+      "runnersUp": [
+        "Betty Stöve",
+        "Frew McMillan"
+      ],
+      "score": "3–6, 6–2, 7–5",
+      "status": "completed",
+      "source": "US Open official Mixed Doubles Champions archive; Open Era finals list"
+    },
+    {
+      "year": 1977,
+      "champions": [
+        "Betty Stöve",
+        "Frew McMillan"
+      ],
+      "runnersUp": [
+        "Billie Jean King",
+        "Vitas Gerulaitis"
+      ],
+      "score": "6–2, 3–6, 6–3",
+      "status": "completed",
+      "source": "US Open official Mixed Doubles Champions archive; Open Era finals list"
+    },
+    {
+      "year": 1978,
+      "champions": [
+        "Betty Stöve",
+        "Frew McMillan"
+      ],
+      "runnersUp": [
+        "Billie Jean King",
+        "Ray Ruffels"
+      ],
+      "score": "6–3, 7–6",
+      "status": "completed",
+      "source": "US Open official Mixed Doubles Champions archive; Open Era finals list"
+    },
+    {
+      "year": 1979,
+      "champions": [
+        "Greer Stevens",
+        "Bob Hewitt"
+      ],
+      "runnersUp": [
+        "Betty Stöve",
+        "Frew McMillan"
+      ],
+      "score": "6–3, 7–5",
+      "status": "completed",
+      "source": "US Open official Mixed Doubles Champions archive; Open Era finals list"
+    },
+    {
+      "year": 1980,
+      "champions": [
+        "Wendy Turnbull",
+        "Marty Riessen"
+      ],
+      "runnersUp": [
+        "Betty Stöve",
+        "Frew McMillan"
+      ],
+      "score": "7–5, 6–2",
+      "status": "completed",
+      "source": "US Open official Mixed Doubles Champions archive; Open Era finals list"
+    },
+    {
+      "year": 1981,
+      "champions": [
+        "Anne Smith",
+        "Kevin Curren"
+      ],
+      "runnersUp": [
+        "JoAnne Russell",
+        "Steve Denton"
+      ],
+      "score": "6–4, 7–6",
+      "status": "completed",
+      "source": "US Open official Mixed Doubles Champions archive; Open Era finals list"
+    },
+    {
+      "year": 1982,
+      "champions": [
+        "Anne Smith",
+        "Kevin Curren"
+      ],
+      "runnersUp": [
+        "Barbara Potter",
+        "Ferdi Taygan"
+      ],
+      "score": "6–7, 7–6, 7–6",
+      "status": "completed",
+      "source": "US Open official Mixed Doubles Champions archive; Open Era finals list"
+    },
+    {
+      "year": 1983,
+      "champions": [
+        "Elizabeth Sayers Smylie",
+        "John Fitzgerald"
+      ],
+      "runnersUp": [
+        "Barbara Potter",
+        "Ferdi Taygan"
+      ],
+      "score": "3–6, 6–3, 6–4",
+      "status": "completed",
+      "source": "US Open official Mixed Doubles Champions archive; Open Era finals list"
+    },
+    {
+      "year": 1984,
+      "champions": [
+        "Manuela Maleeva",
+        "Tom Gullikson"
+      ],
+      "runnersUp": [
+        "Elizabeth Sayers Smylie",
+        "John Fitzgerald"
+      ],
+      "score": "2–6, 7–5, 6–4",
+      "status": "completed",
+      "source": "US Open official Mixed Doubles Champions archive; Open Era finals list"
+    },
+    {
+      "year": 1985,
+      "champions": [
+        "Martina Navratilova",
+        "Heinz Günthardt"
+      ],
+      "runnersUp": [
+        "Elizabeth Sayers Smylie",
+        "John Fitzgerald"
+      ],
+      "score": "6–3, 6–4",
+      "status": "completed",
+      "source": "US Open official Mixed Doubles Champions archive; Open Era finals list"
+    },
+    {
+      "year": 1986,
+      "champions": [
+        "Raffaella Reggi",
+        "Sergio Casal"
+      ],
+      "runnersUp": [
+        "Martina Navratilova",
+        "Peter Fleming"
+      ],
+      "score": "6–4, 6–4",
+      "status": "completed",
+      "source": "US Open official Mixed Doubles Champions archive; Open Era finals list"
+    },
+    {
+      "year": 1987,
+      "champions": [
+        "Martina Navratilova",
+        "Emilio Sánchez Vicario"
+      ],
+      "runnersUp": [
+        "Betsy Nagelsen",
+        "Paul Annacone"
+      ],
+      "score": "6–4, 6–7, 7–6",
+      "status": "completed",
+      "source": "US Open official Mixed Doubles Champions archive; Open Era finals list"
+    },
+    {
+      "year": 1988,
+      "champions": [
+        "Jana Novotná",
+        "Jim Pugh"
+      ],
+      "runnersUp": [
+        "Elizabeth Sayers Smylie",
+        "Patrick McEnroe"
+      ],
+      "score": "7–5, 6–3",
+      "status": "completed",
+      "source": "US Open official Mixed Doubles Champions archive; Open Era finals list"
+    },
+    {
+      "year": 1989,
+      "champions": [
+        "Robin White",
+        "Shelby Cannon"
+      ],
+      "runnersUp": [
+        "Meredith McGrath",
+        "Rick Leach"
+      ],
+      "score": "3–6, 6–2, 7–5",
+      "status": "completed",
+      "source": "US Open official Mixed Doubles Champions archive; Open Era finals list"
+    },
+    {
+      "year": 1990,
+      "champions": [
+        "Elizabeth Sayers Smylie",
+        "Todd Woodbridge"
+      ],
+      "runnersUp": [
+        "Natalia Zvereva",
+        "Jim Pugh"
+      ],
+      "score": "6–4, 6–2",
+      "status": "completed",
+      "source": "US Open official Mixed Doubles Champions archive; Open Era finals list"
+    },
+    {
+      "year": 1991,
+      "champions": [
+        "Manon Bollegraf",
+        "Tom Nijssen"
+      ],
+      "runnersUp": [
+        "Arantxa Sánchez Vicario",
+        "Emilio Sánchez Vicario"
+      ],
+      "score": "6–2, 7–6",
+      "status": "completed",
+      "source": "US Open official Mixed Doubles Champions archive; Open Era finals list"
+    },
+    {
+      "year": 1992,
+      "champions": [
+        "Nicole Provis",
+        "Mark Woodforde"
+      ],
+      "runnersUp": [
+        "Helena Suková",
+        "Tom Nijssen"
+      ],
+      "score": "4–6, 6–3, 6–3",
+      "status": "completed",
+      "source": "US Open official Mixed Doubles Champions archive; Open Era finals list"
+    },
+    {
+      "year": 1993,
+      "champions": [
+        "Helena Suková",
+        "Todd Woodbridge"
+      ],
+      "runnersUp": [
+        "Martina Navratilova",
+        "Mark Woodforde"
+      ],
+      "score": "6–3, 7–6",
+      "status": "completed",
+      "source": "US Open official Mixed Doubles Champions archive; Open Era finals list"
+    },
+    {
+      "year": 1994,
+      "champions": [
+        "Elna Reinach",
+        "Patrick Galbraith"
+      ],
+      "runnersUp": [
+        "Jana Novotná",
+        "Todd Woodbridge"
+      ],
+      "score": "6–2, 6–4",
+      "status": "completed",
+      "source": "US Open official Mixed Doubles Champions archive; Open Era finals list"
+    },
+    {
+      "year": 1995,
+      "champions": [
+        "Meredith McGrath",
+        "Matt Lucena"
+      ],
+      "runnersUp": [
+        "Gigi Fernández",
+        "Cyril Suk"
+      ],
+      "score": "6–4, 6–4",
+      "status": "completed",
+      "source": "US Open official Mixed Doubles Champions archive; Open Era finals list"
+    },
+    {
+      "year": 1996,
+      "champions": [
+        "Lisa Raymond",
+        "Patrick Galbraith"
+      ],
+      "runnersUp": [
+        "Manon Bollegraf",
+        "Rick Leach"
+      ],
+      "score": "7–6, 7–6",
+      "status": "completed",
+      "source": "US Open official Mixed Doubles Champions archive; Open Era finals list"
+    },
+    {
+      "year": 1997,
+      "champions": [
+        "Manon Bollegraf",
+        "Rick Leach"
+      ],
+      "runnersUp": [
+        "Mercedes Paz",
+        "Pablo Albano"
+      ],
+      "score": "3–6, 7–5, 7–6(7–3)",
+      "status": "completed",
+      "source": "US Open official Mixed Doubles Champions archive; Open Era finals list"
+    },
+    {
+      "year": 1998,
+      "champions": [
+        "Serena Williams",
+        "Max Mirnyi"
+      ],
+      "runnersUp": [
+        "Lisa Raymond",
+        "Patrick Galbraith"
+      ],
+      "score": "6–2, 6–2",
+      "status": "completed",
+      "source": "US Open official Mixed Doubles Champions archive; Open Era finals list"
+    },
+    {
+      "year": 1999,
+      "champions": [
+        "Ai Sugiyama",
+        "Mahesh Bhupathi"
+      ],
+      "runnersUp": [
+        "Kimberly Po",
+        "Donald Johnson"
+      ],
+      "score": "6–4, 6–4",
+      "status": "completed",
+      "source": "US Open official Mixed Doubles Champions archive; Open Era finals list"
+    },
+    {
+      "year": 2000,
+      "champions": [
+        "Arantxa Sánchez Vicario",
+        "Jared Palmer"
+      ],
+      "runnersUp": [
+        "Anna Kournikova",
+        "Max Mirnyi"
+      ],
+      "score": "6–4, 6–3",
+      "status": "completed",
+      "source": "US Open official Mixed Doubles Champions archive; Open Era finals list"
+    },
+    {
+      "year": 2001,
+      "champions": [
+        "Rennae Stubbs",
+        "Todd Woodbridge"
+      ],
+      "runnersUp": [
+        "Lisa Raymond",
+        "Leander Paes"
+      ],
+      "score": "6–4, 5–7, 7–6",
+      "status": "completed",
+      "source": "US Open official Mixed Doubles Champions archive; Open Era finals list"
+    },
+    {
+      "year": 2002,
+      "champions": [
+        "Lisa Raymond",
+        "Mike Bryan"
+      ],
+      "runnersUp": [
+        "Katarina Srebotnik",
+        "Bob Bryan"
+      ],
+      "score": "7–6, 7–6",
+      "status": "completed",
+      "source": "US Open official Mixed Doubles Champions archive; Open Era finals list"
+    },
+    {
+      "year": 2003,
+      "champions": [
+        "Katarina Srebotnik",
+        "Bob Bryan"
+      ],
+      "runnersUp": [
+        "Lina Krasnoroutskaya",
+        "Daniel Nestor"
+      ],
+      "score": "5–7, 7–5, [10–5]",
+      "status": "completed",
+      "source": "US Open official Mixed Doubles Champions archive; Open Era finals list"
+    },
+    {
+      "year": 2004,
+      "champions": [
+        "Vera Zvonareva",
+        "Bob Bryan"
+      ],
+      "runnersUp": [
+        "Alicia Molik",
+        "Todd Woodbridge"
+      ],
+      "score": "6–3, 6–4",
+      "status": "completed",
+      "source": "US Open official Mixed Doubles Champions archive; Open Era finals list"
+    },
+    {
+      "year": 2005,
+      "champions": [
+        "Daniela Hantuchová",
+        "Mahesh Bhupathi"
+      ],
+      "runnersUp": [
+        "Katarina Srebotnik",
+        "Nenad Zimonjić"
+      ],
+      "score": "6–4, 6–2",
+      "status": "completed",
+      "source": "US Open official Mixed Doubles Champions archive; Open Era finals list"
+    },
+    {
+      "year": 2006,
+      "champions": [
+        "Martina Navratilova",
+        "Bob Bryan"
+      ],
+      "runnersUp": [
+        "Květa Peschke",
+        "Martin Damm"
+      ],
+      "score": "6–2, 6–3",
+      "status": "completed",
+      "source": "US Open official Mixed Doubles Champions archive; Open Era finals list"
+    },
+    {
+      "year": 2007,
+      "champions": [
+        "Victoria Azarenka",
+        "Max Mirnyi"
+      ],
+      "runnersUp": [
+        "Meghann Shaughnessy",
+        "Leander Paes"
+      ],
+      "score": "6–4, 7–6(8–6)",
+      "status": "completed",
+      "source": "US Open official Mixed Doubles Champions archive; Open Era finals list"
+    },
+    {
+      "year": 2008,
+      "champions": [
+        "Cara Black",
+        "Leander Paes"
+      ],
+      "runnersUp": [
+        "Liezel Huber",
+        "Jamie Murray"
+      ],
+      "score": "7–6(8–6), 6–4",
+      "status": "completed",
+      "source": "US Open official Mixed Doubles Champions archive; Open Era finals list"
+    },
+    {
+      "year": 2009,
+      "champions": [
+        "Carly Gullickson",
+        "Travis Parrott"
+      ],
+      "runnersUp": [
+        "Cara Black",
+        "Leander Paes"
+      ],
+      "score": "6–2, 6–4",
+      "status": "completed",
+      "source": "US Open official Mixed Doubles Champions archive; Open Era finals list"
+    },
+    {
+      "year": 2010,
+      "champions": [
+        "Liezel Huber",
+        "Bob Bryan"
+      ],
+      "runnersUp": [
+        "Květa Peschke",
+        "Aisam-ul-Haq Qureshi"
+      ],
+      "score": "6–4, 6–4",
+      "status": "completed",
+      "source": "US Open official Mixed Doubles Champions archive; Open Era finals list"
+    },
+    {
+      "year": 2011,
+      "champions": [
+        "Melanie Oudin",
+        "Jack Sock"
+      ],
+      "runnersUp": [
+        "Gisela Dulko",
+        "Eduardo Schwank"
+      ],
+      "score": "7–6, 4–6, [10–8]",
+      "status": "completed",
+      "source": "US Open official Mixed Doubles Champions archive; Open Era finals list"
+    },
+    {
+      "year": 2012,
+      "champions": [
+        "Ekaterina Makarova",
+        "Bruno Soares"
+      ],
+      "runnersUp": [
+        "Květa Peschke",
+        "Marcin Matkowski"
+      ],
+      "score": "6–7, 6–1, [12–10]",
+      "status": "completed",
+      "source": "US Open official Mixed Doubles Champions archive; Open Era finals list"
+    },
+    {
+      "year": 2013,
+      "champions": [
+        "Andrea Hlaváčková",
+        "Max Mirnyi"
+      ],
+      "runnersUp": [
+        "Abigail Spears",
+        "Santiago González"
+      ],
+      "score": "7–6(7–5), 6–3",
+      "status": "completed",
+      "source": "US Open official Mixed Doubles Champions archive; Open Era finals list"
+    },
+    {
+      "year": 2014,
+      "champions": [
+        "Sania Mirza",
+        "Bruno Soares"
+      ],
+      "runnersUp": [
+        "Abigail Spears",
+        "Santiago González"
+      ],
+      "score": "6–1, 2–6, [11–9]",
+      "status": "completed",
+      "source": "US Open official Mixed Doubles Champions archive; Open Era finals list"
+    },
+    {
+      "year": 2015,
+      "champions": [
+        "Martina Hingis",
+        "Leander Paes"
+      ],
+      "runnersUp": [
+        "Bethanie Mattek-Sands",
+        "Sam Querrey"
+      ],
+      "score": "6–4, 3–6, [10–7]",
+      "status": "completed",
+      "source": "US Open official Mixed Doubles Champions archive; Open Era finals list"
+    },
+    {
+      "year": 2016,
+      "champions": [
+        "Laura Siegemund",
+        "Mate Pavić"
+      ],
+      "runnersUp": [
+        "Coco Vandeweghe",
+        "Rajeev Ram"
+      ],
+      "score": "6–4, 6–4",
+      "status": "completed",
+      "source": "US Open official Mixed Doubles Champions archive; Open Era finals list"
+    },
+    {
+      "year": 2017,
+      "champions": [
+        "Martina Hingis",
+        "Jamie Murray"
+      ],
+      "runnersUp": [
+        "Chan Hao-ching",
+        "Michael Venus"
+      ],
+      "score": "6–1, 4–6, [10–8]",
+      "status": "completed",
+      "source": "US Open official Mixed Doubles Champions archive; Open Era finals list"
+    },
+    {
+      "year": 2018,
+      "champions": [
+        "Bethanie Mattek-Sands",
+        "Jamie Murray"
+      ],
+      "runnersUp": [
+        "Alicja Rosolska",
+        "Nikola Mektić"
+      ],
+      "score": "2–6, 6–3, [11–9]",
+      "status": "completed",
+      "source": "US Open official Mixed Doubles Champions archive; Open Era finals list"
+    },
+    {
+      "year": 2019,
+      "champions": [
+        "Bethanie Mattek-Sands",
+        "Jamie Murray"
+      ],
+      "runnersUp": [
+        "Chan Hao-ching",
+        "Michael Venus"
+      ],
+      "score": "6–2, 6–3",
+      "status": "completed",
+      "source": "US Open official Mixed Doubles Champions archive; Open Era finals list"
+    },
+    {
+      "year": 2020,
+      "champions": [],
+      "runnersUp": [],
+      "score": null,
+      "status": "not_held",
+      "note": "Mixed doubles was not held in 2020 due to COVID-19 pandemic restrictions.",
+      "source": "US Open 2020 tournament information"
+    },
+    {
+      "year": 2021,
+      "champions": [
+        "Desirae Krawczyk",
+        "Joe Salisbury"
+      ],
+      "runnersUp": [
+        "Giuliana Olmos",
+        "Marcelo Arévalo"
+      ],
+      "score": "7–5, 6–2",
+      "status": "completed",
+      "source": "US Open official Mixed Doubles Champions archive; Open Era finals list"
+    },
+    {
+      "year": 2022,
+      "champions": [
+        "Storm Sanders",
+        "John Peers"
+      ],
+      "runnersUp": [
+        "Kirsten Flipkens",
+        "Édouard Roger-Vasselin"
+      ],
+      "score": "4–6, 6–4, [10–7]",
+      "status": "completed",
+      "source": "US Open official Mixed Doubles Champions archive; Open Era finals list"
+    },
+    {
+      "year": 2023,
+      "champions": [
+        "Anna Danilina",
+        "Harri Heliövaara"
+      ],
+      "runnersUp": [
+        "Jessica Pegula",
+        "Austin Krajicek"
+      ],
+      "score": "6–3, 6–4",
+      "status": "completed",
+      "source": "US Open official Mixed Doubles Champions archive; Open Era finals list"
+    },
+    {
+      "year": 2024,
+      "champions": [
+        "Sara Errani",
+        "Andrea Vavassori"
+      ],
+      "runnersUp": [
+        "Taylor Townsend",
+        "Donald Young"
+      ],
+      "score": "7–6(7–0), 7–5",
+      "status": "completed",
+      "source": "US Open official Mixed Doubles Champions archive; Open Era finals list"
+    },
+    {
+      "year": 2025,
+      "champions": [
+        "Sara Errani",
+        "Andrea Vavassori"
+      ],
+      "runnersUp": [
+        "Iga Świątek",
+        "Casper Ruud"
+      ],
+      "score": "6–3, 5–7, [10–6]",
+      "status": "completed",
+      "source": "US Open official Mixed Doubles Champions archive; Open Era finals list",
+      "note": "Played under the revised US Open mixed doubles format."
+    },
+    {
+      "year": 2026,
+      "champions": [
+        "Karolína Muchová",
+        "Jakub Menšík"
+      ],
+      "runnersUp": [
+        "Belinda Bencic",
+        "Flavio Cobolli"
+      ],
+      "score": "6–3, 1–6, [10–6]",
+      "status": "completed",
+      "source": "US Open official Mixed Doubles Champions archive; Open Era finals list",
+      "note": "Played under the revised US Open mixed doubles format."
     }
+  ]
+}
   ]
 }
