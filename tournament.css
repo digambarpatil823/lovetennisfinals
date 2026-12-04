@@ -186,3 +186,90 @@ h1 span { color: var(--gold); }
   .search-row { align-items: stretch; flex-direction: column; }
   .result-count { white-space: normal; }
 }
+
+
+/* =====================================================
+   LOVE TENNIS FINALS — PLAYER COUNTRY FLAGS
+   ===================================================== */
+
+.player-list {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 5px;
+}
+
+.player-item {
+  display: inline-flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 7px;
+  min-height: 24px;
+  line-height: 1.45;
+}
+
+.player-name {
+  display: inline;
+}
+
+.player-flag {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 auto;
+  font-family: "Apple Color Emoji", "Segoe UI Emoji",
+    "Noto Color Emoji", sans-serif;
+  font-size: 18px;
+  line-height: 1;
+  cursor: help;
+  vertical-align: middle;
+}
+
+.player-flag-image {
+  width: 22px;
+  height: 15px;
+  object-fit: cover;
+  border: 1px solid rgba(0, 0, 0, 0.12);
+  border-radius: 2px;
+}
+
+.player-flag-code {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 25px;
+  height: 18px;
+  padding: 0 4px;
+  color: #52615b;
+  background: #eef2ef;
+  border: 1px solid #dce4df;
+  border-radius: 4px;
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: .3px;
+  cursor: help;
+}
+
+.player-country-name {
+  display: none;
+  color: var(--muted);
+  font-size: 11px;
+}
+
+.player-flag:focus-visible,
+.player-flag-code:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 2px;
+}
+
+/* Mobile display */
+@media (max-width: 700px) {
+  .player-item {
+    gap: 6px;
+  }
+
+  .player-country-name {
+    display: inline;
+  }
+}
+
