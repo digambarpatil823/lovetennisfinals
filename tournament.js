@@ -24,6 +24,11 @@
   dataUrl: "data/french-open-final.json",
   countriesUrl: "data/french-open-player-countries.json",
   sourceUrl: "https://www.rolandgarros.com/en-us/"
+},
+     "wimbledon": {
+  dataUrl: "data/wimbledon-final.json",
+  countriesUrl: "data/wimbledon-player-countries.json",
+  sourceUrl: "https://www.wimbledon.com/"
 }
   };
 
