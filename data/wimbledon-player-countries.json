@@ -1,0 +1,1742 @@
+{
+  "Agnieszka Radwanska": {
+    "country": "Poland",
+    "countryCode": "PL",
+    "flag": "🇵🇱"
+  },
+  "Ai Sugiyama": {
+    "country": "Japan",
+    "countryCode": "JP",
+    "flag": "🇯🇵"
+  },
+  "Alex Metreveli": {
+    "country": "Soviet Union",
+    "countryCode": null,
+    "flag": null
+  },
+  "Alexander Peya": {
+    "country": "Austria",
+    "countryCode": "AT",
+    "flag": "🇦🇹"
+  },
+  "Alexander Zverev": {
+    "country": "Germany",
+    "countryCode": "DE",
+    "flag": "🇩🇪"
+  },
+  "Alicia Molik": {
+    "country": "Australia",
+    "countryCode": "AU",
+    "flag": "🇦🇺"
+  },
+  "Amanda Anisimova": {
+    "country": "United States",
+    "countryCode": "US",
+    "flag": "🇺🇸"
+  },
+  "Amelie Mauresmo": {
+    "country": "France",
+    "countryCode": "FR",
+    "flag": "🇫🇷"
+  },
+  "Amélie Mauresmo": {
+    "country": "France",
+    "countryCode": "FR",
+    "flag": "🇫🇷"
+  },
+  "Anastasia Rodionova": {
+    "country": "Australia",
+    "countryCode": "AU",
+    "flag": "🇦🇺"
+  },
+  "Anders Järryd": {
+    "country": "Sweden",
+    "countryCode": "SE",
+    "flag": "🇸🇪"
+  },
+  "Andre Agassi": {
+    "country": "United States",
+    "countryCode": "US",
+    "flag": "🇺🇸"
+  },
+  "Andrea Hlavackova": {
+    "country": "Czech Republic",
+    "countryCode": "CZ",
+    "flag": "🇨🇿"
+  },
+  "Andrea Jaeger": {
+    "country": "United States",
+    "countryCode": "US",
+    "flag": "🇺🇸"
+  },
+  "Andrei Olhovskiy": {
+    "country": "Romania",
+    "countryCode": "RO",
+    "flag": "🇷🇴"
+  },
+  "Andy Murray": {
+    "country": "United Kingdom",
+    "countryCode": "GB",
+    "flag": "🇬🇧"
+  },
+  "Andy Ram": {
+    "country": "Israel",
+    "countryCode": "IL",
+    "flag": "🇮🇱"
+  },
+  "Andy Roddick": {
+    "country": "United States",
+    "countryCode": "US",
+    "flag": "🇺🇸"
+  },
+  "Angelique Kerber": {
+    "country": "Germany",
+    "countryCode": "DE",
+    "flag": "🇩🇪"
+  },
+  "Ann Jones": {
+    "country": "United Kingdom",
+    "countryCode": "GB",
+    "flag": "🇬🇧"
+  },
+  "Ann Kiyomura": {
+    "country": "United States",
+    "countryCode": "US",
+    "flag": "🇺🇸"
+  },
+  "Anna Kournikova": {
+    "country": "Russia",
+    "countryCode": "RU",
+    "flag": "🇷🇺"
+  },
+  "Anna-Lena Gronefeld": {
+    "country": "Germany",
+    "countryCode": "DE",
+    "flag": "🇩🇪"
+  },
+  "Anne Smith": {
+    "country": "United Kingdom",
+    "countryCode": "GB",
+    "flag": "🇬🇧"
+  },
+  "Arantxa Sanchez Vicario": {
+    "country": "Spain",
+    "countryCode": "ES",
+    "flag": "🇪🇸"
+  },
+  "Arantxa Sánchez Vicario": {
+    "country": "Spain",
+    "countryCode": "ES",
+    "flag": "🇪🇸"
+  },
+  "Arnaud Clément": {
+    "country": "France",
+    "countryCode": "FR",
+    "flag": "🇫🇷"
+  },
+  "Arthur Ashe": {
+    "country": "United States",
+    "countryCode": "US",
+    "flag": "🇺🇸"
+  },
+  "Ashleigh Barty": {
+    "country": "Australia",
+    "countryCode": "AU",
+    "flag": "🇦🇺"
+  },
+  "Balázs Taróczy": {
+    "country": "Hungary",
+    "countryCode": "HU",
+    "flag": "🇭🇺"
+  },
+  "Barbora Krejcikova": {
+    "country": "Czech Republic",
+    "countryCode": "CZ",
+    "flag": "🇨🇿"
+  },
+  "Barbora Strycova": {
+    "country": "Czech Republic",
+    "countryCode": "CZ",
+    "flag": "🇨🇿"
+  },
+  "Betsy Nagelsen": {
+    "country": "United States",
+    "countryCode": "US",
+    "flag": "🇺🇸"
+  },
+  "Betty Stove": {
+    "country": "Netherlands",
+    "countryCode": "NL",
+    "flag": "🇳🇱"
+  },
+  "Betty Stöve": {
+    "country": "Netherlands",
+    "countryCode": "NL",
+    "flag": "🇳🇱"
+  },
+  "Billie Jean King": {
+    "country": "United States",
+    "countryCode": "US",
+    "flag": "🇺🇸"
+  },
+  "Björn Borg": {
+    "country": "Sweden",
+    "countryCode": "SE",
+    "flag": "🇸🇪"
+  },
+  "Bob Bryan": {
+    "country": "United States",
+    "countryCode": "US",
+    "flag": "🇺🇸"
+  },
+  "Bob Hewitt": {
+    "country": "South Africa",
+    "countryCode": "ZA",
+    "flag": "🇿🇦"
+  },
+  "Bob Lutz": {
+    "country": "United States",
+    "countryCode": "US",
+    "flag": "🇺🇸"
+  },
+  "Boris Becker": {
+    "country": "Germany",
+    "countryCode": "DE",
+    "flag": "🇩🇪"
+  },
+  "Brian Gottfried": {
+    "country": "United States",
+    "countryCode": "US",
+    "flag": "🇺🇸"
+  },
+  "Bruno Soares": {
+    "country": "Brazil",
+    "countryCode": "BR",
+    "flag": "🇧🇷"
+  },
+  "Byron Black": {
+    "country": "Zimbabwe",
+    "countryCode": "ZW",
+    "flag": "🇿🇼"
+  },
+  "Cara Black": {
+    "country": "Zimbabwe",
+    "countryCode": "ZW",
+    "flag": "🇿🇼"
+  },
+  "Carlos Alcaraz": {
+    "country": "Spain",
+    "countryCode": "ES",
+    "flag": "🇪🇸"
+  },
+  "Casey Dellacqua": {
+    "country": "Australia",
+    "countryCode": "AU",
+    "flag": "🇦🇺"
+  },
+  "Chan Hao-ching": {
+    "country": "Chinese Taipei",
+    "countryCode": "TW",
+    "flag": "🇹🇼"
+  },
+  "Chan Yung-jan": {
+    "country": "Taiwan",
+    "countryCode": "TW",
+    "flag": "🇹🇼"
+  },
+  "Chris Evert": {
+    "country": "United States",
+    "countryCode": "US",
+    "flag": "🇺🇸"
+  },
+  "Chris Evert Lloyd": {
+    "country": "United States",
+    "countryCode": "US",
+    "flag": "🇺🇸"
+  },
+  "Chris Evert-Lloyd": {
+    "country": "United States",
+    "countryCode": "US",
+    "flag": "🇺🇸"
+  },
+  "Chris Lewis": {
+    "country": "New Zealand",
+    "countryCode": "NZ",
+    "flag": "🇳🇿"
+  },
+  "Claudia Kohde-Kilsch": {
+    "country": "Germany",
+    "countryCode": "DE",
+    "flag": "🇩🇪"
+  },
+  "Cliff Drysdale": {
+    "country": "South Africa",
+    "countryCode": "ZA",
+    "flag": "🇿🇦"
+  },
+  "Conchita Martínez": {
+    "country": "Spain",
+    "countryCode": "ES",
+    "flag": "🇪🇸"
+  },
+  "Corina Morariu": {
+    "country": "United States",
+    "countryCode": "US",
+    "flag": "🇺🇸"
+  },
+  "Cyril Suk": {
+    "country": "Czech Republic",
+    "countryCode": "CZ",
+    "flag": "🇨🇿"
+  },
+  "Cédric Pioline": {
+    "country": "France",
+    "countryCode": "FR",
+    "flag": "🇫🇷"
+  },
+  "Danie Visser": {
+    "country": "South Africa",
+    "countryCode": "ZA",
+    "flag": "🇿🇦"
+  },
+  "Daniel Nestor": {
+    "country": "Canada",
+    "countryCode": "CA",
+    "flag": "🇨🇦"
+  },
+  "Daniela Hantuchova": {
+    "country": "Slovakia",
+    "countryCode": "SK",
+    "flag": "🇸🇰"
+  },
+  "David Nalbandian": {
+    "country": "Argentina",
+    "countryCode": "AR",
+    "flag": "🇦🇷"
+  },
+  "David Pel": {
+    "country": "Netherlands",
+    "countryCode": "NL",
+    "flag": "🇳🇱"
+  },
+  "David Rikl": {
+    "country": "Czechia",
+    "countryCode": "CZ",
+    "flag": "🇨🇿"
+  },
+  "Dennis Ralston": {
+    "country": "United States",
+    "countryCode": "US",
+    "flag": "🇺🇸"
+  },
+  "Desirae Krawczyk": {
+    "country": "United States",
+    "countryCode": "US",
+    "flag": "🇺🇸"
+  },
+  "Dianne Fromholtz": {
+    "country": "Australia",
+    "countryCode": "AU",
+    "flag": "🇦🇺"
+  },
+  "Donald Johnson": {
+    "country": "United States",
+    "countryCode": "US",
+    "flag": "🇺🇸"
+  },
+  "Ekaterina Makarova": {
+    "country": "Russia",
+    "countryCode": "RU",
+    "flag": "🇷🇺"
+  },
+  "Elena Likhovtseva": {
+    "country": "Russia",
+    "countryCode": "RU",
+    "flag": "🇷🇺"
+  },
+  "Elena Rybakina": {
+    "country": "Kazakhstan",
+    "countryCode": "KZ",
+    "flag": "🇰🇿"
+  },
+  "Elena Tatarkova": {
+    "country": "Ukraine",
+    "countryCode": "UA",
+    "flag": "🇺🇦"
+  },
+  "Elena Vesnina": {
+    "country": "Russia",
+    "countryCode": "RU",
+    "flag": "🇷🇺"
+  },
+  "Elise Mertens": {
+    "country": "Belgium",
+    "countryCode": "BE",
+    "flag": "🇧🇪"
+  },
+  "Elizabeth Smylie": {
+    "country": "Australia",
+    "countryCode": "AU",
+    "flag": "🇦🇺"
+  },
+  "Emilio Sánchez": {
+    "country": "Spain",
+    "countryCode": "ES",
+    "flag": "🇪🇸"
+  },
+  "Erik Van Dillen": {
+    "country": "United States",
+    "countryCode": "US",
+    "flag": "🇺🇸"
+  },
+  "Erin Routliffe": {
+    "country": "New Zealand",
+    "countryCode": "NZ",
+    "flag": "🇳🇿"
+  },
+  "Eugenie Bouchard": {
+    "country": "Canada",
+    "countryCode": "CA",
+    "flag": "🇨🇦"
+  },
+  "Evonne Cawley": {
+    "country": "Australia",
+    "countryCode": "AU",
+    "flag": "🇦🇺"
+  },
+  "Evonne Goolagong": {
+    "country": "Australia",
+    "countryCode": "AU",
+    "flag": "🇦🇺"
+  },
+  "Fabrice Santoro": {
+    "country": "France",
+    "countryCode": "FR",
+    "flag": "🇫🇷"
+  },
+  "Francoise Durr": {
+    "country": "France",
+    "countryCode": "FR",
+    "flag": "🇫🇷"
+  },
+  "Françoise Dürr": {
+    "country": "France",
+    "countryCode": "FR",
+    "flag": "🇫🇷"
+  },
+  "Fred Stolle": {
+    "country": "Australia",
+    "countryCode": "AU",
+    "flag": "🇦🇺"
+  },
+  "Frederik Nielsen": {
+    "country": "Denmark",
+    "countryCode": "DK",
+    "flag": "🇩🇰"
+  },
+  "Frew McMillan": {
+    "country": "South Africa",
+    "countryCode": "ZA",
+    "flag": "🇿🇦"
+  },
+  "Gabriela Dabrowski": {
+    "country": "Canada",
+    "countryCode": "CA",
+    "flag": "🇨🇦"
+  },
+  "Gabriela Sabatini": {
+    "country": "Argentina",
+    "countryCode": "AR",
+    "flag": "🇦🇷"
+  },
+  "Garbiñe Muguruza": {
+    "country": "Spain",
+    "countryCode": "ES",
+    "flag": "🇪🇸"
+  },
+  "Gary Donnelly": {
+    "country": "United States",
+    "countryCode": "US",
+    "flag": "🇺🇸"
+  },
+  "Geoff Masters": {
+    "country": "Australia",
+    "countryCode": "AU",
+    "flag": "🇦🇺"
+  },
+  "Gigi Fernandez": {
+    "country": "United States",
+    "countryCode": "US",
+    "flag": "🇺🇸"
+  },
+  "Giuliana Olmos": {
+    "country": "Mexico",
+    "countryCode": "MX",
+    "flag": "🇲🇽"
+  },
+  "Goran Ivanišević": {
+    "country": "Croatia",
+    "countryCode": "HR",
+    "flag": "🇭🇷"
+  },
+  "Grant Connell": {
+    "country": "Canada",
+    "countryCode": "CA",
+    "flag": "🇨🇦"
+  },
+  "Greer Stevens": {
+    "country": "South Africa",
+    "countryCode": "ZA",
+    "flag": "🇿🇦"
+  },
+  "Gretchen Magers": {
+    "country": "United States",
+    "countryCode": "US",
+    "flag": "🇺🇸"
+  },
+  "Guo Hanyu": {
+    "country": "China",
+    "countryCode": "CN",
+    "flag": "🇨🇳"
+  },
+  "Hana Mandlikova": {
+    "country": "Czech Republic",
+    "countryCode": "CZ",
+    "flag": "🇨🇿"
+  },
+  "Harri Heliövaara": {
+    "country": "Finland",
+    "countryCode": "FI",
+    "flag": "🇫🇮"
+  },
+  "Harriet Dart": {
+    "country": "United Kingdom",
+    "countryCode": "GB",
+    "flag": "🇬🇧"
+  },
+  "Heather Watson": {
+    "country": "United Kingdom",
+    "countryCode": "GB",
+    "flag": "🇬🇧"
+  },
+  "Heinz Günthardt": {
+    "country": "Switzerland",
+    "countryCode": "CH",
+    "flag": "🇨🇭"
+  },
+  "Helen Gourlay": {
+    "country": "Canada",
+    "countryCode": "CA",
+    "flag": "🇨🇦"
+  },
+  "Helena Sukova": {
+    "country": "Czech Republic",
+    "countryCode": "CZ",
+    "flag": "🇨🇿"
+  },
+  "Henri Kontinen": {
+    "country": "Finland",
+    "countryCode": "FI",
+    "flag": "🇫🇮"
+  },
+  "Henry Patten": {
+    "country": "United Kingdom",
+    "countryCode": "GB",
+    "flag": "🇬🇧"
+  },
+  "Horacio Zeballos": {
+    "country": "Argentina",
+    "countryCode": "AR",
+    "flag": "🇦🇷"
+  },
+  "Horia Tecău": {
+    "country": "Romania",
+    "countryCode": "RO",
+    "flag": "🇷🇴"
+  },
+  "Hsieh Su-wei": {
+    "country": "Taiwan",
+    "countryCode": "TW",
+    "flag": "🇹🇼"
+  },
+  "Iga Swiatek": {
+    "country": "Poland",
+    "countryCode": "PL",
+    "flag": "🇵🇱"
+  },
+  "Ilie Nastase": {
+    "country": "Romania",
+    "countryCode": "RO",
+    "flag": "🇷🇴"
+  },
+  "Ilie Năstase": {
+    "country": "Romania",
+    "countryCode": "RO",
+    "flag": "🇷🇴"
+  },
+  "Ivan Dodig": {
+    "country": "Croatia",
+    "countryCode": "HR",
+    "flag": "🇭🇷"
+  },
+  "Ivan Lendl": {
+    "country": "Czech Republic",
+    "countryCode": "CZ",
+    "flag": "🇨🇿"
+  },
+  "Iveta Benesova": {
+    "country": "Czech Republic",
+    "countryCode": "CZ",
+    "flag": "🇨🇿"
+  },
+  "Jacco Eltingh": {
+    "country": "Netherlands",
+    "countryCode": "NL",
+    "flag": "🇳🇱"
+  },
+  "Jack Sock": {
+    "country": "United States",
+    "countryCode": "US",
+    "flag": "🇺🇸"
+  },
+  "Jamie Murray": {
+    "country": "United Kingdom",
+    "countryCode": "GB",
+    "flag": "🇬🇧"
+  },
+  "Jan Kodeš": {
+    "country": "Czech Republic",
+    "countryCode": "CZ",
+    "flag": "🇨🇿"
+  },
+  "Jan Zielinski": {
+    "country": "Poland",
+    "countryCode": "PL",
+    "flag": "🇵🇱"
+  },
+  "Jana Novotna": {
+    "country": "Czech Republic",
+    "countryCode": "CZ",
+    "flag": "🇨🇿"
+  },
+  "Jannik Sinner": {
+    "country": "Italy",
+    "countryCode": "IT",
+    "flag": "🇮🇹"
+  },
+  "Jared Palmer": {
+    "country": "United States",
+    "countryCode": "US",
+    "flag": "🇺🇸"
+  },
+  "Jasmine Paolini": {
+    "country": "Italy",
+    "countryCode": "IT",
+    "flag": "🇮🇹"
+  },
+  "Javier Frana": {
+    "country": "Argentina",
+    "countryCode": "AR",
+    "flag": "🇦🇷"
+  },
+  "Jean-Julien Rojer": {
+    "country": "Curaçao",
+    "countryCode": "CW",
+    "flag": "🇨🇼"
+  },
+  "Jelena Jankovic": {
+    "country": "Serbia",
+    "countryCode": "RS",
+    "flag": "🇷🇸"
+  },
+  "Jelena Ostapenko": {
+    "country": "Latvia",
+    "countryCode": "LV",
+    "flag": "🇱🇻"
+  },
+  "Jenny Byrne": {
+    "country": "Australia",
+    "countryCode": "AU",
+    "flag": "🇦🇺"
+  },
+  "Jeremy Bates": {
+    "country": "United Kingdom",
+    "countryCode": "GB",
+    "flag": "🇬🇧"
+  },
+  "Jie Zheng": {
+    "country": "China",
+    "countryCode": "CN",
+    "flag": "🇨🇳"
+  },
+  "Jim Courier": {
+    "country": "United States",
+    "countryCode": "US",
+    "flag": "🇺🇸"
+  },
+  "Jim Pugh": {
+    "country": "United States",
+    "countryCode": "US",
+    "flag": "🇺🇸"
+  },
+  "Jimmy Connors": {
+    "country": "United States",
+    "countryCode": "US",
+    "flag": "🇺🇸"
+  },
+  "Jiří Novák": {
+    "country": "Czechia",
+    "countryCode": "CZ",
+    "flag": "🇨🇿"
+  },
+  "Jo Durie": {
+    "country": "United Kingdom",
+    "countryCode": "GB",
+    "flag": "🇬🇧"
+  },
+  "Joakim Nyström": {
+    "country": "Sweden",
+    "countryCode": "SE",
+    "flag": "🇸🇪"
+  },
+  "JoAnne Russell": {
+    "country": "United States",
+    "countryCode": "US",
+    "flag": "🇺🇸"
+  },
+  "Joe Salisbury": {
+    "country": "United States",
+    "countryCode": "US",
+    "flag": "🇺🇸"
+  },
+  "John Alexander": {
+    "country": "Australia",
+    "countryCode": "AU",
+    "flag": "🇦🇺"
+  },
+  "John Austin": {
+    "country": "United States",
+    "countryCode": "US",
+    "flag": "🇺🇸"
+  },
+  "John Feaver": {
+    "country": "United Kingdom",
+    "countryCode": "GB",
+    "flag": "🇬🇧"
+  },
+  "John Fitzgerald": {
+    "country": "Australia",
+    "countryCode": "AU",
+    "flag": "🇦🇺"
+  },
+  "John James": {
+    "country": "Australia",
+    "countryCode": "AU",
+    "flag": "🇦🇺"
+  },
+  "John Lloyd": {
+    "country": "United Kingdom",
+    "countryCode": "GB",
+    "flag": "🇬🇧"
+  },
+  "John McEnroe": {
+    "country": "United States",
+    "countryCode": "US",
+    "flag": "🇺🇸"
+  },
+  "John Newcombe": {
+    "country": "United Kingdom",
+    "countryCode": "GB",
+    "flag": "🇬🇧"
+  },
+  "John Peers": {
+    "country": "Australia",
+    "countryCode": "AU",
+    "flag": "🇦🇺"
+  },
+  "Jonas Bjorkman": {
+    "country": "Sweden",
+    "countryCode": "SE",
+    "flag": "🇸🇪"
+  },
+  "Jonas Björkman": {
+    "country": "Sweden",
+    "countryCode": "SE",
+    "flag": "🇸🇪"
+  },
+  "Jonathan Marray": {
+    "country": "United Kingdom",
+    "countryCode": "GB",
+    "flag": "🇬🇧"
+  },
+  "Jonathan Stark": {
+    "country": "United States",
+    "countryCode": "US",
+    "flag": "🇺🇸"
+  },
+  "Joran Vliegen": {
+    "country": "Belgium",
+    "countryCode": "BE",
+    "flag": "🇧🇪"
+  },
+  "Jordan Thompson": {
+    "country": "Australia",
+    "countryCode": "AU",
+    "flag": "🇦🇺"
+  },
+  "Juan Sebastián Cabal": {
+    "country": "Colombia",
+    "countryCode": "CO",
+    "flag": "🇨🇴"
+  },
+  "Judy Dalton": {
+    "country": "Australia",
+    "countryCode": "AU",
+    "flag": "🇦🇺"
+  },
+  "Judy Tegart": {
+    "country": "Australia",
+    "countryCode": "AU",
+    "flag": "🇦🇺"
+  },
+  "Julian Cash": {
+    "country": "United Kingdom",
+    "countryCode": "GB",
+    "flag": "🇬🇧"
+  },
+  "Julian Knowle": {
+    "country": "Austria",
+    "countryCode": "AT",
+    "flag": "🇦🇹"
+  },
+  "Julie Halard-Decugis": {
+    "country": "France",
+    "countryCode": "FR",
+    "flag": "🇫🇷"
+  },
+  "Julien Benneteau": {
+    "country": "France",
+    "countryCode": "FR",
+    "flag": "🇫🇷"
+  },
+  "Jurgen Melzer": {
+    "country": "Austria",
+    "countryCode": "AT",
+    "flag": "🇦🇹"
+  },
+  "Justine Henin": {
+    "country": "Belgium",
+    "countryCode": "BE",
+    "flag": "🇧🇪"
+  },
+  "Jürgen Melzer": {
+    "country": "Austria",
+    "countryCode": "AT",
+    "flag": "🇦🇹"
+  },
+  "Karen Krantzcke": {
+    "country": "Australia",
+    "countryCode": "AU",
+    "flag": "🇦🇺"
+  },
+  "Karolina Muchova": {
+    "country": "Czech Republic",
+    "countryCode": "CZ",
+    "flag": "🇨🇿"
+  },
+  "Karolina Pliskova": {
+    "country": "Czechia",
+    "countryCode": "CZ",
+    "flag": "🇨🇿"
+  },
+  "Katarina Srebotnik": {
+    "country": "Slovenia",
+    "countryCode": "SI",
+    "flag": "🇸🇮"
+  },
+  "Katerina Siniakova": {
+    "country": "Czech Republic",
+    "countryCode": "CZ",
+    "flag": "🇨🇿"
+  },
+  "Kathy Jordan": {
+    "country": "United States",
+    "countryCode": "US",
+    "flag": "🇺🇸"
+  },
+  "Kazuko Sawamatsu": {
+    "country": "Japan",
+    "countryCode": "JP",
+    "flag": "🇯🇵"
+  },
+  "Kelly Jones": {
+    "country": "United States",
+    "countryCode": "US",
+    "flag": "🇺🇸"
+  },
+  "Ken Flach": {
+    "country": "United States",
+    "countryCode": "US",
+    "flag": "🇺🇸"
+  },
+  "Ken Fletcher": {
+    "country": "Australia",
+    "countryCode": "AU",
+    "flag": "🇦🇺"
+  },
+  "Ken Rosewall": {
+    "country": "Australia",
+    "countryCode": "AU",
+    "flag": "🇦🇺"
+  },
+  "Kent Kinnear": {
+    "country": "United States",
+    "countryCode": "US",
+    "flag": "🇺🇸"
+  },
+  "Kerry Reid": {
+    "country": "Australia",
+    "countryCode": "AU",
+    "flag": "🇦🇺"
+  },
+  "Kevin Anderson": {
+    "country": "South Africa",
+    "countryCode": "ZA",
+    "flag": "🇿🇦"
+  },
+  "Kevin Curren": {
+    "country": "United States",
+    "countryCode": "US",
+    "flag": "🇺🇸"
+  },
+  "Kevin Ullyett": {
+    "country": "Zimbabwe",
+    "countryCode": "ZW",
+    "flag": "🇿🇼"
+  },
+  "Kim Clijsters": {
+    "country": "Belgium",
+    "countryCode": "BE",
+    "flag": "🇧🇪"
+  },
+  "Kim Warwick": {
+    "country": "Australia",
+    "countryCode": "AU",
+    "flag": "🇦🇺"
+  },
+  "Kimberly Po": {
+    "country": "United States",
+    "countryCode": "US",
+    "flag": "🇺🇸"
+  },
+  "Kristina Mladenovic": {
+    "country": "France",
+    "countryCode": "FR",
+    "flag": "🇫🇷"
+  },
+  "Kveta Peschke": {
+    "country": "Czech Republic",
+    "countryCode": "CZ",
+    "flag": "🇨🇿"
+  },
+  "Larisa Neiland": {
+    "country": "Latvia",
+    "countryCode": "LV",
+    "flag": "🇱🇻"
+  },
+  "Larisa Savchenko": {
+    "country": "Latvia",
+    "countryCode": "LV",
+    "flag": "🇱🇻"
+  },
+  "Leander Paes": {
+    "country": "India",
+    "countryCode": "IN",
+    "flag": "🇮🇳"
+  },
+  "Leonardo Lavalle": {
+    "country": "Mexico",
+    "countryCode": "MX",
+    "flag": "🇲🇽"
+  },
+  "Leos Friedl": {
+    "country": "Czech Republic",
+    "countryCode": "CZ",
+    "flag": "🇨🇿"
+  },
+  "Liezel Huber": {
+    "country": "South Africa",
+    "countryCode": "ZA",
+    "flag": "🇿🇦"
+  },
+  "Linda Noskova": {
+    "country": "Czech Republic",
+    "countryCode": "CZ",
+    "flag": "🇨🇿"
+  },
+  "Lindsay Davenport": {
+    "country": "United States",
+    "countryCode": "US",
+    "flag": "🇺🇸"
+  },
+  "Lisa Raymond": {
+    "country": "United States",
+    "countryCode": "US",
+    "flag": "🇺🇸"
+  },
+  "Lleyton Hewitt": {
+    "country": "Australia",
+    "countryCode": "AU",
+    "flag": "🇦🇺"
+  },
+  "Lloyd Glasspool": {
+    "country": "United Kingdom",
+    "countryCode": "GB",
+    "flag": "🇬🇧"
+  },
+  "Lucie Hradecka": {
+    "country": "Czech Republic",
+    "countryCode": "CZ",
+    "flag": "🇨🇿"
+  },
+  "Luisa Stefani": {
+    "country": "Brazil",
+    "countryCode": "BR",
+    "flag": "🇧🇷"
+  },
+  "Lyudmyla Kichenok": {
+    "country": "Ukraine",
+    "countryCode": "UA",
+    "flag": "🇺🇦"
+  },
+  "Mahesh Bhupathi": {
+    "country": "India",
+    "countryCode": "IN",
+    "flag": "🇮🇳"
+  },
+  "Malivai Washington": {
+    "country": "United States",
+    "countryCode": "US",
+    "flag": "🇺🇸"
+  },
+  "Manon Bollegraf": {
+    "country": "Netherlands",
+    "countryCode": "NL",
+    "flag": "🇳🇱"
+  },
+  "Marc Polmans": {
+    "country": "Australia",
+    "countryCode": "AU",
+    "flag": "🇦🇺"
+  },
+  "Marcel Granollers": {
+    "country": "Spain",
+    "countryCode": "ES",
+    "flag": "🇪🇸"
+  },
+  "Marcelo Arevalo": {
+    "country": "El Salvador",
+    "countryCode": "SV",
+    "flag": "🇸🇻"
+  },
+  "Marcelo Arévalo": {
+    "country": "El Salvador",
+    "countryCode": "SV",
+    "flag": "🇸🇻"
+  },
+  "Marcelo Melo": {
+    "country": "Brazil",
+    "countryCode": "BR",
+    "flag": "🇧🇷"
+  },
+  "Margaret Court": {
+    "country": "Australia",
+    "countryCode": "AU",
+    "flag": "🇦🇺"
+  },
+  "Maria Sharapova": {
+    "country": "Russia",
+    "countryCode": "RU",
+    "flag": "🇷🇺"
+  },
+  "Marian de Swardt": {
+    "country": "South Africa",
+    "countryCode": "ZA",
+    "flag": "🇿🇦"
+  },
+  "Marin Čilić": {
+    "country": "Croatia",
+    "countryCode": "HR",
+    "flag": "🇭🇷"
+  },
+  "Marion Bartoli": {
+    "country": "France",
+    "countryCode": "FR",
+    "flag": "🇫🇷"
+  },
+  "Mark Edmondson": {
+    "country": "Australia",
+    "countryCode": "AU",
+    "flag": "🇦🇺"
+  },
+  "Mark Knowles": {
+    "country": "Bahamas",
+    "countryCode": "BS",
+    "flag": "🇧🇸"
+  },
+  "Mark Kratzmann": {
+    "country": "Australia",
+    "countryCode": "AU",
+    "flag": "🇦🇺"
+  },
+  "Mark Philippoussis": {
+    "country": "Australia",
+    "countryCode": "AU",
+    "flag": "🇦🇺"
+  },
+  "Mark Woodforde": {
+    "country": "Australia",
+    "countryCode": "AU",
+    "flag": "🇦🇺"
+  },
+  "Marketa Vondrousova": {
+    "country": "Czech Republic",
+    "countryCode": "CZ",
+    "flag": "🇨🇿"
+  },
+  "Martina Hingis": {
+    "country": "Switzerland",
+    "countryCode": "CH",
+    "flag": "🇨🇭"
+  },
+  "Martina Navratilova": {
+    "country": "United States",
+    "countryCode": "US",
+    "flag": "🇺🇸"
+  },
+  "Marty Riessen": {
+    "country": "United States",
+    "countryCode": "US",
+    "flag": "🇺🇸"
+  },
+  "Mary Pierce": {
+    "country": "France",
+    "countryCode": "FR",
+    "flag": "🇫🇷"
+  },
+  "Mate Pavic": {
+    "country": "Croatia",
+    "countryCode": "HR",
+    "flag": "🇭🇷"
+  },
+  "Mate Pavić": {
+    "country": "Croatia",
+    "countryCode": "HR",
+    "flag": "🇭🇷"
+  },
+  "Mats Wilander": {
+    "country": "Sweden",
+    "countryCode": "SE",
+    "flag": "🇸🇪"
+  },
+  "Matteo Berrettini": {
+    "country": "Italy",
+    "countryCode": "IT",
+    "flag": "🇮🇹"
+  },
+  "Matthew Ebden": {
+    "country": "Australia",
+    "countryCode": "AU",
+    "flag": "🇦🇺"
+  },
+  "Max Mirnyi": {
+    "country": "Belarus",
+    "countryCode": "BY",
+    "flag": "🇧🇾"
+  },
+  "Max Purcell": {
+    "country": "Australia",
+    "countryCode": "AU",
+    "flag": "🇦🇺"
+  },
+  "Meredith McGrath": {
+    "country": "United States",
+    "countryCode": "US",
+    "flag": "🇺🇸"
+  },
+  "Michael Stich": {
+    "country": "Germany",
+    "countryCode": "DE",
+    "flag": "🇩🇪"
+  },
+  "Michael Venus": {
+    "country": "United States",
+    "countryCode": "US",
+    "flag": "🇺🇸"
+  },
+  "Michaël Llodra": {
+    "country": "France",
+    "countryCode": "FR",
+    "flag": "🇫🇷"
+  },
+  "Mike Bryan": {
+    "country": "United States",
+    "countryCode": "US",
+    "flag": "🇺🇸"
+  },
+  "Milos Raonic": {
+    "country": "Canada",
+    "countryCode": "CA",
+    "flag": "🇨🇦"
+  },
+  "Mima Jaušovec": {
+    "country": "Slovenia",
+    "countryCode": "SI",
+    "flag": "🇸🇮"
+  },
+  "Mirjana Lucic": {
+    "country": "Croatia",
+    "countryCode": "HR",
+    "flag": "🇭🇷"
+  },
+  "Monica Niculescu": {
+    "country": "Romania",
+    "countryCode": "RO",
+    "flag": "🇷🇴"
+  },
+  "Monica Seles": {
+    "country": "United States",
+    "countryCode": "US",
+    "flag": "🇺🇸"
+  },
+  "Natasha Zvereva": {
+    "country": "Belarus",
+    "countryCode": "BY",
+    "flag": "🇧🇾"
+  },
+  "Nathalie Tauziat": {
+    "country": "France",
+    "countryCode": "FR",
+    "flag": "🇫🇷"
+  },
+  "Neal Skupski": {
+    "country": "United Kingdom",
+    "countryCode": "GB",
+    "flag": "🇬🇧"
+  },
+  "Nenad Zimonjic": {
+    "country": "Serbia",
+    "countryCode": "RS",
+    "flag": "🇷🇸"
+  },
+  "Nenad Zimonjić": {
+    "country": "Serbia",
+    "countryCode": "RS",
+    "flag": "🇷🇸"
+  },
+  "Nick Kyrgios": {
+    "country": "Australia",
+    "countryCode": "AU",
+    "flag": "🇦🇺"
+  },
+  "Nicolas Mahut": {
+    "country": "France",
+    "countryCode": "FR",
+    "flag": "🇫🇷"
+  },
+  "Nicole Arendt": {
+    "country": "United States",
+    "countryCode": "US",
+    "flag": "🇺🇸"
+  },
+  "Nicole Bradtke": {
+    "country": "Australia",
+    "countryCode": "AU",
+    "flag": "🇦🇺"
+  },
+  "Nicole Melichar": {
+    "country": "United States",
+    "countryCode": "US",
+    "flag": "🇺🇸"
+  },
+  "Nikola Mektić": {
+    "country": "Croatia",
+    "countryCode": "HR",
+    "flag": "🇭🇷"
+  },
+  "Novak Djokovic": {
+    "country": "Serbia",
+    "countryCode": "RS",
+    "flag": "🇷🇸"
+  },
+  "Olga Morozova": {
+    "country": "Russia",
+    "countryCode": "RU",
+    "flag": "🇷🇺"
+  },
+  "Oliver Marach": {
+    "country": "Austria",
+    "countryCode": "AT",
+    "flag": "🇦🇹"
+  },
+  "Ons Jabeur": {
+    "country": "Tunisia",
+    "countryCode": "TN",
+    "flag": "🇹🇳"
+  },
+  "Owen Davidson": {
+    "country": "Australia",
+    "countryCode": "AU",
+    "flag": "🇦🇺"
+  },
+  "Pam Shriver": {
+    "country": "United States",
+    "countryCode": "US",
+    "flag": "🇺🇸"
+  },
+  "Paola Suarez": {
+    "country": "Argentina",
+    "countryCode": "AR",
+    "flag": "🇦🇷"
+  },
+  "Pat Cash": {
+    "country": "Australia",
+    "countryCode": "AU",
+    "flag": "🇦🇺"
+  },
+  "Patrick Galbraith": {
+    "country": "United States",
+    "countryCode": "US",
+    "flag": "🇺🇸"
+  },
+  "Patrick Rafter": {
+    "country": "Australia",
+    "countryCode": "AU",
+    "flag": "🇦🇺"
+  },
+  "Patrik Kühnen": {
+    "country": "Germany",
+    "countryCode": "DE",
+    "flag": "🇩🇪"
+  },
+  "Patty Hogan": {
+    "country": "United States",
+    "countryCode": "US",
+    "flag": "🇺🇸"
+  },
+  "Paul Haarhuis": {
+    "country": "Netherlands",
+    "countryCode": "NL",
+    "flag": "🇳🇱"
+  },
+  "Paul Hanley": {
+    "country": "Australia",
+    "countryCode": "AU",
+    "flag": "🇦🇺"
+  },
+  "Paul McNamee": {
+    "country": "Australia",
+    "countryCode": "AU",
+    "flag": "🇦🇺"
+  },
+  "Peggy Michel": {
+    "country": "United States",
+    "countryCode": "US",
+    "flag": "🇺🇸"
+  },
+  "Peng Shuai": {
+    "country": "China",
+    "countryCode": "CN",
+    "flag": "🇨🇳"
+  },
+  "Pete Sampras": {
+    "country": "United States",
+    "countryCode": "US",
+    "flag": "🇺🇸"
+  },
+  "Peter Fleming": {
+    "country": "United States",
+    "countryCode": "US",
+    "flag": "🇺🇸"
+  },
+  "Peter McNamara": {
+    "country": "Australia",
+    "countryCode": "AU",
+    "flag": "🇦🇺"
+  },
+  "Petra Kvitova": {
+    "country": "Czech Republic",
+    "countryCode": "CZ",
+    "flag": "🇨🇿"
+  },
+  "Phil Dent": {
+    "country": "Australia",
+    "countryCode": "AU",
+    "flag": "🇦🇺"
+  },
+  "Philipp Petzschner": {
+    "country": "Germany",
+    "countryCode": "DE",
+    "flag": "🇩🇪"
+  },
+  "Pierre-Hugues Herbert": {
+    "country": "France",
+    "countryCode": "FR",
+    "flag": "🇫🇷"
+  },
+  "Pieter Aldrich": {
+    "country": "South Africa",
+    "countryCode": "ZA",
+    "flag": "🇿🇦"
+  },
+  "Rafael Nadal": {
+    "country": "Spain",
+    "countryCode": "ES",
+    "flag": "🇪🇸"
+  },
+  "Raven Klaasen": {
+    "country": "South Africa",
+    "countryCode": "ZA",
+    "flag": "🇿🇦"
+  },
+  "Raúl Ramírez": {
+    "country": "Mexico",
+    "countryCode": "MX",
+    "flag": "🇲🇽"
+  },
+  "Rennae Stubbs": {
+    "country": "Australia",
+    "countryCode": "AU",
+    "flag": "🇦🇺"
+  },
+  "Richard Krajicek": {
+    "country": "Netherlands",
+    "countryCode": "NL",
+    "flag": "🇳🇱"
+  },
+  "Rick Leach": {
+    "country": "United States",
+    "countryCode": "US",
+    "flag": "🇺🇸"
+  },
+  "Rinky Hijikata": {
+    "country": "Australia",
+    "countryCode": "AU",
+    "flag": "🇦🇺"
+  },
+  "Ritchie Renéberg": {
+    "country": "South Africa",
+    "countryCode": "ZA",
+    "flag": "🇿🇦"
+  },
+  "Robert Farah": {
+    "country": "Colombia",
+    "countryCode": "CO",
+    "flag": "🇨🇴"
+  },
+  "Robert Lindstedt": {
+    "country": "Sweden",
+    "countryCode": "SE",
+    "flag": "🇸🇪"
+  },
+  "Robert Seguso": {
+    "country": "United States",
+    "countryCode": "US",
+    "flag": "🇺🇸"
+  },
+  "Roberta Vinci": {
+    "country": "Italy",
+    "countryCode": "IT",
+    "flag": "🇮🇹"
+  },
+  "Rod Laver": {
+    "country": "Australia",
+    "countryCode": "AU",
+    "flag": "🇦🇺"
+  },
+  "Roger Federer": {
+    "country": "Switzerland",
+    "countryCode": "CH",
+    "flag": "🇨🇭"
+  },
+  "Roger Taylor": {
+    "country": "United Kingdom",
+    "countryCode": "GB",
+    "flag": "🇬🇧"
+  },
+  "Roscoe Tanner": {
+    "country": "United States",
+    "countryCode": "US",
+    "flag": "🇺🇸"
+  },
+  "Rosemary Casals": {
+    "country": "United States",
+    "countryCode": "US",
+    "flag": "🇺🇸"
+  },
+  "Rosie Casals": {
+    "country": "United States",
+    "countryCode": "US",
+    "flag": "🇺🇸"
+  },
+  "Ross Case": {
+    "country": "Australia",
+    "countryCode": "AU",
+    "flag": "🇦🇺"
+  },
+  "Roy Emerson": {
+    "country": "Australia",
+    "countryCode": "AU",
+    "flag": "🇦🇺"
+  },
+  "Sabine Lisicki": {
+    "country": "Germany",
+    "countryCode": "DE",
+    "flag": "🇩🇪"
+  },
+  "Samantha Stosur": {
+    "country": "Australia",
+    "countryCode": "AU",
+    "flag": "🇦🇺"
+  },
+  "Sandon Stolle": {
+    "country": "Australia",
+    "countryCode": "AU",
+    "flag": "🇦🇺"
+  },
+  "Sandy Mayer": {
+    "country": "United States",
+    "countryCode": "US",
+    "flag": "🇺🇸"
+  },
+  "Sania Mirza": {
+    "country": "India",
+    "countryCode": "IN",
+    "flag": "🇮🇳"
+  },
+  "Santiago Gonzalez": {
+    "country": "Mexico",
+    "countryCode": "MX",
+    "flag": "🇲🇽"
+  },
+  "Sara Errani": {
+    "country": "Italy",
+    "countryCode": "IT",
+    "flag": "🇮🇹"
+  },
+  "Scott Melville": {
+    "country": "United States",
+    "countryCode": "US",
+    "flag": "🇺🇸"
+  },
+  "Sem Verbeek": {
+    "country": "Netherlands",
+    "countryCode": "NL",
+    "flag": "🇳🇱"
+  },
+  "Serena Williams": {
+    "country": "United States",
+    "countryCode": "US",
+    "flag": "🇺🇸"
+  },
+  "Sergio Casal": {
+    "country": "Argentina",
+    "countryCode": "AR",
+    "flag": "🇦🇷"
+  },
+  "Sherwood Stewart": {
+    "country": "United States",
+    "countryCode": "US",
+    "flag": "🇺🇸"
+  },
+  "Simona Halep": {
+    "country": "Romania",
+    "countryCode": "RO",
+    "flag": "🇷🇴"
+  },
+  "Stan Smith": {
+    "country": "United States",
+    "countryCode": "US",
+    "flag": "🇺🇸"
+  },
+  "Stefan Edberg": {
+    "country": "Sweden",
+    "countryCode": "SE",
+    "flag": "🇸🇪"
+  },
+  "Steffi Graf": {
+    "country": "Germany",
+    "countryCode": "DE",
+    "flag": "🇩🇪"
+  },
+  "Stephen Huss": {
+    "country": "Australia",
+    "countryCode": "AU",
+    "flag": "🇦🇺"
+  },
+  "Storm Hunter": {
+    "country": "Australia",
+    "countryCode": "AU",
+    "flag": "🇦🇺"
+  },
+  "Svetlana Kuznetsova": {
+    "country": "Russia",
+    "countryCode": "RU",
+    "flag": "🇷🇺"
+  },
+  "Tatiana Perebiynis": {
+    "country": "Ukraine",
+    "countryCode": "UA",
+    "flag": "🇺🇦"
+  },
+  "Taylor Townsend": {
+    "country": "United States",
+    "countryCode": "US",
+    "flag": "🇺🇸"
+  },
+  "Tim Gullikson": {
+    "country": "United States",
+    "countryCode": "US",
+    "flag": "🇺🇸"
+  },
+  "Timea Babos": {
+    "country": "Hungary",
+    "countryCode": "HU",
+    "flag": "🇭🇺"
+  },
+  "Todd Woodbridge": {
+    "country": "Australia",
+    "countryCode": "AU",
+    "flag": "🇦🇺"
+  },
+  "Tom Gullikson": {
+    "country": "United States",
+    "countryCode": "US",
+    "flag": "🇺🇸"
+  },
+  "Tom Okker": {
+    "country": "Netherlands",
+    "countryCode": "NL",
+    "flag": "🇳🇱"
+  },
+  "Tomas Berdych": {
+    "country": "Czech Republic",
+    "countryCode": "CZ",
+    "flag": "🇨🇿"
+  },
+  "Tony Roche": {
+    "country": "Australia",
+    "countryCode": "AU",
+    "flag": "🇦🇺"
+  },
+  "Tracy Austin": {
+    "country": "United States",
+    "countryCode": "US",
+    "flag": "🇺🇸"
+  },
+  "Vania King": {
+    "country": "United States",
+    "countryCode": "US",
+    "flag": "🇺🇸"
+  },
+  "Vasek Pospisil": {
+    "country": "Canada",
+    "countryCode": "CA",
+    "flag": "🇨🇦"
+  },
+  "Venus Williams": {
+    "country": "United States",
+    "countryCode": "US",
+    "flag": "🇺🇸"
+  },
+  "Vera Zvonareva": {
+    "country": "Russia",
+    "countryCode": "RU",
+    "flag": "🇷🇺"
+  },
+  "Veronika Kudermetova": {
+    "country": "Russia",
+    "countryCode": "RU",
+    "flag": "🇷🇺"
+  },
+  "Victoria Azarenka": {
+    "country": "Belarus",
+    "countryCode": "BY",
+    "flag": "🇧🇾"
+  },
+  "Virginia Ruano Pascual": {
+    "country": "Spain",
+    "countryCode": "ES",
+    "flag": "🇪🇸"
+  },
+  "Virginia Ruzici": {
+    "country": "Romania",
+    "countryCode": "RO",
+    "flag": "🇷🇴"
+  },
+  "Virginia Wade": {
+    "country": "United Kingdom",
+    "countryCode": "GB",
+    "flag": "🇬🇧"
+  },
+  "Vitas Gerulaitis": {
+    "country": "United States",
+    "countryCode": "US",
+    "flag": "🇺🇸"
+  },
+  "Wayne Black": {
+    "country": "Zimbabwe",
+    "countryCode": "ZW",
+    "flag": "🇿🇼"
+  },
+  "Wendy Turnbull": {
+    "country": "Australia",
+    "countryCode": "AU",
+    "flag": "🇦🇺"
+  },
+  "Wesley Koolhof": {
+    "country": "Netherlands",
+    "countryCode": "NL",
+    "flag": "🇳🇱"
+  },
+  "Wesley Moodie": {
+    "country": "South Africa",
+    "countryCode": "ZA",
+    "flag": "🇿🇦"
+  },
+  "Xu Yifan": {
+    "country": "China",
+    "countryCode": "CN",
+    "flag": "🇨🇳"
+  },
+  "Yaroslava Shvedova": {
+    "country": "South Africa",
+    "countryCode": "ZA",
+    "flag": "🇿🇦"
+  },
+  "Zhang Shuai": {
+    "country": "China",
+    "countryCode": "CN",
+    "flag": "🇨🇳"
+  },
+  "Zi Yan": {
+    "country": "China",
+    "countryCode": "CN",
+    "flag": "🇨🇳"
+  },
+  "Zina Garrison": {
+    "country": "United States",
+    "countryCode": "US",
+    "flag": "🇺🇸"
+  },
+  "Édouard Roger-Vasselin": {
+    "country": "France",
+    "countryCode": "FR",
+    "flag": "🇫🇷"
+  },
+  "Łukasz Kubot": {
+    "country": "Poland",
+    "countryCode": "PL",
+    "flag": "🇵🇱"
+  }
+}

@@ -1,0 +1,3340 @@
+{
+  "tournament": "Wimbledon",
+  "coverage": {
+    "era": "Open Era",
+    "fromYear": 1968,
+    "throughYear": 2026,
+    "status": "combined_working_dataset_needs_final_historical_validation",
+    "categoriesIncluded": [
+      "Men's Singles",
+      "Men's Doubles",
+      "Women's Singles",
+      "Women's Doubles",
+      "Mixed Doubles"
+    ],
+    "categoryCount": 5,
+    "recordsPerCategory": 59,
+    "totalYearEntries": 295,
+    "validation": {
+      "yearCoverage": "1968–2026 inclusive; 2020 marked cancelled in all five categories",
+      "dataSource": "Combined from the three Wimbledon stage files prepared for this project",
+      "scores": "Some doubles scores are blank or marked Not independently verified in the source stage files; validate before public release",
+      "note": "This merge preserves the source stage data and does not independently correct or certify historical records."
+    }
+  },
+  "categories": [
+    {
+      "id": "men_singles",
+      "label": "Men's Singles",
+      "records": [
+        {
+          "year": 1968,
+          "champions": [
+            "Rod Laver"
+          ],
+          "runnersUp": [
+            "Tony Roche"
+          ],
+          "score": "6-3, 6-4, 6-2"
+        },
+        {
+          "year": 1969,
+          "champions": [
+            "Rod Laver"
+          ],
+          "runnersUp": [
+            "John Newcombe"
+          ],
+          "score": "6-4, 5-7, 6-4, 6-4"
+        },
+        {
+          "year": 1970,
+          "champions": [
+            "John Newcombe"
+          ],
+          "runnersUp": [
+            "Ken Rosewall"
+          ],
+          "score": "5-7, 6-3, 6-2, 3-6, 6-1"
+        },
+        {
+          "year": 1971,
+          "champions": [
+            "John Newcombe"
+          ],
+          "runnersUp": [
+            "Stan Smith"
+          ],
+          "score": "6-3, 5-7, 2-6, 6-4, 6-4"
+        },
+        {
+          "year": 1972,
+          "champions": [
+            "Stan Smith"
+          ],
+          "runnersUp": [
+            "Ilie Năstase"
+          ],
+          "score": "4-6, 6-3, 6-3, 4-6, 7-5"
+        },
+        {
+          "year": 1973,
+          "champions": [
+            "Jan Kodeš"
+          ],
+          "runnersUp": [
+            "Alex Metreveli"
+          ],
+          "score": "6-1, 9-8(5), 6-3"
+        },
+        {
+          "year": 1974,
+          "champions": [
+            "Jimmy Connors"
+          ],
+          "runnersUp": [
+            "Ken Rosewall"
+          ],
+          "score": "6-1, 6-1, 6-4"
+        },
+        {
+          "year": 1975,
+          "champions": [
+            "Arthur Ashe"
+          ],
+          "runnersUp": [
+            "Jimmy Connors"
+          ],
+          "score": "6-1, 6-1, 5-7, 6-4"
+        },
+        {
+          "year": 1976,
+          "champions": [
+            "Björn Borg"
+          ],
+          "runnersUp": [
+            "Ilie Năstase"
+          ],
+          "score": "6-4, 6-2, 9-7"
+        },
+        {
+          "year": 1977,
+          "champions": [
+            "Björn Borg"
+          ],
+          "runnersUp": [
+            "Jimmy Connors"
+          ],
+          "score": "3-6, 6-2, 6-1, 5-7, 6-4"
+        },
+        {
+          "year": 1978,
+          "champions": [
+            "Björn Borg"
+          ],
+          "runnersUp": [
+            "Jimmy Connors"
+          ],
+          "score": "6-2, 6-2, 6-3"
+        },
+        {
+          "year": 1979,
+          "champions": [
+            "Björn Borg"
+          ],
+          "runnersUp": [
+            "Roscoe Tanner"
+          ],
+          "score": "6-7(4), 6-1, 3-6, 6-3, 6-4"
+        },
+        {
+          "year": 1980,
+          "champions": [
+            "Björn Borg"
+          ],
+          "runnersUp": [
+            "John McEnroe"
+          ],
+          "score": "1-6, 7-5, 6-3, 6-7(16), 8-6"
+        },
+        {
+          "year": 1981,
+          "champions": [
+            "John McEnroe"
+          ],
+          "runnersUp": [
+            "Björn Borg"
+          ],
+          "score": "4-6, 7-6(1), 7-6(4), 6-4"
+        },
+        {
+          "year": 1982,
+          "champions": [
+            "Jimmy Connors"
+          ],
+          "runnersUp": [
+            "John McEnroe"
+          ],
+          "score": "3-6, 6-3, 6-7(2), 7-6(5), 6-4"
+        },
+        {
+          "year": 1983,
+          "champions": [
+            "John McEnroe"
+          ],
+          "runnersUp": [
+            "Chris Lewis"
+          ],
+          "score": "6-2, 6-2, 6-2"
+        },
+        {
+          "year": 1984,
+          "champions": [
+            "John McEnroe"
+          ],
+          "runnersUp": [
+            "Jimmy Connors"
+          ],
+          "score": "6-1, 6-1, 6-2"
+        },
+        {
+          "year": 1985,
+          "champions": [
+            "Boris Becker"
+          ],
+          "runnersUp": [
+            "Kevin Curren"
+          ],
+          "score": "6-3, 6-7(4), 7-6(3), 6-4"
+        },
+        {
+          "year": 1986,
+          "champions": [
+            "Boris Becker"
+          ],
+          "runnersUp": [
+            "Ivan Lendl"
+          ],
+          "score": "Not independently verified"
+        },
+        {
+          "year": 1987,
+          "champions": [
+            "Pat Cash"
+          ],
+          "runnersUp": [
+            "Ivan Lendl"
+          ],
+          "score": "7-6(5), 6-2, 7-5"
+        },
+        {
+          "year": 1988,
+          "champions": [
+            "Stefan Edberg"
+          ],
+          "runnersUp": [
+            "Boris Becker"
+          ],
+          "score": "4-6, 7-6(2), 6-4, 6-2"
+        },
+        {
+          "year": 1989,
+          "champions": [
+            "Boris Becker"
+          ],
+          "runnersUp": [
+            "Stefan Edberg"
+          ],
+          "score": "6-0, 7-6(1), 6-4"
+        },
+        {
+          "year": 1990,
+          "champions": [
+            "Stefan Edberg"
+          ],
+          "runnersUp": [
+            "Boris Becker"
+          ],
+          "score": "6-2, 6-2, 3-6, 3-6, 6-4"
+        },
+        {
+          "year": 1991,
+          "champions": [
+            "Michael Stich"
+          ],
+          "runnersUp": [
+            "Boris Becker"
+          ],
+          "score": "6-4, 7-6(4), 6-4"
+        },
+        {
+          "year": 1992,
+          "champions": [
+            "Andre Agassi"
+          ],
+          "runnersUp": [
+            "Goran Ivanišević"
+          ],
+          "score": "6-7(8), 6-4, 6-4, 1-6, 6-4"
+        },
+        {
+          "year": 1993,
+          "champions": [
+            "Pete Sampras"
+          ],
+          "runnersUp": [
+            "Jim Courier"
+          ],
+          "score": "7-6(3), 7-6(6), 3-6, 6-3"
+        },
+        {
+          "year": 1994,
+          "champions": [
+            "Pete Sampras"
+          ],
+          "runnersUp": [
+            "Goran Ivanišević"
+          ],
+          "score": "7-6(2), 7-6(5), 6-0"
+        },
+        {
+          "year": 1995,
+          "champions": [
+            "Pete Sampras"
+          ],
+          "runnersUp": [
+            "Boris Becker"
+          ],
+          "score": "6-7(5), 6-2, 6-4, 6-2"
+        },
+        {
+          "year": 1996,
+          "champions": [
+            "Richard Krajicek"
+          ],
+          "runnersUp": [
+            "Malivai Washington"
+          ],
+          "score": "6-3, 6-4, 6-3"
+        },
+        {
+          "year": 1997,
+          "champions": [
+            "Pete Sampras"
+          ],
+          "runnersUp": [
+            "Cédric Pioline"
+          ],
+          "score": "6-4, 6-2, 6-4"
+        },
+        {
+          "year": 1998,
+          "champions": [
+            "Pete Sampras"
+          ],
+          "runnersUp": [
+            "Goran Ivanišević"
+          ],
+          "score": "6-7(2), 7-6(9), 6-4, 3-6, 6-2"
+        },
+        {
+          "year": 1999,
+          "champions": [
+            "Pete Sampras"
+          ],
+          "runnersUp": [
+            "Andre Agassi"
+          ],
+          "score": "6-3, 6-4, 7-5"
+        },
+        {
+          "year": 2000,
+          "champions": [
+            "Pete Sampras"
+          ],
+          "runnersUp": [
+            "Patrick Rafter"
+          ],
+          "score": "6-7(10), 7-6(5), 6-4, 6-2"
+        },
+        {
+          "year": 2001,
+          "champions": [
+            "Goran Ivanišević"
+          ],
+          "runnersUp": [
+            "Patrick Rafter"
+          ],
+          "score": "6-3, 3-6, 6-3, 2-6, 9-7"
+        },
+        {
+          "year": 2002,
+          "champions": [
+            "Lleyton Hewitt"
+          ],
+          "runnersUp": [
+            "David Nalbandian"
+          ],
+          "score": "6-1, 6-3, 6-2"
+        },
+        {
+          "year": 2003,
+          "champions": [
+            "Roger Federer"
+          ],
+          "runnersUp": [
+            "Mark Philippoussis"
+          ],
+          "score": "7-6(5), 6-2, 7-6(3)"
+        },
+        {
+          "year": 2004,
+          "champions": [
+            "Roger Federer"
+          ],
+          "runnersUp": [
+            "Andy Roddick"
+          ],
+          "score": "4-6, 7-5, 7-6(3), 6-4"
+        },
+        {
+          "year": 2005,
+          "champions": [
+            "Roger Federer"
+          ],
+          "runnersUp": [
+            "Andy Roddick"
+          ],
+          "score": "6-2, 7-6(2), 6-4"
+        },
+        {
+          "year": 2006,
+          "champions": [
+            "Roger Federer"
+          ],
+          "runnersUp": [
+            "Rafael Nadal"
+          ],
+          "score": "6-0, 7-6(5), 6-7(2), 6-3"
+        },
+        {
+          "year": 2007,
+          "champions": [
+            "Roger Federer"
+          ],
+          "runnersUp": [
+            "Rafael Nadal"
+          ],
+          "score": "7-6(7), 4-6, 7-6(3), 2-6, 6-2"
+        },
+        {
+          "year": 2008,
+          "champions": [
+            "Rafael Nadal"
+          ],
+          "runnersUp": [
+            "Roger Federer"
+          ],
+          "score": "6-4, 6-4, 6-7(5), 6-7(8), 9-7"
+        },
+        {
+          "year": 2009,
+          "champions": [
+            "Roger Federer"
+          ],
+          "runnersUp": [
+            "Andy Roddick"
+          ],
+          "score": "5-7, 7-6(6), 7-6(5), 3-6, 16-14"
+        },
+        {
+          "year": 2010,
+          "champions": [
+            "Rafael Nadal"
+          ],
+          "runnersUp": [
+            "Tomas Berdych"
+          ],
+          "score": "6-3, 7-5, 6-4"
+        },
+        {
+          "year": 2011,
+          "champions": [
+            "Novak Djokovic"
+          ],
+          "runnersUp": [
+            "Rafael Nadal"
+          ],
+          "score": "6-4, 6-1, 1-6, 6-3"
+        },
+        {
+          "year": 2012,
+          "champions": [
+            "Roger Federer"
+          ],
+          "runnersUp": [
+            "Andy Murray"
+          ],
+          "score": "4-6, 7-5, 6-3, 6-4"
+        },
+        {
+          "year": 2013,
+          "champions": [
+            "Andy Murray"
+          ],
+          "runnersUp": [
+            "Novak Djokovic"
+          ],
+          "score": "6-4, 7-5, 6-4"
+        },
+        {
+          "year": 2014,
+          "champions": [
+            "Novak Djokovic"
+          ],
+          "runnersUp": [
+            "Roger Federer"
+          ],
+          "score": "6-7(7), 6-4, 7-6(4), 5-7, 6-4"
+        },
+        {
+          "year": 2015,
+          "champions": [
+            "Novak Djokovic"
+          ],
+          "runnersUp": [
+            "Roger Federer"
+          ],
+          "score": "7-6(1), 6-7(10), 6-4, 6-3"
+        },
+        {
+          "year": 2016,
+          "champions": [
+            "Andy Murray"
+          ],
+          "runnersUp": [
+            "Milos Raonic"
+          ],
+          "score": "6-4, 7-6(3), 7-6(2)"
+        },
+        {
+          "year": 2017,
+          "champions": [
+            "Roger Federer"
+          ],
+          "runnersUp": [
+            "Marin Čilić"
+          ],
+          "score": "6-3, 6-1, 6-4"
+        },
+        {
+          "year": 2018,
+          "champions": [
+            "Novak Djokovic"
+          ],
+          "runnersUp": [
+            "Kevin Anderson"
+          ],
+          "score": "6-2, 6-2, 7-6(3)"
+        },
+        {
+          "year": 2019,
+          "champions": [
+            "Novak Djokovic"
+          ],
+          "runnersUp": [
+            "Roger Federer"
+          ],
+          "score": "7-6(5), 1-6, 7-6(4), 4-6, 13-12(3)"
+        },
+        {
+          "year": 2020,
+          "champions": [],
+          "runnersUp": [],
+          "score": "Not held",
+          "status": "cancelled"
+        },
+        {
+          "year": 2021,
+          "champions": [
+            "Novak Djokovic"
+          ],
+          "runnersUp": [
+            "Matteo Berrettini"
+          ],
+          "score": "6-7(4), 6-4, 6-4, 6-3"
+        },
+        {
+          "year": 2022,
+          "champions": [
+            "Novak Djokovic"
+          ],
+          "runnersUp": [
+            "Nick Kyrgios"
+          ],
+          "score": "4-6, 6-3, 6-4, 7-6(3)"
+        },
+        {
+          "year": 2023,
+          "champions": [
+            "Carlos Alcaraz"
+          ],
+          "runnersUp": [
+            "Novak Djokovic"
+          ],
+          "score": "1-6, 7-6(6), 6-1, 3-6, 6-4"
+        },
+        {
+          "year": 2024,
+          "champions": [
+            "Carlos Alcaraz"
+          ],
+          "runnersUp": [
+            "Novak Djokovic"
+          ],
+          "score": "6-2, 6-2, 7-6(4)"
+        },
+        {
+          "year": 2025,
+          "champions": [
+            "Jannik Sinner"
+          ],
+          "runnersUp": [
+            "Carlos Alcaraz"
+          ],
+          "score": "4-6, 6-4, 6-4, 6-4"
+        },
+        {
+          "year": 2026,
+          "champions": [
+            "Jannik Sinner"
+          ],
+          "runnersUp": [
+            "Alexander Zverev"
+          ],
+          "score": "6-7(7), 7-6(2), 6-3, 6-4"
+        }
+      ]
+    },
+    {
+      "id": "men_doubles",
+      "label": "Men's Doubles",
+      "records": [
+        {
+          "year": 1968,
+          "champions": [
+            "John Newcombe",
+            "Tony Roche"
+          ],
+          "runnersUp": [
+            "Ken Rosewall",
+            "Fred Stolle"
+          ],
+          "score": ""
+        },
+        {
+          "year": 1969,
+          "champions": [
+            "John Newcombe",
+            "Tony Roche"
+          ],
+          "runnersUp": [
+            "Tom Okker",
+            "Marty Riessen"
+          ],
+          "score": ""
+        },
+        {
+          "year": 1970,
+          "champions": [
+            "John Newcombe",
+            "Tony Roche"
+          ],
+          "runnersUp": [
+            "Ken Rosewall",
+            "Fred Stolle"
+          ],
+          "score": ""
+        },
+        {
+          "year": 1971,
+          "champions": [
+            "Roy Emerson",
+            "Rod Laver"
+          ],
+          "runnersUp": [
+            "Arthur Ashe",
+            "Dennis Ralston"
+          ],
+          "score": ""
+        },
+        {
+          "year": 1972,
+          "champions": [
+            "Bob Hewitt",
+            "Frew McMillan"
+          ],
+          "runnersUp": [
+            "Stan Smith",
+            "Erik Van Dillen"
+          ],
+          "score": ""
+        },
+        {
+          "year": 1973,
+          "champions": [
+            "Jimmy Connors",
+            "Ilie Năstase"
+          ],
+          "runnersUp": [
+            "Cliff Drysdale",
+            "Roger Taylor"
+          ],
+          "score": ""
+        },
+        {
+          "year": 1974,
+          "champions": [
+            "John Newcombe",
+            "Tony Roche"
+          ],
+          "runnersUp": [
+            "Bob Lutz",
+            "Stan Smith"
+          ],
+          "score": ""
+        },
+        {
+          "year": 1975,
+          "champions": [
+            "Vitas Gerulaitis",
+            "Sandy Mayer"
+          ],
+          "runnersUp": [
+            "John Feaver",
+            "John James"
+          ],
+          "score": ""
+        },
+        {
+          "year": 1976,
+          "champions": [
+            "Brian Gottfried",
+            "Raúl Ramírez"
+          ],
+          "runnersUp": [
+            "Ross Case",
+            "Geoff Masters"
+          ],
+          "score": ""
+        },
+        {
+          "year": 1977,
+          "champions": [
+            "Ross Case",
+            "Geoff Masters"
+          ],
+          "runnersUp": [
+            "John Alexander",
+            "Phil Dent"
+          ],
+          "score": ""
+        },
+        {
+          "year": 1978,
+          "champions": [
+            "Bob Hewitt",
+            "Frew McMillan"
+          ],
+          "runnersUp": [
+            "John McEnroe",
+            "Peter Fleming"
+          ],
+          "score": ""
+        },
+        {
+          "year": 1979,
+          "champions": [
+            "John McEnroe",
+            "Peter Fleming"
+          ],
+          "runnersUp": [
+            "Brian Gottfried",
+            "Raúl Ramírez"
+          ],
+          "score": ""
+        },
+        {
+          "year": 1980,
+          "champions": [
+            "Peter McNamara",
+            "Paul McNamee"
+          ],
+          "runnersUp": [
+            "Bob Lutz",
+            "Stan Smith"
+          ],
+          "score": ""
+        },
+        {
+          "year": 1981,
+          "champions": [
+            "John McEnroe",
+            "Peter Fleming"
+          ],
+          "runnersUp": [
+            "Bob Lutz",
+            "Stan Smith"
+          ],
+          "score": ""
+        },
+        {
+          "year": 1982,
+          "champions": [
+            "Peter McNamara",
+            "Paul McNamee"
+          ],
+          "runnersUp": [
+            "John McEnroe",
+            "Peter Fleming"
+          ],
+          "score": ""
+        },
+        {
+          "year": 1983,
+          "champions": [
+            "John McEnroe",
+            "Peter Fleming"
+          ],
+          "runnersUp": [
+            "Tom Gullikson",
+            "Tim Gullikson"
+          ],
+          "score": ""
+        },
+        {
+          "year": 1984,
+          "champions": [
+            "John McEnroe",
+            "Peter Fleming"
+          ],
+          "runnersUp": [
+            "Pat Cash",
+            "Paul McNamee"
+          ],
+          "score": ""
+        },
+        {
+          "year": 1985,
+          "champions": [
+            "Heinz Günthardt",
+            "Balázs Taróczy"
+          ],
+          "runnersUp": [
+            "Pat Cash",
+            "John Fitzgerald"
+          ],
+          "score": ""
+        },
+        {
+          "year": 1986,
+          "champions": [
+            "Joakim Nyström",
+            "Mats Wilander"
+          ],
+          "runnersUp": [
+            "Gary Donnelly",
+            "Peter Fleming"
+          ],
+          "score": ""
+        },
+        {
+          "year": 1987,
+          "champions": [
+            "Ken Flach",
+            "Robert Seguso"
+          ],
+          "runnersUp": [
+            "Sergio Casal",
+            "Emilio Sánchez"
+          ],
+          "score": ""
+        },
+        {
+          "year": 1988,
+          "champions": [
+            "Ken Flach",
+            "Robert Seguso"
+          ],
+          "runnersUp": [
+            "John Fitzgerald",
+            "Anders Järryd"
+          ],
+          "score": ""
+        },
+        {
+          "year": 1989,
+          "champions": [
+            "John Fitzgerald",
+            "Anders Järryd"
+          ],
+          "runnersUp": [
+            "Rick Leach",
+            "Jim Pugh"
+          ],
+          "score": ""
+        },
+        {
+          "year": 1990,
+          "champions": [
+            "Rick Leach",
+            "Jim Pugh"
+          ],
+          "runnersUp": [
+            "Pieter Aldrich",
+            "Danie Visser"
+          ],
+          "score": ""
+        },
+        {
+          "year": 1991,
+          "champions": [
+            "John Fitzgerald",
+            "Anders Järryd"
+          ],
+          "runnersUp": [
+            "Javier Frana",
+            "Leonardo Lavalle"
+          ],
+          "score": ""
+        },
+        {
+          "year": 1992,
+          "champions": [
+            "John McEnroe",
+            "Michael Stich"
+          ],
+          "runnersUp": [
+            "Ritchie Renéberg",
+            "Kent Kinnear"
+          ],
+          "score": ""
+        },
+        {
+          "year": 1993,
+          "champions": [
+            "Todd Woodbridge",
+            "Mark Woodforde"
+          ],
+          "runnersUp": [
+            "Patrik Kühnen",
+            "Jacco Eltingh"
+          ],
+          "score": ""
+        },
+        {
+          "year": 1994,
+          "champions": [
+            "Todd Woodbridge",
+            "Mark Woodforde"
+          ],
+          "runnersUp": [
+            "Grant Connell",
+            "Patrick Galbraith"
+          ],
+          "score": ""
+        },
+        {
+          "year": 1995,
+          "champions": [
+            "Todd Woodbridge",
+            "Mark Woodforde"
+          ],
+          "runnersUp": [
+            "Rick Leach",
+            "Scott Melville"
+          ],
+          "score": ""
+        },
+        {
+          "year": 1996,
+          "champions": [
+            "Todd Woodbridge",
+            "Mark Woodforde"
+          ],
+          "runnersUp": [
+            "Byron Black",
+            "Grant Connell"
+          ],
+          "score": ""
+        },
+        {
+          "year": 1997,
+          "champions": [
+            "Todd Woodbridge",
+            "Mark Woodforde"
+          ],
+          "runnersUp": [
+            "Jacco Eltingh",
+            "Paul Haarhuis"
+          ],
+          "score": ""
+        },
+        {
+          "year": 1998,
+          "champions": [
+            "Jacco Eltingh",
+            "Paul Haarhuis"
+          ],
+          "runnersUp": [
+            "Todd Woodbridge",
+            "Mark Woodforde"
+          ],
+          "score": ""
+        },
+        {
+          "year": 1999,
+          "champions": [
+            "Mahesh Bhupathi",
+            "Leander Paes"
+          ],
+          "runnersUp": [
+            "Paul Haarhuis",
+            "Jared Palmer"
+          ],
+          "score": ""
+        },
+        {
+          "year": 2000,
+          "champions": [
+            "Todd Woodbridge",
+            "Mark Woodforde"
+          ],
+          "runnersUp": [
+            "Paul Haarhuis",
+            "Sandon Stolle"
+          ],
+          "score": ""
+        },
+        {
+          "year": 2001,
+          "champions": [
+            "Donald Johnson",
+            "Jared Palmer"
+          ],
+          "runnersUp": [
+            "Jiří Novák",
+            "David Rikl"
+          ],
+          "score": ""
+        },
+        {
+          "year": 2002,
+          "champions": [
+            "Jonas Björkman",
+            "Todd Woodbridge"
+          ],
+          "runnersUp": [
+            "Mark Knowles",
+            "Daniel Nestor"
+          ],
+          "score": ""
+        },
+        {
+          "year": 2003,
+          "champions": [
+            "Jonas Björkman",
+            "Todd Woodbridge"
+          ],
+          "runnersUp": [
+            "Mahesh Bhupathi",
+            "Max Mirnyi"
+          ],
+          "score": ""
+        },
+        {
+          "year": 2004,
+          "champions": [
+            "Jonas Björkman",
+            "Todd Woodbridge"
+          ],
+          "runnersUp": [
+            "Julian Knowle",
+            "Nenad Zimonjić"
+          ],
+          "score": ""
+        },
+        {
+          "year": 2005,
+          "champions": [
+            "Stephen Huss",
+            "Wesley Moodie"
+          ],
+          "runnersUp": [
+            "Bob Bryan",
+            "Mike Bryan"
+          ],
+          "score": ""
+        },
+        {
+          "year": 2006,
+          "champions": [
+            "Bob Bryan",
+            "Mike Bryan"
+          ],
+          "runnersUp": [
+            "Fabrice Santoro",
+            "Nenad Zimonjić"
+          ],
+          "score": ""
+        },
+        {
+          "year": 2007,
+          "champions": [
+            "Arnaud Clément",
+            "Michaël Llodra"
+          ],
+          "runnersUp": [
+            "Bob Bryan",
+            "Mike Bryan"
+          ],
+          "score": ""
+        },
+        {
+          "year": 2008,
+          "champions": [
+            "Daniel Nestor",
+            "Nenad Zimonjić"
+          ],
+          "runnersUp": [
+            "Jonas Björkman",
+            "Kevin Ullyett"
+          ],
+          "score": ""
+        },
+        {
+          "year": 2009,
+          "champions": [
+            "Daniel Nestor",
+            "Nenad Zimonjić"
+          ],
+          "runnersUp": [
+            "Bob Bryan",
+            "Mike Bryan"
+          ],
+          "score": ""
+        },
+        {
+          "year": 2010,
+          "champions": [
+            "Jürgen Melzer",
+            "Philipp Petzschner"
+          ],
+          "runnersUp": [
+            "Robert Lindstedt",
+            "Horia Tecău"
+          ],
+          "score": ""
+        },
+        {
+          "year": 2011,
+          "champions": [
+            "Bob Bryan",
+            "Mike Bryan"
+          ],
+          "runnersUp": [
+            "Robert Lindstedt",
+            "Horia Tecău"
+          ],
+          "score": ""
+        },
+        {
+          "year": 2012,
+          "champions": [
+            "Jonathan Marray",
+            "Frederik Nielsen"
+          ],
+          "runnersUp": [
+            "Robert Lindstedt",
+            "Horia Tecău"
+          ],
+          "score": ""
+        },
+        {
+          "year": 2013,
+          "champions": [
+            "Bob Bryan",
+            "Mike Bryan"
+          ],
+          "runnersUp": [
+            "Ivan Dodig",
+            "Marcelo Melo"
+          ],
+          "score": ""
+        },
+        {
+          "year": 2014,
+          "champions": [
+            "Vasek Pospisil",
+            "Jack Sock"
+          ],
+          "runnersUp": [
+            "Bob Bryan",
+            "Mike Bryan"
+          ],
+          "score": ""
+        },
+        {
+          "year": 2015,
+          "champions": [
+            "Jean-Julien Rojer",
+            "Horia Tecău"
+          ],
+          "runnersUp": [
+            "Jamie Murray",
+            "John Peers"
+          ],
+          "score": ""
+        },
+        {
+          "year": 2016,
+          "champions": [
+            "Pierre-Hugues Herbert",
+            "Nicolas Mahut"
+          ],
+          "runnersUp": [
+            "Julien Benneteau",
+            "Édouard Roger-Vasselin"
+          ],
+          "score": ""
+        },
+        {
+          "year": 2017,
+          "champions": [
+            "Łukasz Kubot",
+            "Marcelo Melo"
+          ],
+          "runnersUp": [
+            "Oliver Marach",
+            "Mate Pavić"
+          ],
+          "score": ""
+        },
+        {
+          "year": 2018,
+          "champions": [
+            "Mike Bryan",
+            "Jack Sock"
+          ],
+          "runnersUp": [
+            "Raven Klaasen",
+            "Michael Venus"
+          ],
+          "score": ""
+        },
+        {
+          "year": 2019,
+          "champions": [
+            "Juan Sebastián Cabal",
+            "Robert Farah"
+          ],
+          "runnersUp": [
+            "Nicolas Mahut",
+            "Édouard Roger-Vasselin"
+          ],
+          "score": ""
+        },
+        {
+          "year": 2020,
+          "champions": [],
+          "runnersUp": [],
+          "score": "Not held",
+          "status": "cancelled"
+        },
+        {
+          "year": 2021,
+          "champions": [
+            "Nikola Mektić",
+            "Mate Pavić"
+          ],
+          "runnersUp": [
+            "Marcel Granollers",
+            "Horacio Zeballos"
+          ],
+          "score": ""
+        },
+        {
+          "year": 2022,
+          "champions": [
+            "Matthew Ebden",
+            "Max Purcell"
+          ],
+          "runnersUp": [
+            "Nikola Mektić",
+            "Mate Pavić"
+          ],
+          "score": ""
+        },
+        {
+          "year": 2023,
+          "champions": [
+            "Wesley Koolhof",
+            "Neal Skupski"
+          ],
+          "runnersUp": [
+            "Horacio Zeballos",
+            "Marcel Granollers"
+          ],
+          "score": ""
+        },
+        {
+          "year": 2024,
+          "champions": [
+            "Harri Heliövaara",
+            "Henry Patten"
+          ],
+          "runnersUp": [
+            "Max Purcell",
+            "Jordan Thompson"
+          ],
+          "score": ""
+        },
+        {
+          "year": 2025,
+          "champions": [
+            "Julian Cash",
+            "Lloyd Glasspool"
+          ],
+          "runnersUp": [
+            "Rinky Hijikata",
+            "David Pel"
+          ],
+          "score": ""
+        },
+        {
+          "year": 2026,
+          "champions": [
+            "Harri Heliövaara",
+            "Henry Patten"
+          ],
+          "runnersUp": [
+            "Marcelo Arévalo",
+            "Mate Pavić"
+          ],
+          "score": ""
+        }
+      ]
+    },
+    {
+      "id": "women_singles",
+      "label": "Women's Singles",
+      "records": [
+        {
+          "year": 1968,
+          "champions": [
+            "Billie Jean King"
+          ],
+          "runnersUp": [
+            "Judy Tegart"
+          ],
+          "score": "9-7, 7-5"
+        },
+        {
+          "year": 1969,
+          "champions": [
+            "Ann Jones"
+          ],
+          "runnersUp": [
+            "Billie Jean King"
+          ],
+          "score": "3-6, 6-3, 6-2"
+        },
+        {
+          "year": 1970,
+          "champions": [
+            "Margaret Court"
+          ],
+          "runnersUp": [
+            "Billie Jean King"
+          ],
+          "score": "14-12, 11-9"
+        },
+        {
+          "year": 1971,
+          "champions": [
+            "Evonne Goolagong"
+          ],
+          "runnersUp": [
+            "Margaret Court"
+          ],
+          "score": "6-4, 6-1"
+        },
+        {
+          "year": 1972,
+          "champions": [
+            "Billie Jean King"
+          ],
+          "runnersUp": [
+            "Evonne Goolagong"
+          ],
+          "score": "6-3, 6-3"
+        },
+        {
+          "year": 1973,
+          "champions": [
+            "Billie Jean King"
+          ],
+          "runnersUp": [
+            "Chris Evert"
+          ],
+          "score": "6-0, 7-5"
+        },
+        {
+          "year": 1974,
+          "champions": [
+            "Chris Evert"
+          ],
+          "runnersUp": [
+            "Olga Morozova"
+          ],
+          "score": "6-0, 6-4"
+        },
+        {
+          "year": 1975,
+          "champions": [
+            "Billie Jean King"
+          ],
+          "runnersUp": [
+            "Evonne Cawley"
+          ],
+          "score": "6-0, 6-1"
+        },
+        {
+          "year": 1976,
+          "champions": [
+            "Chris Evert"
+          ],
+          "runnersUp": [
+            "Evonne Cawley"
+          ],
+          "score": "6-3, 4-6, 8-6"
+        },
+        {
+          "year": 1977,
+          "champions": [
+            "Virginia Wade"
+          ],
+          "runnersUp": [
+            "Betty Stöve"
+          ],
+          "score": "4-6, 6-3, 6-1"
+        },
+        {
+          "year": 1978,
+          "champions": [
+            "Martina Navratilova"
+          ],
+          "runnersUp": [
+            "Chris Evert"
+          ],
+          "score": "2-6, 6-4, 7-5"
+        },
+        {
+          "year": 1979,
+          "champions": [
+            "Martina Navratilova"
+          ],
+          "runnersUp": [
+            "Chris Evert"
+          ],
+          "score": "6-4, 6-4"
+        },
+        {
+          "year": 1980,
+          "champions": [
+            "Evonne Cawley"
+          ],
+          "runnersUp": [
+            "Chris Evert Lloyd"
+          ],
+          "score": "6-1, 7-6(4)"
+        },
+        {
+          "year": 1981,
+          "champions": [
+            "Chris Evert-Lloyd"
+          ],
+          "runnersUp": [
+            "Hana Mandlikova"
+          ],
+          "score": "6-2, 6-2"
+        },
+        {
+          "year": 1982,
+          "champions": [
+            "Martina Navratilova"
+          ],
+          "runnersUp": [
+            "Chris Evert Lloyd"
+          ],
+          "score": "6-1, 3-6, 6-2"
+        },
+        {
+          "year": 1983,
+          "champions": [
+            "Martina Navratilova"
+          ],
+          "runnersUp": [
+            "Andrea Jaeger"
+          ],
+          "score": "6-0, 6-3"
+        },
+        {
+          "year": 1984,
+          "champions": [
+            "Martina Navratilova"
+          ],
+          "runnersUp": [
+            "Chris Evert-Lloyd"
+          ],
+          "score": "7-6(5), 6-2"
+        },
+        {
+          "year": 1985,
+          "champions": [
+            "Martina Navratilova"
+          ],
+          "runnersUp": [
+            "Chris Evert Lloyd"
+          ],
+          "score": "4-6, 6-3, 6-2"
+        },
+        {
+          "year": 1986,
+          "champions": [
+            "Martina Navratilova"
+          ],
+          "runnersUp": [
+            "Hana Mandlikova"
+          ],
+          "score": "7-6(1), 6-3"
+        },
+        {
+          "year": 1987,
+          "champions": [
+            "Martina Navratilova"
+          ],
+          "runnersUp": [
+            "Steffi Graf"
+          ],
+          "score": "7-5, 6-3"
+        },
+        {
+          "year": 1988,
+          "champions": [
+            "Steffi Graf"
+          ],
+          "runnersUp": [
+            "Martina Navratilova"
+          ],
+          "score": "5-7, 6-2, 6-1"
+        },
+        {
+          "year": 1989,
+          "champions": [
+            "Steffi Graf"
+          ],
+          "runnersUp": [
+            "Martina Navratilova"
+          ],
+          "score": "6-2, 6-7(1), 6-1"
+        },
+        {
+          "year": 1990,
+          "champions": [
+            "Martina Navratilova"
+          ],
+          "runnersUp": [
+            "Zina Garrison"
+          ],
+          "score": "6-4, 6-1"
+        },
+        {
+          "year": 1991,
+          "champions": [
+            "Steffi Graf"
+          ],
+          "runnersUp": [
+            "Gabriela Sabatini"
+          ],
+          "score": "6-4, 3-6, 8-6"
+        },
+        {
+          "year": 1992,
+          "champions": [
+            "Steffi Graf"
+          ],
+          "runnersUp": [
+            "Monica Seles"
+          ],
+          "score": "6-2, 6-1"
+        },
+        {
+          "year": 1993,
+          "champions": [
+            "Steffi Graf"
+          ],
+          "runnersUp": [
+            "Jana Novotna"
+          ],
+          "score": "7-6(6), 1-6, 6-4"
+        },
+        {
+          "year": 1994,
+          "champions": [
+            "Conchita Martínez"
+          ],
+          "runnersUp": [
+            "Martina Navratilova"
+          ],
+          "score": "6-4, 3-6, 6-3"
+        },
+        {
+          "year": 1995,
+          "champions": [
+            "Steffi Graf"
+          ],
+          "runnersUp": [
+            "Arantxa Sánchez Vicario"
+          ],
+          "score": "4-6, 6-1, 7-5"
+        },
+        {
+          "year": 1996,
+          "champions": [
+            "Steffi Graf"
+          ],
+          "runnersUp": [
+            "Arantxa Sánchez Vicario"
+          ],
+          "score": "6-3, 7-5"
+        },
+        {
+          "year": 1997,
+          "champions": [
+            "Martina Hingis"
+          ],
+          "runnersUp": [
+            "Jana Novotna"
+          ],
+          "score": "2-6, 6-3, 6-3"
+        },
+        {
+          "year": 1998,
+          "champions": [
+            "Jana Novotna"
+          ],
+          "runnersUp": [
+            "Nathalie Tauziat"
+          ],
+          "score": "6-4, 7-6(2)"
+        },
+        {
+          "year": 1999,
+          "champions": [
+            "Lindsay Davenport"
+          ],
+          "runnersUp": [
+            "Steffi Graf"
+          ],
+          "score": "6-4, 7-5"
+        },
+        {
+          "year": 2000,
+          "champions": [
+            "Venus Williams"
+          ],
+          "runnersUp": [
+            "Lindsay Davenport"
+          ],
+          "score": "6-3, 7-6(3)"
+        },
+        {
+          "year": 2001,
+          "champions": [
+            "Venus Williams"
+          ],
+          "runnersUp": [
+            "Justine Henin"
+          ],
+          "score": "6-1, 3-6, 6-0"
+        },
+        {
+          "year": 2002,
+          "champions": [
+            "Serena Williams"
+          ],
+          "runnersUp": [
+            "Venus Williams"
+          ],
+          "score": "7-6(4), 6-3"
+        },
+        {
+          "year": 2003,
+          "champions": [
+            "Serena Williams"
+          ],
+          "runnersUp": [
+            "Venus Williams"
+          ],
+          "score": "4-6, 6-4, 6-2"
+        },
+        {
+          "year": 2004,
+          "champions": [
+            "Maria Sharapova"
+          ],
+          "runnersUp": [
+            "Serena Williams"
+          ],
+          "score": "6-1, 6-4"
+        },
+        {
+          "year": 2005,
+          "champions": [
+            "Venus Williams"
+          ],
+          "runnersUp": [
+            "Lindsay Davenport"
+          ],
+          "score": "4-6, 7-6(4), 9-7"
+        },
+        {
+          "year": 2006,
+          "champions": [
+            "Amélie Mauresmo"
+          ],
+          "runnersUp": [
+            "Justine Henin"
+          ],
+          "score": "2-6, 6-3, 6-4"
+        },
+        {
+          "year": 2007,
+          "champions": [
+            "Venus Williams"
+          ],
+          "runnersUp": [
+            "Marion Bartoli"
+          ],
+          "score": "6-4, 6-1"
+        },
+        {
+          "year": 2008,
+          "champions": [
+            "Venus Williams"
+          ],
+          "runnersUp": [
+            "Serena Williams"
+          ],
+          "score": "7-5, 6-4"
+        },
+        {
+          "year": 2009,
+          "champions": [
+            "Serena Williams"
+          ],
+          "runnersUp": [
+            "Venus Williams"
+          ],
+          "score": "7-6(3), 6-2"
+        },
+        {
+          "year": 2010,
+          "champions": [
+            "Serena Williams"
+          ],
+          "runnersUp": [
+            "Vera Zvonareva"
+          ],
+          "score": "6-3, 6-2"
+        },
+        {
+          "year": 2011,
+          "champions": [
+            "Petra Kvitova"
+          ],
+          "runnersUp": [
+            "Maria Sharapova"
+          ],
+          "score": "6-3, 6-4"
+        },
+        {
+          "year": 2012,
+          "champions": [
+            "Serena Williams"
+          ],
+          "runnersUp": [
+            "Agnieszka Radwanska"
+          ],
+          "score": "6-1, 5-7, 6-2"
+        },
+        {
+          "year": 2013,
+          "champions": [
+            "Marion Bartoli"
+          ],
+          "runnersUp": [
+            "Sabine Lisicki"
+          ],
+          "score": "6-1, 6-4"
+        },
+        {
+          "year": 2014,
+          "champions": [
+            "Petra Kvitova"
+          ],
+          "runnersUp": [
+            "Eugenie Bouchard"
+          ],
+          "score": "6-3, 6-0"
+        },
+        {
+          "year": 2015,
+          "champions": [
+            "Serena Williams"
+          ],
+          "runnersUp": [
+            "Garbiñe Muguruza"
+          ],
+          "score": "6-4, 6-4"
+        },
+        {
+          "year": 2016,
+          "champions": [
+            "Serena Williams"
+          ],
+          "runnersUp": [
+            "Angelique Kerber"
+          ],
+          "score": "7-5, 6-3"
+        },
+        {
+          "year": 2017,
+          "champions": [
+            "Garbiñe Muguruza"
+          ],
+          "runnersUp": [
+            "Venus Williams"
+          ],
+          "score": "7-5, 6-0"
+        },
+        {
+          "year": 2018,
+          "champions": [
+            "Angelique Kerber"
+          ],
+          "runnersUp": [
+            "Serena Williams"
+          ],
+          "score": "6-3, 6-3"
+        },
+        {
+          "year": 2019,
+          "champions": [
+            "Simona Halep"
+          ],
+          "runnersUp": [
+            "Serena Williams"
+          ],
+          "score": "6-2, 6-2"
+        },
+        {
+          "year": 2020,
+          "champions": [],
+          "runnersUp": [],
+          "score": "Not held",
+          "status": "cancelled"
+        },
+        {
+          "year": 2021,
+          "champions": [
+            "Ashleigh Barty"
+          ],
+          "runnersUp": [
+            "Karolina Pliskova"
+          ],
+          "score": "6-3, 6-7(4), 6-3"
+        },
+        {
+          "year": 2022,
+          "champions": [
+            "Elena Rybakina"
+          ],
+          "runnersUp": [
+            "Ons Jabeur"
+          ],
+          "score": "3-6, 6-2, 6-2"
+        },
+        {
+          "year": 2023,
+          "champions": [
+            "Marketa Vondrousova"
+          ],
+          "runnersUp": [
+            "Ons Jabeur"
+          ],
+          "score": "6-4, 6-4"
+        },
+        {
+          "year": 2024,
+          "champions": [
+            "Barbora Krejcikova"
+          ],
+          "runnersUp": [
+            "Jasmine Paolini"
+          ],
+          "score": "6-2, 2-6, 6-4"
+        },
+        {
+          "year": 2025,
+          "champions": [
+            "Iga Swiatek"
+          ],
+          "runnersUp": [
+            "Amanda Anisimova"
+          ],
+          "score": "6-0, 6-0"
+        },
+        {
+          "year": 2026,
+          "champions": [
+            "Linda Noskova"
+          ],
+          "runnersUp": [
+            "Karolina Muchova"
+          ],
+          "score": "6-2, 5-7, 6-3"
+        }
+      ]
+    },
+    {
+      "id": "women_doubles",
+      "label": "Women's Doubles",
+      "records": [
+        {
+          "year": 1968,
+          "champions": [
+            "Rosemary Casals",
+            "Billie Jean King"
+          ],
+          "runnersUp": [
+            "Francoise Durr",
+            "Ann Jones"
+          ],
+          "score": "3-6, 6-4, 7-5"
+        },
+        {
+          "year": 1969,
+          "champions": [
+            "Margaret Court",
+            "Judy Tegart"
+          ],
+          "runnersUp": [
+            "Patty Hogan",
+            "Peggy Michel"
+          ],
+          "score": "9-7, 6-2"
+        },
+        {
+          "year": 1970,
+          "champions": [
+            "Rosemary Casals",
+            "Billie Jean King"
+          ],
+          "runnersUp": [
+            "Francoise Durr",
+            "Virginia Wade"
+          ],
+          "score": "6-2, 6-3"
+        },
+        {
+          "year": 1971,
+          "champions": [
+            "Rosemary Casals",
+            "Billie Jean King"
+          ],
+          "runnersUp": [
+            "Margaret Court",
+            "Evonne Goolagong"
+          ],
+          "score": "6-3, 6-2"
+        },
+        {
+          "year": 1972,
+          "champions": [
+            "Billie Jean King",
+            "Betty Stove"
+          ],
+          "runnersUp": [
+            "Judy Dalton",
+            "Francoise Durr"
+          ],
+          "score": "6-2, 4-6, 6-3"
+        },
+        {
+          "year": 1973,
+          "champions": [
+            "Rosemary Casals",
+            "Billie Jean King"
+          ],
+          "runnersUp": [
+            "Francoise Durr",
+            "Betty Stove"
+          ],
+          "score": "6-1, 4-6, 7-5"
+        },
+        {
+          "year": 1974,
+          "champions": [
+            "Evonne Goolagong",
+            "Peggy Michel"
+          ],
+          "runnersUp": [
+            "Helen Gourlay",
+            "Karen Krantzcke"
+          ],
+          "score": "2-6, 6-4, 6-3"
+        },
+        {
+          "year": 1975,
+          "champions": [
+            "Ann Kiyomura",
+            "Kazuko Sawamatsu"
+          ],
+          "runnersUp": [
+            "Francoise Durr",
+            "Betty Stove"
+          ],
+          "score": "7-5, 1-6, 7-5"
+        },
+        {
+          "year": 1976,
+          "champions": [
+            "Chris Evert",
+            "Martina Navratilova"
+          ],
+          "runnersUp": [
+            "Billie Jean King",
+            "Betty Stove"
+          ],
+          "score": "6-1, 3-6, 7-5"
+        },
+        {
+          "year": 1977,
+          "champions": [
+            "Helen Gourlay",
+            "JoAnne Russell"
+          ],
+          "runnersUp": [
+            "Martina Navratilova",
+            "Betty Stove"
+          ],
+          "score": "6-3, 6-3"
+        },
+        {
+          "year": 1978,
+          "champions": [
+            "Mima Jaušovec",
+            "Virginia Ruzici"
+          ],
+          "runnersUp": [
+            "Kerry Reid",
+            "Wendy Turnbull"
+          ],
+          "score": "4-6, 9-8(10-8), 6-3"
+        },
+        {
+          "year": 1979,
+          "champions": [
+            "Billie Jean King",
+            "Martina Navratilova"
+          ],
+          "runnersUp": [
+            "Betty Stove",
+            "Wendy Turnbull"
+          ],
+          "score": "5-7, 6-3, 6-2"
+        },
+        {
+          "year": 1980,
+          "champions": [
+            "Kathy Jordan",
+            "Anne Smith"
+          ],
+          "runnersUp": [
+            "Rosemary Casals",
+            "Wendy Turnbull"
+          ],
+          "score": "4-6, 7-5, 6-1"
+        },
+        {
+          "year": 1981,
+          "champions": [
+            "Martina Navratilova",
+            "Pam Shriver"
+          ],
+          "runnersUp": [
+            "Kathy Jordan",
+            "Anne Smith"
+          ],
+          "score": "6-3, 7-6(8-6)"
+        },
+        {
+          "year": 1982,
+          "champions": [
+            "Martina Navratilova",
+            "Pam Shriver"
+          ],
+          "runnersUp": [
+            "Kathy Jordan",
+            "Anne Smith"
+          ],
+          "score": "6-4, 6-1"
+        },
+        {
+          "year": 1983,
+          "champions": [
+            "Martina Navratilova",
+            "Pam Shriver"
+          ],
+          "runnersUp": [
+            "Rosemary Casals",
+            "Wendy Turnbull"
+          ],
+          "score": "6-2, 6-2"
+        },
+        {
+          "year": 1984,
+          "champions": [
+            "Martina Navratilova",
+            "Pam Shriver"
+          ],
+          "runnersUp": [
+            "Kathy Jordan",
+            "Anne Smith"
+          ],
+          "score": "6-3, 6-4"
+        },
+        {
+          "year": 1985,
+          "champions": [
+            "Kathy Jordan",
+            "Elizabeth Smylie"
+          ],
+          "runnersUp": [
+            "Martina Navratilova",
+            "Pam Shriver"
+          ],
+          "score": "5-7, 6-3, 6-4"
+        },
+        {
+          "year": 1986,
+          "champions": [
+            "Martina Navratilova",
+            "Pam Shriver"
+          ],
+          "runnersUp": [
+            "Hana Mandlikova",
+            "Wendy Turnbull"
+          ],
+          "score": "6-1, 6-3"
+        },
+        {
+          "year": 1987,
+          "champions": [
+            "Claudia Kohde-Kilsch",
+            "Helena Sukova"
+          ],
+          "runnersUp": [
+            "Betsy Nagelsen",
+            "Elizabeth Smylie"
+          ],
+          "score": "7-5, 7-5"
+        },
+        {
+          "year": 1988,
+          "champions": [
+            "Steffi Graf",
+            "Gabriela Sabatini"
+          ],
+          "runnersUp": [
+            "Larisa Savchenko",
+            "Natasha Zvereva"
+          ],
+          "score": "6-3, 1-6, 12-10"
+        },
+        {
+          "year": 1989,
+          "champions": [
+            "Jana Novotna",
+            "Helena Sukova"
+          ],
+          "runnersUp": [
+            "Larisa Savchenko",
+            "Natasha Zvereva"
+          ],
+          "score": "6-1, 6-2"
+        },
+        {
+          "year": 1990,
+          "champions": [
+            "Jana Novotna",
+            "Helena Sukova"
+          ],
+          "runnersUp": [
+            "Kathy Jordan",
+            "Elizabeth Smylie"
+          ],
+          "score": "6-3, 6-4"
+        },
+        {
+          "year": 1991,
+          "champions": [
+            "Larisa Savchenko",
+            "Natasha Zvereva"
+          ],
+          "runnersUp": [
+            "Gigi Fernandez",
+            "Jana Novotna"
+          ],
+          "score": "6-4, 3-6, 6-4"
+        },
+        {
+          "year": 1992,
+          "champions": [
+            "Gigi Fernandez",
+            "Natasha Zvereva"
+          ],
+          "runnersUp": [
+            "Larisa Neiland",
+            "Jana Novotna"
+          ],
+          "score": "6-4, 6-1"
+        },
+        {
+          "year": 1993,
+          "champions": [
+            "Gigi Fernandez",
+            "Natasha Zvereva"
+          ],
+          "runnersUp": [
+            "Larisa Neiland",
+            "Jana Novotna"
+          ],
+          "score": "6-4, 6-7(4), 7-5"
+        },
+        {
+          "year": 1994,
+          "champions": [
+            "Gigi Fernandez",
+            "Natasha Zvereva"
+          ],
+          "runnersUp": [
+            "Jana Novotna",
+            "Arantxa Sanchez Vicario"
+          ],
+          "score": "6-4, 6-1"
+        },
+        {
+          "year": 1995,
+          "champions": [
+            "Jana Novotna",
+            "Arantxa Sanchez Vicario"
+          ],
+          "runnersUp": [
+            "Gigi Fernandez",
+            "Natasha Zvereva"
+          ],
+          "score": "5-7, 7-5, 6-4"
+        },
+        {
+          "year": 1996,
+          "champions": [
+            "Martina Hingis",
+            "Helena Sukova"
+          ],
+          "runnersUp": [
+            "Meredith McGrath",
+            "Larisa Neiland"
+          ],
+          "score": "5-7, 7-5, 6-1"
+        },
+        {
+          "year": 1997,
+          "champions": [
+            "Gigi Fernandez",
+            "Natasha Zvereva"
+          ],
+          "runnersUp": [
+            "Nicole Arendt",
+            "Manon Bollegraf"
+          ],
+          "score": "7-6(4), 6-4"
+        },
+        {
+          "year": 1998,
+          "champions": [
+            "Martina Hingis",
+            "Jana Novotna"
+          ],
+          "runnersUp": [
+            "Lindsay Davenport",
+            "Natasha Zvereva"
+          ],
+          "score": "6-3, 3-6, 8-6"
+        },
+        {
+          "year": 1999,
+          "champions": [
+            "Lindsay Davenport",
+            "Corina Morariu"
+          ],
+          "runnersUp": [
+            "Marian de Swardt",
+            "Elena Tatarkova"
+          ],
+          "score": "6-4, 6-4"
+        },
+        {
+          "year": 2000,
+          "champions": [
+            "Serena Williams",
+            "Venus Williams"
+          ],
+          "runnersUp": [
+            "Julie Halard-Decugis",
+            "Ai Sugiyama"
+          ],
+          "score": "6-3, 6-2"
+        },
+        {
+          "year": 2001,
+          "champions": [
+            "Lisa Raymond",
+            "Rennae Stubbs"
+          ],
+          "runnersUp": [
+            "Kim Clijsters",
+            "Ai Sugiyama"
+          ],
+          "score": "6-4, 6-3"
+        },
+        {
+          "year": 2002,
+          "champions": [
+            "Serena Williams",
+            "Venus Williams"
+          ],
+          "runnersUp": [
+            "Virginia Ruano Pascual",
+            "Paola Suarez"
+          ],
+          "score": "6-2, 7-5"
+        },
+        {
+          "year": 2003,
+          "champions": [
+            "Kim Clijsters",
+            "Ai Sugiyama"
+          ],
+          "runnersUp": [
+            "Virginia Ruano Pascual",
+            "Paola Suarez"
+          ],
+          "score": "6-4, 6-4"
+        },
+        {
+          "year": 2004,
+          "champions": [
+            "Cara Black",
+            "Rennae Stubbs"
+          ],
+          "runnersUp": [
+            "Liezel Huber",
+            "Ai Sugiyama"
+          ],
+          "score": "6-3, 7-6(5)"
+        },
+        {
+          "year": 2005,
+          "champions": [
+            "Cara Black",
+            "Liezel Huber"
+          ],
+          "runnersUp": [
+            "Svetlana Kuznetsova",
+            "Amelie Mauresmo"
+          ],
+          "score": "6-2, 6-1"
+        },
+        {
+          "year": 2006,
+          "champions": [
+            "Zi Yan",
+            "Jie Zheng"
+          ],
+          "runnersUp": [
+            "Virginia Ruano Pascual",
+            "Paola Suarez"
+          ],
+          "score": "6-3, 3-6, 6-2"
+        },
+        {
+          "year": 2007,
+          "champions": [
+            "Cara Black",
+            "Liezel Huber"
+          ],
+          "runnersUp": [
+            "Katarina Srebotnik",
+            "Ai Sugiyama"
+          ],
+          "score": "3-6, 6-3, 6-2"
+        },
+        {
+          "year": 2008,
+          "champions": [
+            "Serena Williams",
+            "Venus Williams"
+          ],
+          "runnersUp": [
+            "Lisa Raymond",
+            "Samantha Stosur"
+          ],
+          "score": "6-2, 6-2"
+        },
+        {
+          "year": 2009,
+          "champions": [
+            "Serena Williams",
+            "Venus Williams"
+          ],
+          "runnersUp": [
+            "Samantha Stosur",
+            "Rennae Stubbs"
+          ],
+          "score": "7-6(4), 6-4"
+        },
+        {
+          "year": 2010,
+          "champions": [
+            "Vania King",
+            "Yaroslava Shvedova"
+          ],
+          "runnersUp": [
+            "Elena Vesnina",
+            "Vera Zvonareva"
+          ],
+          "score": "7-6, 6-2"
+        },
+        {
+          "year": 2011,
+          "champions": [
+            "Kveta Peschke",
+            "Katarina Srebotnik"
+          ],
+          "runnersUp": [
+            "Sabine Lisicki",
+            "Samantha Stosur"
+          ],
+          "score": "6-3, 6-1"
+        },
+        {
+          "year": 2012,
+          "champions": [
+            "Serena Williams",
+            "Venus Williams"
+          ],
+          "runnersUp": [
+            "Andrea Hlavackova",
+            "Lucie Hradecka"
+          ],
+          "score": "7-5, 6-4"
+        },
+        {
+          "year": 2013,
+          "champions": [
+            "Hsieh Su-wei",
+            "Peng Shuai"
+          ],
+          "runnersUp": [
+            "Ashleigh Barty",
+            "Casey Dellacqua"
+          ],
+          "score": "7-6, 6-1"
+        },
+        {
+          "year": 2014,
+          "champions": [
+            "Sara Errani",
+            "Roberta Vinci"
+          ],
+          "runnersUp": [
+            "Timea Babos",
+            "Kristina Mladenovic"
+          ],
+          "score": "6-1, 6-3"
+        },
+        {
+          "year": 2015,
+          "champions": [
+            "Martina Hingis",
+            "Sania Mirza"
+          ],
+          "runnersUp": [
+            "Ekaterina Makarova",
+            "Elena Vesnina"
+          ],
+          "score": "5-7, 7-6, 7-5"
+        },
+        {
+          "year": 2016,
+          "champions": [
+            "Serena Williams",
+            "Venus Williams"
+          ],
+          "runnersUp": [
+            "Timea Babos",
+            "Yaroslava Shvedova"
+          ],
+          "score": "6-3, 6-4"
+        },
+        {
+          "year": 2017,
+          "champions": [
+            "Ekaterina Makarova",
+            "Elena Vesnina"
+          ],
+          "runnersUp": [
+            "Chan Hao-ching",
+            "Monica Niculescu"
+          ],
+          "score": "6-0, 6-0"
+        },
+        {
+          "year": 2018,
+          "champions": [
+            "Barbora Krejcikova",
+            "Katerina Siniakova"
+          ],
+          "runnersUp": [
+            "Nicole Melichar",
+            "Kveta Peschke"
+          ],
+          "score": "6-4, 4-6, 6-0"
+        },
+        {
+          "year": 2019,
+          "champions": [
+            "Barbora Strycova",
+            "Hsieh Su-wei"
+          ],
+          "runnersUp": [
+            "Gabriela Dabrowski",
+            "Xu Yifan"
+          ],
+          "score": "6-2, 6-4"
+        },
+        {
+          "year": 2020,
+          "champions": [],
+          "runnersUp": [],
+          "score": "Not held",
+          "status": "cancelled"
+        },
+        {
+          "year": 2021,
+          "champions": [
+            "Hsieh Su-wei",
+            "Elise Mertens"
+          ],
+          "runnersUp": [
+            "Elena Vesnina",
+            "Veronika Kudermetova"
+          ],
+          "score": "3-6, 7-5, 9-7"
+        },
+        {
+          "year": 2022,
+          "champions": [
+            "Barbora Krejcikova",
+            "Katerina Siniakova"
+          ],
+          "runnersUp": [
+            "Elise Mertens",
+            "Zhang Shuai"
+          ],
+          "score": "6-2, 6-4"
+        },
+        {
+          "year": 2023,
+          "champions": [
+            "Hsieh Su-wei",
+            "Barbora Strycova"
+          ],
+          "runnersUp": [
+            "Storm Hunter",
+            "Elise Mertens"
+          ],
+          "score": "7-5, 6-4"
+        },
+        {
+          "year": 2024,
+          "champions": [
+            "Katerina Siniakova",
+            "Taylor Townsend"
+          ],
+          "runnersUp": [
+            "Gabriela Dabrowski",
+            "Erin Routliffe"
+          ],
+          "score": "7-6, 7-6"
+        },
+        {
+          "year": 2025,
+          "champions": [
+            "Veronika Kudermetova",
+            "Elise Mertens"
+          ],
+          "runnersUp": [
+            "Hsieh Su-wei",
+            "Jelena Ostapenko"
+          ],
+          "score": "3-6, 6-2, 6-4"
+        },
+        {
+          "year": 2026,
+          "champions": [
+            "Guo Hanyu",
+            "Kristina Mladenovic"
+          ],
+          "runnersUp": [
+            "Gabriela Dabrowski",
+            "Luisa Stefani"
+          ],
+          "score": "6-3, 7-5"
+        }
+      ]
+    },
+    {
+      "id": "mixed_doubles",
+      "label": "Mixed Doubles",
+      "records": [
+        {
+          "year": 1968,
+          "champions": [
+            "Ken Fletcher",
+            "Margaret Court"
+          ],
+          "runnersUp": [
+            "Alex Metreveli",
+            "Olga Morozova"
+          ],
+          "score": "6-1, 14-12"
+        },
+        {
+          "year": 1969,
+          "champions": [
+            "Fred Stolle",
+            "Ann Jones"
+          ],
+          "runnersUp": [
+            "Tony Roche",
+            "Judy Tegart"
+          ],
+          "score": "6-2, 6-3"
+        },
+        {
+          "year": 1970,
+          "champions": [
+            "Ilie Nastase",
+            "Rosie Casals"
+          ],
+          "runnersUp": [
+            "Alex Metreveli",
+            "Olga Morozova"
+          ],
+          "score": "6-3, 4-6, 9-7"
+        },
+        {
+          "year": 1971,
+          "champions": [
+            "Owen Davidson",
+            "Billie Jean King"
+          ],
+          "runnersUp": [
+            "Marty Riessen",
+            "Margaret Court"
+          ],
+          "score": "3-6, 6-2, 15-13"
+        },
+        {
+          "year": 1972,
+          "champions": [
+            "Ilie Nastase",
+            "Rosie Casals"
+          ],
+          "runnersUp": [
+            "Kim Warwick",
+            "Evonne Goolagong"
+          ],
+          "score": "6-4, 6-4"
+        },
+        {
+          "year": 1973,
+          "champions": [
+            "Owen Davidson",
+            "Billie Jean King"
+          ],
+          "runnersUp": [
+            "Marty Riessen",
+            "Margaret Court"
+          ],
+          "score": "6-3, 6-4"
+        },
+        {
+          "year": 1974,
+          "champions": [
+            "Owen Davidson",
+            "Billie Jean King"
+          ],
+          "runnersUp": [
+            "Marty Riessen",
+            "Margaret Court"
+          ],
+          "score": "6-3, 6-2"
+        },
+        {
+          "year": 1975,
+          "champions": [
+            "Marty Riessen",
+            "Margaret Court"
+          ],
+          "runnersUp": [
+            "Tony Roche",
+            "Françoise Dürr"
+          ],
+          "score": "6-3, 8-9, 6-3"
+        },
+        {
+          "year": 1976,
+          "champions": [
+            "Tony Roche",
+            "Françoise Dürr"
+          ],
+          "runnersUp": [
+            "Kim Warwick",
+            "Evonne Goolagong"
+          ],
+          "score": "6-3, 6-4"
+        },
+        {
+          "year": 1977,
+          "champions": [
+            "Bob Hewitt",
+            "Greer Stevens"
+          ],
+          "runnersUp": [
+            "Frew McMillan",
+            "Betty Stöve"
+          ],
+          "score": "6-3, 6-4"
+        },
+        {
+          "year": 1978,
+          "champions": [
+            "Frew McMillan",
+            "Betty Stöve"
+          ],
+          "runnersUp": [
+            "Bob Hewitt",
+            "Greer Stevens"
+          ],
+          "score": "6-3, 6-4"
+        },
+        {
+          "year": 1979,
+          "champions": [
+            "Bob Hewitt",
+            "Greer Stevens"
+          ],
+          "runnersUp": [
+            "Frew McMillan",
+            "Betty Stöve"
+          ],
+          "score": "6-3, 6-4"
+        },
+        {
+          "year": 1980,
+          "champions": [
+            "John Austin",
+            "Tracy Austin"
+          ],
+          "runnersUp": [
+            "Mark Edmondson",
+            "Dianne Fromholtz"
+          ],
+          "score": "4-6, 7-6, 6-3"
+        },
+        {
+          "year": 1981,
+          "champions": [
+            "Frew McMillan",
+            "Betty Stöve"
+          ],
+          "runnersUp": [
+            "John Austin",
+            "Tracy Austin"
+          ],
+          "score": "6-1, 6-3"
+        },
+        {
+          "year": 1982,
+          "champions": [
+            "Kevin Curren",
+            "Anne Smith"
+          ],
+          "runnersUp": [
+            "John Lloyd",
+            "Wendy Turnbull"
+          ],
+          "score": "6-3, 6-3"
+        },
+        {
+          "year": 1983,
+          "champions": [
+            "John Lloyd",
+            "Wendy Turnbull"
+          ],
+          "runnersUp": [
+            "John Fitzgerald",
+            "Elizabeth Smylie"
+          ],
+          "score": "6-4, 6-3"
+        },
+        {
+          "year": 1984,
+          "champions": [
+            "John Lloyd",
+            "Wendy Turnbull"
+          ],
+          "runnersUp": [
+            "Frew McMillan",
+            "Betty Stöve"
+          ],
+          "score": "6-3, 6-3"
+        },
+        {
+          "year": 1985,
+          "champions": [
+            "Paul McNamee",
+            "Martina Navratilova"
+          ],
+          "runnersUp": [
+            "Heinz Günthardt",
+            "Claudia Kohde-Kilsch"
+          ],
+          "score": "Not independently verified"
+        },
+        {
+          "year": 1986,
+          "champions": [
+            "Ken Flach",
+            "Kathy Jordan"
+          ],
+          "runnersUp": [
+            "John Fitzgerald",
+            "Elizabeth Smylie"
+          ],
+          "score": "Not independently verified"
+        },
+        {
+          "year": 1987,
+          "champions": [
+            "Jeremy Bates",
+            "Jo Durie"
+          ],
+          "runnersUp": [
+            "Peter Fleming",
+            "Martina Navratilova"
+          ],
+          "score": "Not independently verified"
+        },
+        {
+          "year": 1988,
+          "champions": [
+            "Sherwood Stewart",
+            "Zina Garrison"
+          ],
+          "runnersUp": [
+            "Kelly Jones",
+            "Gretchen Magers"
+          ],
+          "score": "Not independently verified"
+        },
+        {
+          "year": 1989,
+          "champions": [
+            "Jim Pugh",
+            "Jana Novotna"
+          ],
+          "runnersUp": [
+            "Mark Kratzmann",
+            "Jenny Byrne"
+          ],
+          "score": "Not independently verified"
+        },
+        {
+          "year": 1990,
+          "champions": [
+            "Rick Leach",
+            "Zina Garrison"
+          ],
+          "runnersUp": [
+            "Jim Pugh",
+            "Jana Novotna"
+          ],
+          "score": "Not independently verified"
+        },
+        {
+          "year": 1991,
+          "champions": [
+            "John Fitzgerald",
+            "Elizabeth Smylie"
+          ],
+          "runnersUp": [
+            "Jim Pugh",
+            "Jana Novotna"
+          ],
+          "score": "Not independently verified"
+        },
+        {
+          "year": 1992,
+          "champions": [
+            "Cyril Suk",
+            "Larisa Neiland"
+          ],
+          "runnersUp": [
+            "Mark Woodforde",
+            "Martina Navratilova"
+          ],
+          "score": "Not independently verified"
+        },
+        {
+          "year": 1993,
+          "champions": [
+            "Mark Woodforde",
+            "Martina Navratilova"
+          ],
+          "runnersUp": [
+            "Todd Woodbridge",
+            "Helena Sukova"
+          ],
+          "score": "Not independently verified"
+        },
+        {
+          "year": 1994,
+          "champions": [
+            "Todd Woodbridge",
+            "Helena Sukova"
+          ],
+          "runnersUp": [
+            "Mark Woodforde",
+            "Martina Navratilova"
+          ],
+          "score": "Not independently verified"
+        },
+        {
+          "year": 1995,
+          "champions": [
+            "Jonathan Stark",
+            "Martina Navratilova"
+          ],
+          "runnersUp": [
+            "Mark Woodforde",
+            "Nicole Bradtke"
+          ],
+          "score": "Not independently verified"
+        },
+        {
+          "year": 1996,
+          "champions": [
+            "Cyril Suk",
+            "Helena Sukova"
+          ],
+          "runnersUp": [
+            "Mark Woodforde",
+            "Larisa Neiland"
+          ],
+          "score": "Not independently verified"
+        },
+        {
+          "year": 1997,
+          "champions": [
+            "Cyril Suk",
+            "Helena Sukova"
+          ],
+          "runnersUp": [
+            "Andrei Olhovskiy",
+            "Larisa Neiland"
+          ],
+          "score": "4-6, 6-3, 6-4"
+        },
+        {
+          "year": 1998,
+          "champions": [
+            "Max Mirnyi",
+            "Serena Williams"
+          ],
+          "runnersUp": [
+            "Mahesh Bhupathi",
+            "Mirjana Lucic"
+          ],
+          "score": "6-4, 6-4"
+        },
+        {
+          "year": 1999,
+          "champions": [
+            "Leander Paes",
+            "Lisa Raymond"
+          ],
+          "runnersUp": [
+            "Jonas Bjorkman",
+            "Anna Kournikova"
+          ],
+          "score": "6-4, 3-6, 6-3"
+        },
+        {
+          "year": 2000,
+          "champions": [
+            "Donald Johnson",
+            "Kimberly Po"
+          ],
+          "runnersUp": [
+            "Lleyton Hewitt",
+            "Kim Clijsters"
+          ],
+          "score": "6-4, 7-6(3)"
+        },
+        {
+          "year": 2001,
+          "champions": [
+            "Leos Friedl",
+            "Daniela Hantuchova"
+          ],
+          "runnersUp": [
+            "Mike Bryan",
+            "Liezel Huber"
+          ],
+          "score": "4-6, 6-3, 6-2"
+        },
+        {
+          "year": 2002,
+          "champions": [
+            "Mahesh Bhupathi",
+            "Elena Likhovtseva"
+          ],
+          "runnersUp": [
+            "Kevin Ullyett",
+            "Daniela Hantuchova"
+          ],
+          "score": "Not independently verified"
+        },
+        {
+          "year": 2003,
+          "champions": [
+            "Leander Paes",
+            "Martina Navratilova"
+          ],
+          "runnersUp": [
+            "Andy Ram",
+            "Anastasia Rodionova"
+          ],
+          "score": "Not independently verified"
+        },
+        {
+          "year": 2004,
+          "champions": [
+            "Wayne Black",
+            "Cara Black"
+          ],
+          "runnersUp": [
+            "Paul Hanley",
+            "Alicia Molik"
+          ],
+          "score": "Not independently verified"
+        },
+        {
+          "year": 2005,
+          "champions": [
+            "Mahesh Bhupathi",
+            "Mary Pierce"
+          ],
+          "runnersUp": [
+            "Paul Hanley",
+            "Tatiana Perebiynis"
+          ],
+          "score": "Not independently verified"
+        },
+        {
+          "year": 2006,
+          "champions": [
+            "Andy Ram",
+            "Vera Zvonareva"
+          ],
+          "runnersUp": [
+            "Bob Bryan",
+            "Venus Williams"
+          ],
+          "score": "Not independently verified"
+        },
+        {
+          "year": 2007,
+          "champions": [
+            "Jamie Murray",
+            "Jelena Jankovic"
+          ],
+          "runnersUp": [
+            "Jonas Bjorkman",
+            "Alicia Molik"
+          ],
+          "score": "Not independently verified"
+        },
+        {
+          "year": 2008,
+          "champions": [
+            "Bob Bryan",
+            "Samantha Stosur"
+          ],
+          "runnersUp": [
+            "Mike Bryan",
+            "Katarina Srebotnik"
+          ],
+          "score": "Not independently verified"
+        },
+        {
+          "year": 2009,
+          "champions": [
+            "Mark Knowles",
+            "Anna-Lena Gronefeld"
+          ],
+          "runnersUp": [
+            "Leander Paes",
+            "Cara Black"
+          ],
+          "score": "Not independently verified"
+        },
+        {
+          "year": 2010,
+          "champions": [
+            "Leander Paes",
+            "Cara Black"
+          ],
+          "runnersUp": [
+            "Wesley Moodie",
+            "Lisa Raymond"
+          ],
+          "score": "6-4, 7-6"
+        },
+        {
+          "year": 2011,
+          "champions": [
+            "Jurgen Melzer",
+            "Iveta Benesova"
+          ],
+          "runnersUp": [
+            "Mahesh Bhupathi",
+            "Elena Vesnina"
+          ],
+          "score": "6-3, 6-2"
+        },
+        {
+          "year": 2012,
+          "champions": [
+            "Mike Bryan",
+            "Lisa Raymond"
+          ],
+          "runnersUp": [
+            "Leander Paes",
+            "Elena Vesnina"
+          ],
+          "score": "6-3, 5-7, 6-4"
+        },
+        {
+          "year": 2013,
+          "champions": [
+            "Daniel Nestor",
+            "Kristina Mladenovic"
+          ],
+          "runnersUp": [
+            "Bruno Soares",
+            "Lisa Raymond"
+          ],
+          "score": "5-7, 6-2, 8-6"
+        },
+        {
+          "year": 2014,
+          "champions": [
+            "Nenad Zimonjic",
+            "Samantha Stosur"
+          ],
+          "runnersUp": [
+            "Max Mirnyi",
+            "Chan Hao-ching"
+          ],
+          "score": "6-4, 6-2"
+        },
+        {
+          "year": 2015,
+          "champions": [
+            "Leander Paes",
+            "Martina Hingis"
+          ],
+          "runnersUp": [
+            "Alexander Peya",
+            "Timea Babos"
+          ],
+          "score": "6-1, 6-1"
+        },
+        {
+          "year": 2016,
+          "champions": [
+            "Henri Kontinen",
+            "Heather Watson"
+          ],
+          "runnersUp": [
+            "Robert Farah",
+            "Anna-Lena Gronefeld"
+          ],
+          "score": "7-6, 6-4"
+        },
+        {
+          "year": 2017,
+          "champions": [
+            "Jamie Murray",
+            "Martina Hingis"
+          ],
+          "runnersUp": [
+            "Henri Kontinen",
+            "Heather Watson"
+          ],
+          "score": "6-4, 6-4"
+        },
+        {
+          "year": 2018,
+          "champions": [
+            "Alexander Peya",
+            "Nicole Melichar"
+          ],
+          "runnersUp": [
+            "Jamie Murray",
+            "Victoria Azarenka"
+          ],
+          "score": "7-6, 6-3"
+        },
+        {
+          "year": 2019,
+          "champions": [
+            "Ivan Dodig",
+            "Chan Yung-jan"
+          ],
+          "runnersUp": [
+            "Robert Lindstedt",
+            "Jelena Ostapenko"
+          ],
+          "score": "6-2, 6-3"
+        },
+        {
+          "year": 2020,
+          "champions": [],
+          "runnersUp": [],
+          "score": "Not held",
+          "status": "cancelled"
+        },
+        {
+          "year": 2021,
+          "champions": [
+            "Neal Skupski",
+            "Desirae Krawczyk"
+          ],
+          "runnersUp": [
+            "Joe Salisbury",
+            "Harriet Dart"
+          ],
+          "score": "6-2, 7-6"
+        },
+        {
+          "year": 2022,
+          "champions": [
+            "Neal Skupski",
+            "Desirae Krawczyk"
+          ],
+          "runnersUp": [
+            "Matthew Ebden",
+            "Samantha Stosur"
+          ],
+          "score": "6-4, 6-3"
+        },
+        {
+          "year": 2023,
+          "champions": [
+            "Mate Pavic",
+            "Lyudmyla Kichenok"
+          ],
+          "runnersUp": [
+            "Joran Vliegen",
+            "Xu Yifan"
+          ],
+          "score": "6-4, 6-7, 6-3"
+        },
+        {
+          "year": 2024,
+          "champions": [
+            "Jan Zielinski",
+            "Hsieh Su-wei"
+          ],
+          "runnersUp": [
+            "Santiago Gonzalez",
+            "Giuliana Olmos"
+          ],
+          "score": "6-4, 6-2"
+        },
+        {
+          "year": 2025,
+          "champions": [
+            "Sem Verbeek",
+            "Katerina Siniakova"
+          ],
+          "runnersUp": [
+            "Joe Salisbury",
+            "Luisa Stefani"
+          ],
+          "score": "7-6, 7-6"
+        },
+        {
+          "year": 2026,
+          "champions": [
+            "Marcelo Arevalo",
+            "Jelena Ostapenko"
+          ],
+          "runnersUp": [
+            "Marc Polmans",
+            "Storm Hunter"
+          ],
+          "score": "4-6, 7-5, 6-2"
+        }
+      ]
+    }
+  ]
+}
