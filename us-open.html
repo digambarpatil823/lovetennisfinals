@@ -3,13 +3,56 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Explore US Open tennis finals history, champions, runners-up and scores.">
+  <meta name="description" content="Explore US Open tennis finals history, champions, runners-up and scores from 1968 to 2026.">
   <title>US Open Finals | Love Tennis Finals</title>
+
+  <!-- Canonical URL -->
+  <link rel="canonical" href="https://lovetennisfinals.com/us-open.html">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+
+  <!-- Open Graph / Social sharing -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Love Tennis Finals">
+  <meta property="og:title" content="US Open Finals | Love Tennis Finals">
+  <meta property="og:description" content="Explore US Open tennis finals history, champions, runners-up and scores from 1968 to 2026.">
+  <meta property="og:url" content="https://lovetennisfinals.com/us-open.html">
+  <meta property="og:image" content="https://lovetennisfinals.com/images/og-us-open.png">
+
+  <!-- Twitter / X Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="US Open Finals | Love Tennis Finals">
+  <meta name="twitter:description" content="Explore US Open tennis finals history, champions, runners-up and scores from 1968 to 2026.">
+  <meta name="twitter:image" content="https://lovetennisfinals.com/images/og-us-open.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="tournament.css">
-<script src="tournament.js?v=3" defer></script>
+  <script src="tournament.js?v=3" defer></script>
+
+  <!-- Structured data: BreadcrumbList -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://lovetennisfinals.com/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "US Open Finals",
+        "item": "https://lovetennisfinals.com/us-open.html"
+      }
+    ]
+  }
+  </script>
+
 </head>
 <body data-tournament="us-open">
   <header class="site-header">
@@ -72,11 +115,38 @@
       <h2>About the historical archive</h2>
       <p>US Open records span different eras, formats and scoring conventions. Earlier editions may include challenge-round finals, historical event names or score notation that differs from modern records. These details will be retained as the archive is completed.</p>
     </section>
+
+    <!-- EXPLORE OTHER GRAND SLAMS -->
+    <section class="history-note other-slams">
+
+      <h2>Explore other Grand Slams</h2>
+
+      <nav aria-label="Other Grand Slam archives">
+        <ul style="list-style:none;padding:0;margin:14px 0 0;display:flex;flex-wrap:wrap;gap:12px;">
+          <li><a href="australian-open.html" style="color:var(--green);font-weight:700;">🇦🇺 Australian Open</a></li>
+          <li><a href="french-open.html" style="color:var(--green);font-weight:700;">🇫🇷 French Open</a></li>
+          <li><a href="wimbledon.html" style="color:var(--green);font-weight:700;">🇬🇧 Wimbledon</a></li>
+          <li><a href="index.html" style="color:var(--green);font-weight:700;">← Back to Home</a></li>
+        </ul>
+      </nav>
+
+    </section>
+
   </main>
 
   <footer class="site-footer">
-    <strong>LOVE TENNIS FINALS 🎾</strong>
+    <strong>LOVE TENNIS FINALS <span aria-hidden="true">🎾</span></strong>
     <p>Celebrating tennis finals — past, present &amp; future.</p>
+
+    <nav aria-label="Footer navigation" style="margin-top:12px;">
+      <a href="index.html" style="color:var(--green);font-weight:600;margin:0 8px;">Home</a>
+      <a href="australian-open.html" style="color:var(--green);font-weight:600;margin:0 8px;">Australian Open</a>
+      <a href="french-open.html" style="color:var(--green);font-weight:600;margin:0 8px;">French Open</a>
+      <a href="wimbledon.html" style="color:var(--green);font-weight:600;margin:0 8px;">Wimbledon</a>
+      <a href="us-open.html" style="color:var(--green);font-weight:600;margin:0 8px;">US Open</a>
+      <a href="privacy-policy.html" style="color:var(--green);font-weight:600;margin:0 8px;">Privacy Policy</a>
+      <a href="contact.html" style="color:var(--green);font-weight:600;margin:0 8px;">Contact</a>
+    </nav>
   </footer>
 </body>
 </html>
