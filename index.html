@@ -726,13 +726,80 @@
         }
 
         /* =========================
+           HAMBURGER BUTTON
+        ========================= */
+
+        .nav-toggle {
+            display: none;
+            flex-direction: column;
+            justify-content: center;
+            gap: 5px;
+            width: 40px;
+            height: 40px;
+            padding: 6px;
+            background: none;
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            cursor: pointer;
+        }
+
+        .nav-toggle span {
+            display: block;
+            height: 2px;
+            background: var(--green);
+            border-radius: 2px;
+            transition: 0.2s;
+        }
+
+        .nav-toggle[aria-expanded="true"] span:nth-child(1) {
+            transform: translateY(7px) rotate(45deg);
+        }
+        .nav-toggle[aria-expanded="true"] span:nth-child(2) {
+            opacity: 0;
+        }
+        .nav-toggle[aria-expanded="true"] span:nth-child(3) {
+            transform: translateY(-7px) rotate(-45deg);
+        }
+
+        /* =========================
            MOBILE
         ========================= */
 
         @media (max-width: 800px) {
 
+            .nav-toggle {
+                display: flex;
+            }
+
             .nav-links {
                 display: none;
+                position: absolute;
+                top: 100%;
+                left: 0;
+                right: 0;
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 0;
+                background: rgba(250, 249, 245, 0.98);
+                border-bottom: 1px solid var(--border);
+                padding: 12px 24px 20px;
+                z-index: 99;
+                box-shadow: 0 8px 24px rgba(0,50,35,0.08);
+            }
+
+            .nav-links.is-open {
+                display: flex;
+            }
+
+            .nav-links a {
+                padding: 11px 0;
+                font-size: 15px;
+                width: 100%;
+                border-bottom: 1px solid var(--border);
+            }
+
+            .nav-links a:last-child {
+                border-bottom: none;
             }
 
             .hero {
@@ -828,7 +895,7 @@
                 LOVE TENNIS <span>FINALS</span>
             </a>
 
-            <div class="nav-links">
+            <div class="nav-links" id="navLinks">
 
                 <a href="#about" data-section="about">About</a>
 
@@ -845,6 +912,20 @@
                 <a href="#support" data-section="support">Support</a>
 
             </div>
+
+            <!-- Mobile hamburger button -->
+            <button
+                class="nav-toggle"
+                id="navToggle"
+                type="button"
+                aria-label="Open navigation menu"
+                aria-expanded="false"
+                aria-controls="navLinks"
+            >
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
 
         </div>
 
@@ -1337,6 +1418,39 @@
 
         window.addEventListener("scroll", setActiveNav);
         window.addEventListener("load", setActiveNav);
+
+        // Mobile hamburger menu
+        const navToggle = document.getElementById("navToggle");
+        const navLinksEl = document.getElementById("navLinks");
+
+        if (navToggle && navLinksEl) {
+            navToggle.addEventListener("click", () => {
+                const isOpen = navLinksEl.classList.toggle("is-open");
+                navToggle.setAttribute("aria-expanded", String(isOpen));
+                navToggle.setAttribute(
+                    "aria-label",
+                    isOpen ? "Close navigation menu" : "Open navigation menu"
+                );
+            });
+
+            // Close menu when a nav link is clicked
+            navLinksEl.querySelectorAll("a").forEach(link => {
+                link.addEventListener("click", () => {
+                    navLinksEl.classList.remove("is-open");
+                    navToggle.setAttribute("aria-expanded", "false");
+                    navToggle.setAttribute("aria-label", "Open navigation menu");
+                });
+            });
+
+            // Close menu when clicking outside
+            document.addEventListener("click", (e) => {
+                if (!navToggle.contains(e.target) && !navLinksEl.contains(e.target)) {
+                    navLinksEl.classList.remove("is-open");
+                    navToggle.setAttribute("aria-expanded", "false");
+                    navToggle.setAttribute("aria-label", "Open navigation menu");
+                }
+            });
+        }
     </script>
 
 </body>
