@@ -11,6 +11,26 @@
 
   <title>Wimbledon Finals | Love Tennis Finals</title>
 
+  <!-- Canonical URL -->
+  <link rel="canonical" href="https://lovetennisfinals.com/wimbledon.html">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+
+  <!-- Open Graph / Social sharing -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Love Tennis Finals">
+  <meta property="og:title" content="Wimbledon Finals | Love Tennis Finals">
+  <meta property="og:description" content="Explore Wimbledon tennis finals history, champions, runners-up and scores from 1968 to 2026.">
+  <meta property="og:url" content="https://lovetennisfinals.com/wimbledon.html">
+  <meta property="og:image" content="https://lovetennisfinals.com/images/og-wimbledon.svg">
+
+  <!-- Twitter / X Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Wimbledon Finals | Love Tennis Finals">
+  <meta name="twitter:description" content="Explore Wimbledon tennis finals history, champions, runners-up and scores from 1968 to 2026.">
+  <meta name="twitter:image" content="https://lovetennisfinals.com/images/og-wimbledon.svg">
+
   <!-- Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -22,7 +42,29 @@
   <link rel="stylesheet" href="tournament.css">
 
   <!-- Shared Tournament JavaScript -->
-  <script src="tournament.js" defer></script>
+  <script src="tournament.js?v=3" defer></script>
+
+  <!-- Structured data: BreadcrumbList -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://lovetennisfinals.com/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Wimbledon Finals",
+        "item": "https://lovetennisfinals.com/wimbledon.html"
+      }
+    ]
+  }
+  </script>
 
 </head>
 
@@ -60,6 +102,16 @@
         Explore champions, runners-up and final scores
         across the Wimbledon Open Era archive,
         from 1968 to 2026.
+      </p>
+
+      <p class="intro-copy" style="margin-top:14px;">
+        Played on grass at the All England Club in London, Wimbledon
+        is the third Grand Slam of the calendar year, held each June
+        and July. It is the oldest tennis tournament in the world.
+        This archive covers Men's Singles, Women's Singles, Men's Doubles,
+        Women's Doubles and Mixed Doubles across the Open Era. The 2020
+        championship was cancelled. Use the tabs and search to filter by
+        category, year or player name.
       </p>
 
     </section>
@@ -190,17 +242,43 @@
 
     </section>
 
+    <!-- EXPLORE OTHER GRAND SLAMS -->
+    <section class="history-note other-slams">
+
+      <h2>Explore other Grand Slams</h2>
+
+      <nav aria-label="Other Grand Slam archives">
+        <ul style="list-style:none;padding:0;margin:14px 0 0;display:flex;flex-wrap:wrap;gap:12px;">
+          <li><a href="australian-open.html" style="color:var(--green);font-weight:700;">🇦🇺 Australian Open</a></li>
+          <li><a href="french-open.html" style="color:var(--green);font-weight:700;">🇫🇷 French Open</a></li>
+          <li><a href="us-open.html" style="color:var(--green);font-weight:700;">🇺🇸 US Open</a></li>
+          <li><a href="index.html" style="color:var(--green);font-weight:700;">← Back to Home</a></li>
+        </ul>
+      </nav>
+
+    </section>
+
   </main>
 
 
   <!-- FOOTER -->
   <footer class="site-footer">
 
-    <strong>LOVE TENNIS FINALS 🎾</strong>
+    <strong>LOVE TENNIS FINALS <span aria-hidden="true">🎾</span></strong>
 
     <p>
       Celebrating tennis finals — past, present &amp; future.
     </p>
+
+    <nav aria-label="Footer navigation" style="margin-top:12px;">
+      <a href="index.html" style="color:var(--green);font-weight:600;margin:0 8px;">Home</a>
+      <a href="australian-open.html" style="color:var(--green);font-weight:600;margin:0 8px;">Australian Open</a>
+      <a href="french-open.html" style="color:var(--green);font-weight:600;margin:0 8px;">French Open</a>
+      <a href="wimbledon.html" style="color:var(--green);font-weight:600;margin:0 8px;">Wimbledon</a>
+      <a href="us-open.html" style="color:var(--green);font-weight:600;margin:0 8px;">US Open</a>
+      <a href="privacy-policy.html" style="color:var(--green);font-weight:600;margin:0 8px;">Privacy Policy</a>
+      <a href="contact.html" style="color:var(--green);font-weight:600;margin:0 8px;">Contact</a>
+    </nav>
 
   </footer>
 

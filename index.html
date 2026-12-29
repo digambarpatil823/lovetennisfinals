@@ -9,6 +9,29 @@
     <meta name="description"
           content="Love Tennis Finals celebrates tennis finals — past, present and future. Explore Grand Slam finals, champions, runners-up and match history.">
 
+    <!-- Canonical URL -->
+    <link rel="canonical" href="https://lovetennisfinals.com/">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+
+    <!-- Open Graph / Social sharing -->
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Love Tennis Finals">
+    <meta property="og:title" content="Love Tennis Finals | Tennis Finals History">
+    <meta property="og:description" content="Love Tennis Finals celebrates tennis finals — past, present and future. Explore Grand Slam finals, champions, runners-up and match history.">
+    <meta property="og:url" content="https://lovetennisfinals.com/">
+    <meta property="og:image" content="https://lovetennisfinals.com/images/og-home.svg">
+
+    <!-- Twitter / X Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Love Tennis Finals | Tennis Finals History">
+    <meta name="twitter:description" content="Love Tennis Finals celebrates tennis finals — past, present and future. Explore Grand Slam finals, champions, runners-up and match history.">
+    <meta name="twitter:image" content="https://lovetennisfinals.com/images/og-home.svg">
+
+    <!-- Google Search Console verification placeholder -->
+    <!-- GSC_VERIFICATION_TAG_PLACEHOLDER -->
+
     <!-- Modern fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -703,13 +726,80 @@
         }
 
         /* =========================
+           HAMBURGER BUTTON
+        ========================= */
+
+        .nav-toggle {
+            display: none;
+            flex-direction: column;
+            justify-content: center;
+            gap: 5px;
+            width: 40px;
+            height: 40px;
+            padding: 6px;
+            background: none;
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            cursor: pointer;
+        }
+
+        .nav-toggle span {
+            display: block;
+            height: 2px;
+            background: var(--green);
+            border-radius: 2px;
+            transition: 0.2s;
+        }
+
+        .nav-toggle[aria-expanded="true"] span:nth-child(1) {
+            transform: translateY(7px) rotate(45deg);
+        }
+        .nav-toggle[aria-expanded="true"] span:nth-child(2) {
+            opacity: 0;
+        }
+        .nav-toggle[aria-expanded="true"] span:nth-child(3) {
+            transform: translateY(-7px) rotate(-45deg);
+        }
+
+        /* =========================
            MOBILE
         ========================= */
 
         @media (max-width: 800px) {
 
+            .nav-toggle {
+                display: flex;
+            }
+
             .nav-links {
                 display: none;
+                position: absolute;
+                top: 100%;
+                left: 0;
+                right: 0;
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 0;
+                background: rgba(250, 249, 245, 0.98);
+                border-bottom: 1px solid var(--border);
+                padding: 12px 24px 20px;
+                z-index: 99;
+                box-shadow: 0 8px 24px rgba(0,50,35,0.08);
+            }
+
+            .nav-links.is-open {
+                display: flex;
+            }
+
+            .nav-links a {
+                padding: 11px 0;
+                font-size: 15px;
+                width: 100%;
+                border-bottom: 1px solid var(--border);
+            }
+
+            .nav-links a:last-child {
+                border-bottom: none;
             }
 
             .hero {
@@ -776,6 +866,19 @@
         }
 
     </style>
+
+    <!-- Structured data: WebSite identity -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "name": "Love Tennis Finals",
+      "url": "https://lovetennisfinals.com/",
+      "description": "Tennis finals archive covering all four Grand Slams — Australian Open, French Open, Wimbledon, and US Open — from 1968 to 2026.",
+      "inLanguage": "en"
+    }
+    </script>
+
 </head>
 
 <body>
@@ -788,15 +891,20 @@
 
         <div class="nav-container">
 
-            <a href="#" class="logo">
+            <a href="/" class="logo">
                 LOVE TENNIS <span>FINALS</span>
             </a>
 
-            <div class="nav-links">
+            <div class="nav-links" id="navLinks">
 
                 <a href="#about" data-section="about">About</a>
 
                 <a href="#grand-slams" data-section="grand-slams">Grand Slams</a>
+
+                <a href="australian-open.html">Australian Open</a>
+                <a href="french-open.html">French Open</a>
+                <a href="wimbledon.html">Wimbledon</a>
+                <a href="us-open.html">US Open</a>
 
                 <a href="#youtube" data-section="youtube">YouTube</a>
 
@@ -804,6 +912,20 @@
                 <a href="#support" data-section="support">Support</a>
 
             </div>
+
+            <!-- Mobile hamburger button -->
+            <button
+                class="nav-toggle"
+                id="navToggle"
+                type="button"
+                aria-label="Open navigation menu"
+                aria-expanded="false"
+                aria-controls="navLinks"
+            >
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
 
         </div>
 
@@ -842,6 +964,7 @@
                     <a
                         href="https://www.youtube.com/@lovetennisfinals"
                         target="_blank"
+                        rel="noopener noreferrer"
                         class="btn btn-primary"
                     >
                         ▶ Visit YouTube
@@ -895,7 +1018,7 @@
                 <div class="about-card">
 
                     <h3>
-                        🎾 The Story
+                        <span aria-hidden="true">🎾</span> The Story
                     </h3>
 
                     <p>
@@ -910,7 +1033,7 @@
                 <div class="about-card">
 
                     <h3>
-                        🏆 Our Goal
+                        <span aria-hidden="true">🏆</span> Our Goal
                     </h3>
 
                     <p>
@@ -984,7 +1107,7 @@
     <div class="slam-card">
 
         <div class="slam-number">
-            03
+            02
         </div>
 
         <div class="slam-icon">
@@ -1090,6 +1213,7 @@
                 <a
                     href="https://www.youtube.com/@lovetennisfinals"
                     target="_blank"
+                    rel="noopener noreferrer"
                     class="youtube-button"
                 >
                     ▶ Subscribe on YouTube
@@ -1242,7 +1366,7 @@
     <footer>
 
         <div class="footer-brand">
-            LOVE TENNIS FINALS 🎾
+            LOVE TENNIS FINALS <span aria-hidden="true">🎾</span>
         </div>
 
         <p>
@@ -1252,9 +1376,15 @@
         <div class="footer-links">
             <a href="#about">About</a>
             <a href="#grand-slams">Grand Slams</a>
+            <a href="australian-open.html">Australian Open</a>
+            <a href="french-open.html">French Open</a>
+            <a href="wimbledon.html">Wimbledon</a>
+            <a href="us-open.html">US Open</a>
             <a href="#youtube">YouTube</a>
             <a href="#support">Support</a>
             <a href="#future">Web App</a>
+            <a href="privacy-policy.html">Privacy Policy</a>
+            <a href="contact.html">Contact</a>
         </div>
 
         <p style="margin-top: 15px;">
@@ -1288,6 +1418,39 @@
 
         window.addEventListener("scroll", setActiveNav);
         window.addEventListener("load", setActiveNav);
+
+        // Mobile hamburger menu
+        const navToggle = document.getElementById("navToggle");
+        const navLinksEl = document.getElementById("navLinks");
+
+        if (navToggle && navLinksEl) {
+            navToggle.addEventListener("click", () => {
+                const isOpen = navLinksEl.classList.toggle("is-open");
+                navToggle.setAttribute("aria-expanded", String(isOpen));
+                navToggle.setAttribute(
+                    "aria-label",
+                    isOpen ? "Close navigation menu" : "Open navigation menu"
+                );
+            });
+
+            // Close menu when a nav link is clicked
+            navLinksEl.querySelectorAll("a").forEach(link => {
+                link.addEventListener("click", () => {
+                    navLinksEl.classList.remove("is-open");
+                    navToggle.setAttribute("aria-expanded", "false");
+                    navToggle.setAttribute("aria-label", "Open navigation menu");
+                });
+            });
+
+            // Close menu when clicking outside
+            document.addEventListener("click", (e) => {
+                if (!navToggle.contains(e.target) && !navLinksEl.contains(e.target)) {
+                    navLinksEl.classList.remove("is-open");
+                    navToggle.setAttribute("aria-expanded", "false");
+                    navToggle.setAttribute("aria-label", "Open navigation menu");
+                }
+            });
+        }
     </script>
 
 </body>

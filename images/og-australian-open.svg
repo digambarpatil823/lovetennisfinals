@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <!-- Background — hard court blue-green -->
+  <rect width="1200" height="630" fill="#075e45"/>
+  <rect width="1200" height="630" fill="url(#ao-grad)" opacity="0.35"/>
+  <defs>
+    <linearGradient id="ao-grad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0a7a5a"/>
+      <stop offset="100%" stop-color="#043f31"/>
+    </linearGradient>
+  </defs>
+  <!-- Decorative circles -->
+  <circle cx="1100" cy="80" r="320" fill="none" stroke="rgba(255,255,255,0.06)" stroke-width="2"/>
+  <circle cx="1100" cy="80" r="220" fill="none" stroke="rgba(255,255,255,0.06)" stroke-width="2"/>
+  <!-- Tennis ball -->
+  <circle cx="1060" cy="400" r="130" fill="#d9a928"/>
+  <path d="M 970 310 Q 930 400 970 490" stroke="white" stroke-width="8" fill="none" stroke-linecap="round"/>
+  <path d="M 1150 310 Q 1190 400 1150 490" stroke="white" stroke-width="8" fill="none" stroke-linecap="round"/>
+  <!-- Flag emoji alternative — text flag -->
+  <text x="72" y="210" font-family="Georgia, serif" font-size="42" fill="#d9a928" letter-spacing="1">🇦🇺  AUSTRALIA</text>
+  <!-- Page title -->
+  <text x="72" y="330" font-family="Georgia, serif" font-size="82" font-weight="700" fill="white" letter-spacing="-1">Australian Open</text>
+  <text x="72" y="420" font-family="Georgia, serif" font-size="60" font-weight="400" fill="rgba(255,255,255,0.85)">Finals Archive 1968–2026</text>
+  <!-- Site name -->
+  <text x="72" y="560" font-family="Georgia, serif" font-size="30" fill="rgba(255,255,255,0.65)">lovetennisfinals.com</text>
+</svg>

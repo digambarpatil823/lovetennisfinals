@@ -9,6 +9,26 @@
 
   <title>French Open Finals | Love Tennis Finals</title>
 
+  <!-- Canonical URL -->
+  <link rel="canonical" href="https://lovetennisfinals.com/french-open.html">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+
+  <!-- Open Graph / Social sharing -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Love Tennis Finals">
+  <meta property="og:title" content="French Open Finals | Love Tennis Finals">
+  <meta property="og:description" content="Explore French Open tennis finals history, champions, runners-up and scores from 1968 to 2026.">
+  <meta property="og:url" content="https://lovetennisfinals.com/french-open.html">
+  <meta property="og:image" content="https://lovetennisfinals.com/images/og-french-open.svg">
+
+  <!-- Twitter / X Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="French Open Finals | Love Tennis Finals">
+  <meta name="twitter:description" content="Explore French Open tennis finals history, champions, runners-up and scores from 1968 to 2026.">
+  <meta name="twitter:image" content="https://lovetennisfinals.com/images/og-french-open.svg">
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
@@ -18,7 +38,30 @@
   <link rel="stylesheet" href="tournament.css">
 
   <!-- Shared tournament JavaScript -->
-  <script src="tournament.js" defer></script>
+  <script src="tournament.js?v=3" defer></script>
+
+  <!-- Structured data: BreadcrumbList -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://lovetennisfinals.com/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "French Open Finals",
+        "item": "https://lovetennisfinals.com/french-open.html"
+      }
+    ]
+  }
+  </script>
+
 </head>
 
 <body data-tournament="french-open">
@@ -53,6 +96,14 @@
 
       <p class="intro-copy">
         Explore champions, runners-up and final scores across the French Open Open Era archive, from 1968 to 2026.
+      </p>
+
+      <p class="intro-copy" style="margin-top:14px;">
+        Played on red clay at Roland Garros in Paris, France, the French Open
+        is the second Grand Slam of the calendar year, held each May and June.
+        This archive covers Men's Singles, Women's Singles, Men's Doubles,
+        Women's Doubles and Mixed Doubles across the Open Era. Use the tabs
+        and search to filter by category, year or player name.
       </p>
 
     </section>
@@ -177,6 +228,29 @@
         according to the dataset.
       </p>
 
+      <p>
+        The French Open archive spans 59 editions across the Open Era for each
+        event category. The tournament was not held in 2020 under its usual May
+        schedule due to the global pandemic; a rescheduled edition was held in
+        September–October 2020 and is included in the dataset.
+      </p>
+
+    </section>
+
+    <!-- EXPLORE OTHER GRAND SLAMS -->
+    <section class="history-note other-slams">
+
+      <h2>Explore other Grand Slams</h2>
+
+      <nav aria-label="Other Grand Slam archives">
+        <ul style="list-style:none;padding:0;margin:14px 0 0;display:flex;flex-wrap:wrap;gap:12px;">
+          <li><a href="australian-open.html" style="color:var(--green);font-weight:700;">🇦🇺 Australian Open</a></li>
+          <li><a href="wimbledon.html" style="color:var(--green);font-weight:700;">🇬🇧 Wimbledon</a></li>
+          <li><a href="us-open.html" style="color:var(--green);font-weight:700;">🇺🇸 US Open</a></li>
+          <li><a href="index.html" style="color:var(--green);font-weight:700;">← Back to Home</a></li>
+        </ul>
+      </nav>
+
     </section>
 
   </main>
@@ -185,13 +259,21 @@
   <!-- FOOTER -->
   <footer class="site-footer">
 
-    <strong>
-      LOVE TENNIS FINALS 🎾
-    </strong>
+    <strong>LOVE TENNIS FINALS <span aria-hidden="true">🎾</span></strong>
 
     <p>
       Celebrating tennis finals — past, present &amp; future.
     </p>
+
+    <nav aria-label="Footer navigation" style="margin-top:12px;">
+      <a href="index.html" style="color:var(--green);font-weight:600;margin:0 8px;">Home</a>
+      <a href="australian-open.html" style="color:var(--green);font-weight:600;margin:0 8px;">Australian Open</a>
+      <a href="french-open.html" style="color:var(--green);font-weight:600;margin:0 8px;">French Open</a>
+      <a href="wimbledon.html" style="color:var(--green);font-weight:600;margin:0 8px;">Wimbledon</a>
+      <a href="us-open.html" style="color:var(--green);font-weight:600;margin:0 8px;">US Open</a>
+      <a href="privacy-policy.html" style="color:var(--green);font-weight:600;margin:0 8px;">Privacy Policy</a>
+      <a href="contact.html" style="color:var(--green);font-weight:600;margin:0 8px;">Contact</a>
+    </nav>
 
   </footer>
 

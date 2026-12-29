@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <!-- Background -->
+  <rect width="1200" height="630" fill="#075e45"/>
+  <!-- Decorative circle top-right -->
+  <circle cx="1100" cy="80" r="320" fill="none" stroke="rgba(255,255,255,0.06)" stroke-width="2"/>
+  <circle cx="1100" cy="80" r="220" fill="none" stroke="rgba(255,255,255,0.06)" stroke-width="2"/>
+  <!-- Tennis ball -->
+  <circle cx="1060" cy="400" r="130" fill="#d9a928"/>
+  <path d="M 970 310 Q 930 400 970 490" stroke="white" stroke-width="8" fill="none" stroke-linecap="round"/>
+  <path d="M 1150 310 Q 1190 400 1150 490" stroke="white" stroke-width="8" fill="none" stroke-linecap="round"/>
+  <!-- Site name -->
+  <text x="72" y="230" font-family="Georgia, serif" font-size="52" font-weight="700" fill="#d9a928" letter-spacing="2">LOVE TENNIS FINALS</text>
+  <!-- Page title -->
+  <text x="72" y="340" font-family="Georgia, serif" font-size="80" font-weight="700" fill="white" letter-spacing="-1">Tennis Finals</text>
+  <text x="72" y="430" font-family="Georgia, serif" font-size="80" font-weight="700" fill="white" letter-spacing="-1">History</text>
+  <!-- Domain -->
+  <text x="72" y="560" font-family="Georgia, serif" font-size="30" fill="rgba(255,255,255,0.65)">lovetennisfinals.com</text>
+</svg>
